@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "competition": "Tianchi 532537 PNG2SVG",
+  "ruler_version": "strict-e1b-conservative-v1",
+  "anchors": [
+    {
+      "version": "W7C",
+      "live_score": 54.22,
+      "submitted_at": "2026-12-27 18:09:25",
+      "sample_svg_dir": "deliverables/official_sample_after",
+      "prelim_svg_dir": "deliverables/official_prelim_20_svgs",
+      "triple_eval_json": "deliverables/official_sample_w7c_triple_eval.json",
+      "prelim_health_json": "deliverables/prelim_health_w7c.json",
+      "verified_e1b_strict": {
+        "ruler_version": "strict-e1b-conservative-v1",
+        "total_score": 57.011,
+        "arch_strict": 57.92,
+        "struct_strict": 56.102,
+        "weighted_82_18_strict": 57.5928,
+        "vector_f1": 0.3849,
+        "semantic_macro_f1": 0.4412,
+        "render_f1": 0.994,
+        "text_f1": 0.8497,
+        "source": "src/png2svg/evaluator.py:CURRENT_ANCHORS + deliverables/platform_score_alignment_report.json"
+      }
+    },
+    {
+      "version": "W8E",
+      "live_score": 54.39,
+      "submitted_at": "2026-12-27 23:50:38",
+      "sample_svg_dir": "deliverables/official_sample_w8e_oof",
+      "prelim_svg_dir": "deliverables/official_prelim_20_svgs_w8",
+      "triple_eval_json": "deliverables/official_sample_w8e_triple_eval.json",
+      "prelim_health_json": "deliverables/prelim_health_w8e.json",
+      "verified_e1b_strict": {
+        "ruler_version": "strict-e1b-conservative-v1",
+        "total_score": 58.897,
+        "arch_strict": 57.34,
+        "struct_strict": 60.454,
+        "weighted_82_18_strict": 57.9005,
+        "vector_f1": 0.4194,
+        "semantic_macro_f1": 0.4578,
+        "render_f1": 0.9898,
+        "text_f1": 0.8589,
+        "source": "src/png2svg/evaluator.py:CURRENT_ANCHORS + deliverables/platform_score_alignment_report.json"
+      }
+    },
+    {
+      "version": "W9.1",
+      "live_score": 54.94,
+      "submitted_at": "2026-12-28 04:11:42",
+      "sample_svg_dir": "deliverables/official_sample_w9_1_oof_svgs",
+      "prelim_svg_dir": "deliverables/official_prelim_20_svgs_w9_1",
+      "triple_eval_json": "deliverables/i2_w9_1_e1b_comparison.json",
+      "prelim_health_json": "deliverables/prelim_health_w9_1.json"
+    },
+    {
+      "version": "W9.2",
+      "live_score": 56.16,
+      "submitted_at": "2026-12-28 10:27:28",
+      "sample_svg_dir": "deliverables/official_sample_w9_2_oof_svgs",
+      "prelim_svg_dir": "deliverables/official_prelim_20_svgs_w9_2",
+      "triple_eval_json": "deliverables/official_sample_w9_2_triple_eval.json",
+      "prelim_health_json": "deliverables/prelim_health_w9_2.json"
+    }
+  ]
+}

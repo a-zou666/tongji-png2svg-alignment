@@ -16,6 +16,12 @@ dependencies = [
     "httpx>=0.27",
 ]
 
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "scikit-learn>=1.3",
+]
+
 [project.scripts]
 png2svg = "png2svg.cli:main"
 
