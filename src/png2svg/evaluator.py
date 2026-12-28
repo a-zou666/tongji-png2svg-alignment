@@ -1663,8 +1663,8 @@ class PlatformAnchor(NamedTuple):
     ruler_version: str
 
 
-# W7C, W8E, W9.1 in chronological order. Each ruler re-scores the same
-# ten public SVG pairs per submission, with only three distinct live labels.
+# The historical rulers are frozen at W7C, W8E and W9.1, in that order.
+# Each strict mean uses the same ten public drawings per submission.
 ARCHIVE_RULER_VERSION = "strict-pre-e1"
 E1_RULER_VERSION = "strict-e1"
 ARCHIVE_ANCHORS = (
@@ -1677,11 +1677,13 @@ E1_ANCHORS = (
     PlatformAnchor(63.332, 54.39, 0.5264, 0.4631, 0.9898, 0.8589, 0.8949, E1_RULER_VERSION),
     PlatformAnchor(64.783, 54.94, 0.5282, 0.5092, 0.9896, 0.8589, 0.8956, E1_RULER_VERSION),
 )
-# Freeze the measurement scale independently of the running evaluator version.
+# Only E1b adds W9.2 after W7C, W8E and W9.1. Keep the measured ruler
+# independent of the running evaluator version, including for future replays.
 CURRENT_ANCHORS = (
     PlatformAnchor(57.011, 54.22, 0.3849, 0.4412, 0.9940, 0.8497, 0.8991, "strict-e1b-conservative-v1"),
     PlatformAnchor(58.897, 54.39, 0.4194, 0.4578, 0.9898, 0.8589, 0.8949, "strict-e1b-conservative-v1"),
     PlatformAnchor(60.033, 54.94, 0.4186, 0.4969, 0.9896, 0.8589, 0.8956, "strict-e1b-conservative-v1"),
+    PlatformAnchor(69.377, 56.16, 0.5682, 0.6089, 0.9894, 0.8592, 0.9014, "strict-e1b-conservative-v1"),
 )
 PLATFORM_ANCHOR_SETS: Mapping[str, tuple[PlatformAnchor, ...]] = MappingProxyType(
     {
@@ -1705,7 +1707,7 @@ def _platform_features(
             raise ValueError("Official vector F1 must be in [0, 1]")
         # A neutral midpoint between primitive and capacity matching halves
         # sensitivity to changes confined to splitting. Keep strict class F1
-        # separate: the two transitions cannot identify extra mixing weights.
+        # separate because the few transitions cannot identify extra weights.
         values[0] = (values[0] + official_vector) / 2
     return values * list(PLATFORM_WEIGHTS.values())
 
@@ -1742,17 +1744,18 @@ def calibrate_platform_interval(
 ) -> dict:
     """Predict from aggregate components. The band is a sensitivity range.
 
-    With three submissions and four slopes there are no residual degrees
-    of freedom for ordinary regression. Budget at least one point, the
-    observed live range, and the worst leave-one-out miss. On extrapolation
-    add five points plus the distance outside the observed component box.
-    The floors are conservative reporting choices, not coverage guarantees.
+    Four current submissions (three per historical ruler) cannot identify
+    four slopes and an intercept. Refit each leave-one-out fold and take
+    the largest of one point, the live range and the worst absolute miss
+    as the base radius. Add the domain allowance and, for extrapolation,
+    five points plus the distance beyond the observed range. These choices
+    provide no nominal coverage guarantee.
     """
     version = strict.get("ruler_version")
     if not isinstance(version, str) or version not in PLATFORM_ANCHOR_SETS:
         raise ValueError(f"Missing or uncalibrated strict ruler_version: {version!r}")
     registered = PLATFORM_ANCHOR_SETS[version]
-    # External leave-one-out checks use two distinct observations from the same set.
+    # External leave-one-out checks use a subset of the same registered set.
     # Check the entire observation, since a different ruler can be relabelled.
     if (
         any(a.ruler_version != version or a not in registered for a in anchors)
@@ -1783,7 +1786,8 @@ def calibrate_platform_interval(
         misses.append(abs(_platform_ridge(x[train], y[train], x[i]) - y[i]))
         # The held-out live score must not enter the baseline either.
         mean_misses.append(abs(y[train].mean() - y[i]))
-    baseline = max(1.0, float(np.ptp(y)), float(max(misses)))
+    loo_max_abs_err = float(max(misses))
+    baseline = max(1.0, float(np.ptp(y)), loo_max_abs_err)
 
     # Check the unblended F1s as well. Opposing changes can hide in a total.
     totals = [a.strict for a in anchors]
@@ -1813,6 +1817,7 @@ def calibrate_platform_interval(
         "interval_width": round(high - low, 1),
         "loo_errors": [round(float(e), 6) for e in misses],
         "loo_mae": round(float(np.mean(misses)), 6),
+        "loo_max_abs_err": round(loo_max_abs_err, 6),
         "mean_baseline_errors": [round(float(e), 6) for e in mean_misses],
         "mean_baseline_mae": round(float(np.mean(mean_misses)), 6),
         "extrapolated": extrapolated,
@@ -1835,9 +1840,10 @@ def calibrate_platform_score(
 ) -> float:
     """Compatibility-only scalar diagnostic for callers without F1 components.
 
-    Shrink a centered, nonnegative least-squares slope by half (ridge penalty
-    equal to the observed sum of squares). Connect the fitted range linearly
-    to the two score limits. These tails only preserve the old bounded API.
+    Fit all current strict/live pairs by default. Shrink the nonnegative
+    least-squares slope by half using the centered sum of squares as the
+    ridge penalty. Linear tails connect the fitted range to the score
+    limits to preserve the bounded API.
     Use calibrate_platform_interval for submission estimates and uncertainty.
     """
     if not 0 <= strict_score <= 100:

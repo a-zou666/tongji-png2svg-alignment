@@ -1,6 +1,8 @@
 """Estimate a platform score and an empirical range from public scoring reports.
 
-The default requires an E1b conservative report from eval_dual_ruler.py.
+The default fits W7C, W8E, W9.1 and W9.2 on the E1b conservative ruler.
+Supply a report from eval_dual_ruler.py. Leave-one-out errors are in live
+points. The empirical interval has no guaranteed coverage.
 --ruler archive is for replaying pre-E1 reports only. Loose diagnostics never
 enter the fit, extrapolation checks or domain allowance.
 """
@@ -48,17 +50,17 @@ def _domain_shift(triple: dict, audit: dict | None, dev: dict | None) -> dict:
 
     Treat independent draws with the public score dispersion as a scale
     reference only. The ten local examples are not a random platform sample.
-    For summaries without rows use the largest archived public SD, rounded up.
+    With fewer than two rows use the largest public SD for that ruler, rounded up.
     """
     totals = [float(r["strict"]["total_score"]) for r in triple.get("rows", [])]
     if not all(0 <= value <= 100 for value in totals):
         raise ValueError("Invalid local drawing score")
     fallback = len(totals) < 2
     n_local = len(totals) or 10
-    # W7C/W8E/W9.1 conservative sample SDs are 5.5945, 6.2393, 6.8263.
+    # W7C/W8E/W9.1/W9.2 conservative sample SDs are 5.5945, 6.2393, 6.8263, 9.2557.
     if fallback:
         sd = (
-            6.83
+            9.26
             if triple["mean_strict"].get("ruler_version") == CURRENT_ANCHORS[0].ruler_version
             else 8.86
         )
@@ -236,13 +238,14 @@ def main() -> None:
     dev = diag["floorplancad_dev_20"]
     print(
         f"ruler={result['ruler_version']}  strict={result['strict_mean']:.3f}  "
-        f"live={result['point']:.1f}  band={result['uncertainty_band']}  "
+        f"predicted_live={result['point']:.1f}  band={result['uncertainty_band']}  "
         f"domain_radius={result['domain_radius']:.1f}  "
         f"extrapolation={result['extrapolated']}  {result['reliability']}",
         file=sys.stderr,
     )
     print(
-        f"loo_mae={result['loo_mae']:.6f}  mean_baseline_mae={result['mean_baseline_mae']:.6f}  "
+        f"loo_mae={result['loo_mae']:.6f}  loo_max_abs_err={result['loo_max_abs_err']:.6f}  "
+        f"mean_baseline_mae={result['mean_baseline_mae']:.6f}  "
         f"interval_width={result['interval_width']:.1f}",
         file=sys.stderr,
     )

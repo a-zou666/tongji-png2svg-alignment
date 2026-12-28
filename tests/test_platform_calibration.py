@@ -1,4 +1,4 @@
-"""Regression checks for the three live submissions and the pair-level proxy."""
+"""Regression checks for four live submissions, historical rulers and the scalar proxy."""
 
 import json
 import sys
@@ -34,6 +34,7 @@ from scripts.predict_platform_score import (
 )
 
 REPORTS = Path(__file__).resolve().parents[1] / "deliverables"
+W92_REPORT = REPORTS / "official_sample_w9_2_triple_eval.json"
 
 
 @pytest.fixture
@@ -122,6 +123,10 @@ def test_calibration_is_monotone_and_bounded():
     scores = [calibrate_platform_score(i / 10) for i in range(1001)]
     assert scores[0] == 0 and scores[-1] == 100
     assert all(a < b for a, b in pairwise(scores))
+    for a in CURRENT_ANCHORS:
+        assert calibrate_platform_score(a.strict) == calibrate_platform_score(
+            a.strict, anchors=PLATFORM_ANCHORS
+        )
     with pytest.raises(ValueError):
         calibrate_platform_score(float("nan"))
 
@@ -157,14 +162,22 @@ def test_scalar_diagnostic_handles_constant_inputs_without_polynomial_tails():
         calibrate_platform_score(30, anchors=())
 
 
-def test_versioned_anchors_represent_the_same_three_observations():
-    assert [a.live for a in CURRENT_ANCHORS] == [a.live for a in ARCHIVE_ANCHORS]
-    assert [a.live for a in CURRENT_ANCHORS] == [a.live for a in E1_ANCHORS]
+def test_only_current_ruler_extends_the_three_historical_observations():
+    assert PLATFORM_ANCHOR_SETS["strict-pre-e1"] is ARCHIVE_ANCHORS
+    assert PLATFORM_ANCHOR_SETS["strict-e1"] is E1_ANCHORS
+    for anchors in (ARCHIVE_ANCHORS, E1_ANCHORS, CURRENT_ANCHORS[:3]):
+        assert [a.live for a in anchors] == [54.22, 54.39, 54.94]
+    assert [a.strict for a in ARCHIVE_ANCHORS] == [56.276, 57.856, 58.780]
+    assert [a.strict for a in E1_ANCHORS] == [60.05, 63.332, 64.783]
     assert PLATFORM_ANCHORS == tuple((a.strict, a.live) for a in CURRENT_ANCHORS)
+    assert PLATFORM_ANCHORS == (
+        (57.011, 54.22),
+        (58.897, 54.39),
+        (60.033, 54.94),
+        (69.377, 56.16),
+    )
     versions = {a.ruler_version for a in ARCHIVE_ANCHORS + E1_ANCHORS + CURRENT_ANCHORS}
     assert len(versions) == 3
-    assert [a.strict for a in E1_ANCHORS] == [60.05, 63.332, 64.783]
-    assert [a.strict for a in CURRENT_ANCHORS] == [57.011, 58.897, 60.033]
     for a in CURRENT_ANCHORS + ARCHIVE_ANCHORS + E1_ANCHORS:
         components = a._asdict()
         x = _platform_features(components, None)
@@ -175,6 +188,23 @@ def test_versioned_anchors_represent_the_same_three_observations():
     for name in PLATFORM_WEIGHTS:
         with pytest.raises(ValueError):
             _platform_features(dict(components, **{name: float("nan")}), None)
+
+
+def test_current_anchors_match_alignment_and_w92_public_components():
+    alignment = _read(REPORTS / "platform_score_alignment_report.json")
+    triple = _read(W92_REPORT)
+    strict = triple["mean_strict"]
+    assert alignment["ruler_version"] == triple["ruler_version"] == STRICT_RULER_VERSION
+    rows = {r["version"]: r for r in alignment["anchors"]}
+    for version, a in zip(("W7C", "W8E", "W9.1", "W9.2"), CURRENT_ANCHORS, strict=True):
+        assert a.strict == rows[version]["strict_conservative"]
+        assert a.live == rows[version]["live_score"]
+    w92 = CURRENT_ANCHORS[-1]
+    assert strict["ruler_version"] == w92.ruler_version
+    assert strict["total_score"] == w92.strict
+    for name in PLATFORM_WEIGHTS:
+        assert strict[name] == getattr(w92, name)
+    assert triple["mean_official"]["vector_f1"] == w92.official_vector_f1
 
 
 @pytest.mark.parametrize("anchors", [ARCHIVE_ANCHORS, E1_ANCHORS, CURRENT_ANCHORS])
@@ -197,18 +227,36 @@ def _predict_anchor(anchor, anchors, **changes):
     )
 
 
-@pytest.mark.parametrize("anchors", [ARCHIVE_ANCHORS, E1_ANCHORS, CURRENT_ANCHORS])
-def test_versioned_predictions_and_external_leave_one_out(anchors):
+@pytest.mark.parametrize(
+    "anchors, expected_extrapolation",
+    [
+        (ARCHIVE_ANCHORS, (True, True, True)),
+        (E1_ANCHORS, (True, True, True)),
+        # W9.2 brings every W9.1 component within the remaining training range.
+        (CURRENT_ANCHORS, (True, True, False, True)),
+    ],
+)
+def test_versioned_predictions_and_external_leave_one_out(anchors, expected_extrapolation):
+    points = []
     for i, a in enumerate(anchors):
         estimate = _predict_anchor(a, anchors)
+        points.append(estimate["point"])
         assert not estimate["extrapolated"]
         assert estimate["low"] <= a.live <= estimate["high"]
         train = anchors[:i] + anchors[i + 1 :]
         held = _predict_anchor(a, train)
-        assert held["anchor_count"] == 2
-        assert abs(held["point"] - a.live) < 1
+        assert held["anchor_count"] == len(anchors) - 1
+        displayed_error = abs(held["point"] - a.live)
+        assert displayed_error < 1
+        # Displayed estimates round to tenths. LOOCV uses unrounded predictions.
+        assert displayed_error == pytest.approx(estimate["loo_errors"][i], abs=0.05)
         assert held["low"] <= a.live <= held["high"]
-        assert held["extrapolated"] and "不可靠" in held["reliability"]
+        assert held["extrapolated"] is expected_extrapolation[i]
+        assert ("不可靠" in held["reliability"]) is expected_extrapolation[i]
+        if held["extrapolated"]:
+            assert held["extrapolation_radius"] >= 5
+            assert held["interval_width"] >= 10
+    assert all(a < b for a, b in pairwise(points))
 
 
 @pytest.mark.parametrize("score", [0, 55, 58.781, 95, 100])
@@ -264,25 +312,9 @@ def test_dev_gap_and_health_have_bounded_separate_effects():
         _domain_shift(summary, audit, {"active_macro_f1": 2})
 
 
-def _current_report():
-    # Official and legacy components are invariant across the strict versions.
-    triple = _read(REPORTS / "official_sample_w9_1_triple_eval.json")
-    anchor = CURRENT_ANCHORS[-1]
-    strict = {k: getattr(anchor, k) for k in PLATFORM_WEIGHTS}
-    triple["ruler_version"] = STRICT_RULER_VERSION
-    triple["mean_strict"] = dict(
-        strict, total_score=anchor.strict, ruler_version=STRICT_RULER_VERSION
-    )
-    triple["rows"] = [
-        {"strict": {"total_score": score, "ruler_version": STRICT_RULER_VERSION}}
-        for score in [62.15, 58.13, 60.16, 56.44, 53.58, 73.82, 60.56, 68.23, 56.56, 50.7]
-    ]
-    return triple
-
-
 def test_cli_keeps_json_separate_from_extrapolation_warning(monkeypatch, capsys, tmp_path):
-    triple = _current_report()
-    triple["mean_strict"].update(vector_f1=0.65, total_score=69.29)
+    triple = _read(W92_REPORT)
+    triple["mean_strict"].update(vector_f1=0.65, total_score=72.649)
     source = tmp_path / "public.json"
     source.write_text(json.dumps(triple), encoding="utf-8")
     monkeypatch.setattr(sys, "argv", ["predict_platform_score.py", "--triple", str(source)])
@@ -291,11 +323,15 @@ def test_cli_keeps_json_separate_from_extrapolation_warning(monkeypatch, capsys,
     report = json.loads(captured.out)
     assert report["ruler"] == "current" and report["extrapolated"]
     assert "不可靠" in report["reliability"] and "不可靠" in captured.err
-    assert report["strict_anchor_range"] == [57.011, 60.033]
+    assert report["strict_anchor_range"] == [57.011, 69.377]
     assert report["ruler_version"] == STRICT_RULER_VERSION
-    for field in ("loo_mae", "mean_baseline_mae", "interval_width"):
+    assert f"predicted_live={report['point']:.1f}" in captured.err
+    for field in ("loo_mae", "loo_max_abs_err", "mean_baseline_mae", "interval_width"):
         assert field in report and field in captured.err
-    assert "仅 3 个真实锚点，区间无名义覆盖率" in captured.err
+    assert "仅 4 个真实锚点，区间无名义覆盖率" in captured.err
+    assert report["extrapolation_radius"] > 5
+    radius = report["calibration_radius"] + report["domain_radius"] + report["extrapolation_radius"]
+    assert report["interval_width"] >= 2 * radius
     assert report["low"] < report["point"] < report["high"]
 
 
@@ -350,23 +386,48 @@ def test_optional_capacity_input_and_scalar_compatibility_are_explicit():
 
 
 def test_ridge_errors_use_the_same_training_folds_as_the_mean_baseline():
-    report = _current_report()
+    report = _read(W92_REPORT)
     result = calibrate_platform_interval(report["mean_strict"], report["mean_official"])
     assert result["ruler_version"] == STRICT_RULER_VERSION
-    assert result["reliability"] == "仅 3 个真实锚点，区间无名义覆盖率"
-    assert result["strict_anchor_range"] == [57.011, 60.033]
-    assert result["loo_errors"] == pytest.approx([0.080181, 0.169212, 0.414274], abs=1e-6)
-    assert result["loo_mae"] == pytest.approx(0.221222, abs=1e-6)
-    assert result["mean_baseline_errors"] == pytest.approx([0.445, 0.19, 0.635])
-    assert result["mean_baseline_mae"] == pytest.approx(0.423333, abs=1e-6)
-    assert result["interval_width"] == pytest.approx(result["high"] - result["low"])
+    assert result["anchor_count"] == 4
+    assert result["reliability"] == "仅 4 个真实锚点，区间无名义覆盖率"
+    assert result["strict_anchor_range"] == [57.011, 69.377]
+    assert result["loo_errors"] == pytest.approx(
+        [0.192396, 0.244463, 0.204704, 0.253520], abs=1e-6
+    )
+    assert result["loo_mae"] == pytest.approx(0.223771, abs=1e-6)
+    assert result["loo_max_abs_err"] == max(result["loo_errors"])
+    live = np.array([a.live for a in CURRENT_ANCHORS])
+    baseline = [abs(np.delete(live, i).mean() - y) for i, y in enumerate(live)]
+    assert result["mean_baseline_errors"] == pytest.approx(baseline, abs=1e-6)
+    assert result["mean_baseline_mae"] == pytest.approx(0.83, abs=1e-6)
+    floor = max(1, np.ptp(live), result["loo_max_abs_err"])
+    assert result["calibration_radius"] == pytest.approx(floor)
+    assert result["interval_width"] >= 2 * result["calibration_radius"]
 
 
-def test_missing_rows_use_conservative_sample_dispersion():
-    triple = _current_report()
-    del triple["rows"]
+def test_w92_prediction_includes_domain_shift_and_distinguishes_held_out_fit():
+    result = predict_platform_score(W92_REPORT)
+    assert result["point"] == 56.0 and not result["extrapolated"]
+    assert result["domain_shift"]["local_sd"] == 9.256
+    assert result["domain_radius"] == 14.339
+    assert result["uncertainty_band"] == [39.7, 72.3]
+    radius = result["calibration_radius"] + result["domain_radius"]
+    assert result["interval_width"] >= 2 * radius
+    held = _predict_anchor(CURRENT_ANCHORS[-1], CURRENT_ANCHORS[:-1])
+    assert held["point"] == 56.4 and held["extrapolated"]
+    assert held["loo_mae"] == pytest.approx(0.221222, abs=1e-6)
+
+
+@pytest.mark.parametrize("n_rows", [0, 1])
+def test_missing_rows_use_conservative_sample_dispersion(n_rows):
+    triple = _read(W92_REPORT)
+    triple["rows"] = triple["rows"][:n_rows]
     shift = _domain_shift(triple, None, None)
-    assert shift["fallback_sd"] and shift["local_sd"] == 6.83
+    assert shift["fallback_sd"] and shift["local_sd"] == 9.26
+    archive = _read(REPORTS / "official_sample_w9_1_triple_eval.json")
+    archive["rows"] = archive["rows"][:n_rows]
+    assert _domain_shift(archive, None, None)["local_sd"] == 8.86
 
 
 def test_frozen_registry_rejects_version_drift_in_calibration_and_predictor(monkeypatch):
@@ -376,7 +437,7 @@ def test_frozen_registry_rejects_version_drift_in_calibration_and_predictor(monk
     with pytest.raises(TypeError):
         PLATFORM_ANCHOR_SETS[frozen] = E1_ANCHORS
 
-    triple = _current_report()
+    triple = _read(W92_REPORT)
     monkeypatch.setattr("scripts.predict_platform_score._read", lambda _: triple)
     future = "strict-e1b-conservative-v2"
     monkeypatch.setattr("png2svg.evaluator.STRICT_RULER_VERSION", future)
@@ -393,12 +454,13 @@ def test_frozen_registry_rejects_version_drift_in_calibration_and_predictor(monk
 
 
 def test_correct_version_labels_do_not_authorize_other_observations():
-    strict = _current_report()["mean_strict"]
+    strict = _read(W92_REPORT)["mean_strict"]
     relabelled = tuple(a._replace(ruler_version=STRICT_RULER_VERSION) for a in E1_ANCHORS)
     for anchors in (
         relabelled,
         CURRENT_ANCHORS[:2] + relabelled[2:],
         CURRENT_ANCHORS[:2] + (CURRENT_ANCHORS[2]._replace(live=55.0),),
+        CURRENT_ANCHORS[:-1] + (CURRENT_ANCHORS[-1]._replace(live=56.4),),
         CURRENT_ANCHORS[:2] + CURRENT_ANCHORS[:1],
     ):
         with pytest.raises(ValueError, match="ruler_version"):
@@ -406,7 +468,7 @@ def test_correct_version_labels_do_not_authorize_other_observations():
 
 
 def test_missing_mismatched_mixed_or_diagnostic_rulers_cannot_be_calibrated():
-    strict = _current_report()["mean_strict"]
+    strict = _read(W92_REPORT)["mean_strict"]
     for anchors in (ARCHIVE_ANCHORS, E1_ANCHORS, CURRENT_ANCHORS[:2] + E1_ANCHORS[2:]):
         with pytest.raises(ValueError, match="ruler_version"):
             calibrate_platform_interval(strict, anchors=anchors)
@@ -433,18 +495,17 @@ def test_untagged_archive_needs_explicit_replay_and_an_exact_feature_match(monke
 
 
 def test_prediction_ignores_loose_scores_and_rejects_inconsistent_metadata(monkeypatch):
-    triple = _current_report()
+    triple = _read(W92_REPORT)
     monkeypatch.setattr("scripts.predict_platform_score._read", lambda _: triple)
     source = Path("public.json")
     result = predict_platform_score(source)
-    assert result["point"] == 54.8 and not result["extrapolated"]
-    assert result["strict_mean"] == 60.033 and result["ruler"] == "current"
+    assert result["strict_mean"] == 69.377 and result["ruler"] == "current"
     assert result["domain_shift"]["health_missing"]
     assert result["interval_width"] == pytest.approx(result["high"] - result["low"])
     triple["mean_loose"] = dict(
         triple["mean_strict"], total_score=100, ruler_version=LOOSE_RULER_VERSION
     )
-    triple["split_sensitivity"] = 39.967
+    triple["split_sensitivity"] = 30.623
     for r in triple["rows"]:
         r["loose"] = triple["mean_loose"]
     assert predict_platform_score(source) == result
