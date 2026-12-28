@@ -1,0 +1,615 @@
+{
+  "total_sec": 204.48,
+  "samples": [
+    {
+      "problem_id": "001",
+      "width": 4120,
+      "height": 1502,
+      "elapsed_sec": 11.78,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 530281,
+      "counts": {
+        "line": 4149,
+        "path": 100,
+        "circle": 44,
+        "text": 719,
+        "total": 5012
+      },
+      "target_classes_count": 7,
+      "target_classes": [
+        "concrete_column",
+        "double_leaf_door",
+        "glass",
+        "grid",
+        "single_leaf_door",
+        "table",
+        "wall"
+      ],
+      "annotation_count": 115
+    },
+    {
+      "problem_id": "002",
+      "width": 4120,
+      "height": 2902,
+      "elapsed_sec": 16.87,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 594245,
+      "counts": {
+        "line": 4638,
+        "path": 182,
+        "circle": 57,
+        "text": 768,
+        "total": 5645
+      },
+      "target_classes_count": 9,
+      "target_classes": [
+        "concrete_column",
+        "double_leaf_door",
+        "glass",
+        "grid",
+        "parking_space",
+        "single_leaf_door",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "annotation_count": 156
+    },
+    {
+      "problem_id": "003",
+      "width": 4120,
+      "height": 3550,
+      "elapsed_sec": 11.34,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 441802,
+      "counts": {
+        "line": 3607,
+        "path": 79,
+        "circle": 50,
+        "text": 353,
+        "total": 4089
+      },
+      "target_classes_count": 12,
+      "target_classes": [
+        "bathtub",
+        "concrete_column",
+        "double_leaf_door",
+        "drain",
+        "elevator",
+        "glass",
+        "grid",
+        "opening",
+        "other_plumbing_fixture",
+        "single_leaf_door",
+        "sink",
+        "wall"
+      ],
+      "annotation_count": 95
+    },
+    {
+      "problem_id": "004",
+      "width": 4120,
+      "height": 2042,
+      "elapsed_sec": 4.42,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 160170,
+      "counts": {
+        "line": 1320,
+        "path": 73,
+        "circle": 19,
+        "text": 84,
+        "total": 1496
+      },
+      "target_classes_count": 8,
+      "target_classes": [
+        "double_leaf_door",
+        "elevator",
+        "glass",
+        "grid",
+        "opening",
+        "single_leaf_door",
+        "stairs",
+        "wall"
+      ],
+      "annotation_count": 34
+    },
+    {
+      "problem_id": "005",
+      "width": 4120,
+      "height": 2403,
+      "elapsed_sec": 9.26,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 444491,
+      "counts": {
+        "line": 3596,
+        "path": 139,
+        "circle": 51,
+        "text": 385,
+        "total": 4171
+      },
+      "target_classes_count": 11,
+      "target_classes": [
+        "concrete_column",
+        "double_leaf_door",
+        "drain",
+        "glass",
+        "grid",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "stairs",
+        "toilet",
+        "wall"
+      ],
+      "annotation_count": 177
+    },
+    {
+      "problem_id": "006",
+      "width": 1730,
+      "height": 4120,
+      "elapsed_sec": 7.52,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 381060,
+      "counts": {
+        "line": 3158,
+        "path": 137,
+        "circle": 40,
+        "text": 106,
+        "total": 3441
+      },
+      "target_classes_count": 9,
+      "target_classes": [
+        "bathtub",
+        "concrete_column",
+        "double_leaf_door",
+        "glass",
+        "grid",
+        "opening",
+        "single_leaf_door",
+        "stairs",
+        "wall"
+      ],
+      "annotation_count": 38
+    },
+    {
+      "problem_id": "007",
+      "width": 4120,
+      "height": 2227,
+      "elapsed_sec": 5.4,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 214677,
+      "counts": {
+        "line": 1550,
+        "path": 54,
+        "circle": 15,
+        "text": 373,
+        "total": 1992
+      },
+      "target_classes_count": 8,
+      "target_classes": [
+        "concrete_column",
+        "drain",
+        "glass",
+        "other_plumbing_fixture",
+        "single_leaf_door",
+        "sink",
+        "stairs",
+        "wall"
+      ],
+      "annotation_count": 6
+    },
+    {
+      "problem_id": "008",
+      "width": 4120,
+      "height": 1771,
+      "elapsed_sec": 13.3,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 543083,
+      "counts": {
+        "line": 3921,
+        "path": 105,
+        "circle": 31,
+        "text": 1130,
+        "total": 5187
+      },
+      "target_classes_count": 8,
+      "target_classes": [
+        "concrete_beam",
+        "concrete_column",
+        "double_leaf_door",
+        "glass",
+        "grid",
+        "single_leaf_door",
+        "stairs",
+        "wall"
+      ],
+      "annotation_count": 83
+    },
+    {
+      "problem_id": "009",
+      "width": 4120,
+      "height": 2338,
+      "elapsed_sec": 4.61,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 135675,
+      "counts": {
+        "line": 1144,
+        "path": 31,
+        "circle": 0,
+        "text": 59,
+        "total": 1234
+      },
+      "target_classes_count": 7,
+      "target_classes": [
+        "concrete_column",
+        "double_leaf_door",
+        "glass",
+        "opening",
+        "single_leaf_door",
+        "stairs",
+        "wall"
+      ],
+      "annotation_count": 0
+    },
+    {
+      "problem_id": "010",
+      "width": 3371,
+      "height": 4120,
+      "elapsed_sec": 14.24,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 710937,
+      "counts": {
+        "line": 6276,
+        "path": 202,
+        "circle": 5,
+        "text": 96,
+        "total": 6579
+      },
+      "target_classes_count": 10,
+      "target_classes": [
+        "bathtub",
+        "concrete_column",
+        "drain",
+        "elevator",
+        "glass",
+        "single_leaf_door",
+        "squat_toilet",
+        "stairs",
+        "toilet",
+        "wall"
+      ],
+      "annotation_count": 13
+    },
+    {
+      "problem_id": "011",
+      "width": 2960,
+      "height": 4120,
+      "elapsed_sec": 12.91,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 281417,
+      "counts": {
+        "line": 2287,
+        "path": 111,
+        "circle": 27,
+        "text": 80,
+        "total": 2505
+      },
+      "target_classes_count": 10,
+      "target_classes": [
+        "chair",
+        "concrete_column",
+        "double_leaf_door",
+        "elevator",
+        "glass",
+        "single_leaf_door",
+        "stairs",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "annotation_count": 9
+    },
+    {
+      "problem_id": "012",
+      "width": 4120,
+      "height": 1847,
+      "elapsed_sec": 14.28,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 535505,
+      "counts": {
+        "line": 4295,
+        "path": 154,
+        "circle": 61,
+        "text": 621,
+        "total": 5131
+      },
+      "target_classes_count": 10,
+      "target_classes": [
+        "concrete_column",
+        "double_leaf_door",
+        "drain",
+        "glass",
+        "grid",
+        "opening",
+        "single_leaf_door",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "annotation_count": 80
+    },
+    {
+      "problem_id": "013",
+      "width": 4120,
+      "height": 3135,
+      "elapsed_sec": 11.81,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 280507,
+      "counts": {
+        "line": 2228,
+        "path": 53,
+        "circle": 27,
+        "text": 311,
+        "total": 2619
+      },
+      "target_classes_count": 6,
+      "target_classes": [
+        "concrete_column",
+        "double_leaf_door",
+        "glass",
+        "grid",
+        "single_leaf_door",
+        "wall"
+      ],
+      "annotation_count": 82
+    },
+    {
+      "problem_id": "014",
+      "width": 3326,
+      "height": 4120,
+      "elapsed_sec": 8.17,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 310665,
+      "counts": {
+        "line": 2490,
+        "path": 44,
+        "circle": 46,
+        "text": 263,
+        "total": 2843
+      },
+      "target_classes_count": 12,
+      "target_classes": [
+        "bathtub",
+        "double_leaf_door",
+        "glass",
+        "grid",
+        "opening",
+        "other_plumbing_fixture",
+        "single_leaf_door",
+        "sink",
+        "squat_toilet",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "annotation_count": 93
+    },
+    {
+      "problem_id": "015",
+      "width": 4120,
+      "height": 2071,
+      "elapsed_sec": 5.56,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 248277,
+      "counts": {
+        "line": 2245,
+        "path": 54,
+        "circle": 2,
+        "text": 61,
+        "total": 2362
+      },
+      "target_classes_count": 5,
+      "target_classes": [
+        "concrete_beam",
+        "concrete_column",
+        "elevator",
+        "glass",
+        "wall"
+      ],
+      "annotation_count": 9
+    },
+    {
+      "problem_id": "016",
+      "width": 4120,
+      "height": 2311,
+      "elapsed_sec": 18.8,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 1156066,
+      "counts": {
+        "line": 4686,
+        "path": 35,
+        "circle": 45,
+        "text": 5974,
+        "total": 10740
+      },
+      "target_classes_count": 8,
+      "target_classes": [
+        "concrete_beam",
+        "concrete_column",
+        "glass",
+        "opening",
+        "parking_space",
+        "rebar",
+        "single_leaf_door",
+        "wall"
+      ],
+      "annotation_count": 0
+    },
+    {
+      "problem_id": "017",
+      "width": 4120,
+      "height": 3477,
+      "elapsed_sec": 10.53,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 252196,
+      "counts": {
+        "line": 1973,
+        "path": 91,
+        "circle": 53,
+        "text": 176,
+        "total": 2293
+      },
+      "target_classes_count": 8,
+      "target_classes": [
+        "bathtub",
+        "concrete_column",
+        "double_leaf_door",
+        "drain",
+        "glass",
+        "opening",
+        "single_leaf_door",
+        "wall"
+      ],
+      "annotation_count": 17
+    },
+    {
+      "problem_id": "018",
+      "width": 4120,
+      "height": 3046,
+      "elapsed_sec": 5.8,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 161938,
+      "counts": {
+        "line": 1127,
+        "path": 7,
+        "circle": 24,
+        "text": 303,
+        "total": 1461
+      },
+      "target_classes_count": 4,
+      "target_classes": [
+        "concrete_beam",
+        "concrete_column",
+        "grid",
+        "steel_beam"
+      ],
+      "annotation_count": 85
+    },
+    {
+      "problem_id": "019",
+      "width": 4120,
+      "height": 2659,
+      "elapsed_sec": 11.14,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 567189,
+      "counts": {
+        "line": 4682,
+        "path": 173,
+        "circle": 12,
+        "text": 201,
+        "total": 5068
+      },
+      "target_classes_count": 11,
+      "target_classes": [
+        "bathtub",
+        "bed",
+        "chair",
+        "concrete_column",
+        "double_leaf_door",
+        "glass",
+        "opening",
+        "single_leaf_door",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "annotation_count": 10
+    },
+    {
+      "problem_id": "020",
+      "width": 4120,
+      "height": 1920,
+      "elapsed_sec": 5.54,
+      "valid": true,
+      "zero_score_fatal": false,
+      "errors": [],
+      "warnings_count": 0,
+      "svg_bytes": 245955,
+      "counts": {
+        "line": 2064,
+        "path": 10,
+        "circle": 57,
+        "text": 113,
+        "total": 2244
+      },
+      "target_classes_count": 7,
+      "target_classes": [
+        "concrete_beam",
+        "concrete_column",
+        "glass",
+        "grid",
+        "opening",
+        "single_leaf_door",
+        "wall"
+      ],
+      "annotation_count": 67
+    }
+  ]
+}

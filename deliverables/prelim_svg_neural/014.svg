@@ -1,0 +1,558 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <line x1="1183.50" y1="882.50" x2="15.00" y2="882.50" stroke="black" stroke-width="2.00"/>
+  <line x1="15.00" y1="16.50" x2="1183.50" y2="16.50" stroke="black" stroke-width="2.00"/>
+  <line x1="1171.52" y1="28.50" x2="28.50" y2="28.50" stroke="black" stroke-width="2.00"/>
+  <line x1="28.50" y1="871.39" x2="1171.52" y2="871.39" stroke="black" stroke-width="2.00"/>
+  <line x1="1183.50" y1="16.50" x2="1183.50" y2="882.50" stroke="black" stroke-width="2.00"/>
+  <line x1="15.00" y1="882.50" x2="15.00" y2="16.50" stroke="black" stroke-width="2.00"/>
+  <line x1="1171.52" y1="28.50" x2="1171.52" y2="871.39" stroke="black" stroke-width="2.00"/>
+  <line x1="28.50" y1="28.50" x2="28.50" y2="871.39" stroke="black" stroke-width="2.00"/>
+  <line x1="180.00" y1="87.00" x2="957.00" y2="87.00" stroke="black" stroke-width="2.00" data-semantic-name="annotation"/>
+  <line x1="180.00" y1="119.00" x2="957.00" y2="119.00" stroke="black" stroke-width="2.00" data-semantic-name="annotation"/>
+  <line x1="993.00" y1="155.00" x2="993.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="annotation"/>
+  <line x1="911.00" y1="834.00" x2="1171.52" y2="834.00" stroke="black" stroke-width="2.00"/>
+  <line x1="1171.52" y1="794.00" x2="911.00" y2="794.00" stroke="black" stroke-width="2.00"/>
+  <line x1="692.00" y1="149.00" x2="944.00" y2="149.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="692.00" y1="161.00" x2="944.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="692.00" y1="415.00" x2="944.00" y2="415.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="692.00" y1="427.00" x2="944.00" y2="427.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="692.00" y1="649.00" x2="944.00" y2="649.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="692.00" y1="661.00" x2="944.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="174.00" y1="166.00" x2="174.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="186.00" y1="166.00" x2="186.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="424.00" y1="166.00" x2="424.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="436.00" y1="166.00" x2="436.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="674.00" y1="166.00" x2="674.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="686.00" y1="166.00" x2="686.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="951.00" y1="166.00" x2="951.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="963.00" y1="166.00" x2="963.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="442.00" y1="149.00" x2="667.00" y2="149.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="192.00" y1="161.00" x2="417.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="442.00" y1="161.00" x2="667.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="192.00" y1="415.00" x2="417.00" y2="415.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="442.00" y1="415.00" x2="667.00" y2="415.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="192.00" y1="427.00" x2="417.00" y2="427.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="442.00" y1="427.00" x2="667.00" y2="427.00" stroke="black" stroke-width="2.06" data-semantic-name="concrete_beam"/>
+  <line x1="192.00" y1="649.00" x2="417.00" y2="649.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="442.00" y1="649.00" x2="667.00" y2="649.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="192.00" y1="661.00" x2="417.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="442.00" y1="661.00" x2="667.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="174.00" y1="432.00" x2="174.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="186.00" y1="432.00" x2="186.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="424.00" y1="432.00" x2="424.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="436.00" y1="432.00" x2="436.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="674.00" y1="432.00" x2="674.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="686.00" y1="432.00" x2="686.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="951.00" y1="432.00" x2="951.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="963.00" y1="432.00" x2="963.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="210.00" y1="447.00" x2="400.00" y2="447.00" stroke="black" stroke-width="2.00"/>
+  <line x1="233.00" y1="149.00" x2="417.00" y2="149.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_beam"/>
+  <line x1="911.00" y1="794.00" x2="911.00" y2="871.39" stroke="black" stroke-width="2.00"/>
+  <line x1="650.00" y1="125.50" x2="710.00" y2="125.50" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="927.00" y1="125.50" x2="986.75" y2="125.50" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="150.25" y1="125.50" x2="210.00" y2="125.50" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="400.00" y1="125.50" x2="460.00" y2="125.50" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="150.25" y1="625.99" x2="150.25" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="986.75" y1="625.99" x2="986.75" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="150.25" y1="125.50" x2="150.25" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="986.75" y1="125.50" x2="986.75" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="150.25" y1="391.99" x2="150.25" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="986.75" y1="391.99" x2="986.75" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="150.25" y1="185.00" x2="209.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="928.00" y1="185.00" x2="986.75" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="401.00" y1="185.00" x2="459.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="651.00" y1="185.00" x2="709.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="928.00" y1="451.00" x2="986.75" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="651.00" y1="451.00" x2="709.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="150.25" y1="685.00" x2="209.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="928.00" y1="685.00" x2="986.75" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="401.00" y1="685.00" x2="459.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="651.00" y1="685.00" x2="709.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="150.25" y1="451.00" x2="208.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="402.00" y1="451.00" x2="459.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="210.00" y1="392.00" x2="210.00" y2="447.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="400.00" y1="392.00" x2="400.00" y2="447.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="1042.00" y1="834.00" x2="1042.00" y2="871.39" stroke="black" stroke-width="2.00"/>
+  <line x1="210.00" y1="125.50" x2="210.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="460.00" y1="125.50" x2="460.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="400.00" y1="125.50" x2="400.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="710.00" y1="125.50" x2="710.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="650.00" y1="125.50" x2="650.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="927.00" y1="125.50" x2="927.00" y2="161.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="460.00" y1="392.00" x2="460.00" y2="427.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="650.00" y1="392.00" x2="650.00" y2="427.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="710.00" y1="392.00" x2="710.00" y2="427.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="927.00" y1="392.00" x2="927.00" y2="427.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="210.00" y1="626.00" x2="210.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="400.00" y1="626.00" x2="400.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="460.00" y1="626.00" x2="460.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="650.00" y1="626.00" x2="650.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="710.00" y1="626.00" x2="710.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="927.00" y1="626.00" x2="927.00" y2="661.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="180.00" y1="99.00" x2="180.00" y2="133.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="99.00" x2="430.00" y2="133.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="99.00" x2="680.00" y2="133.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="99.00" x2="957.00" y2="133.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="936.00" y1="166.00" x2="969.00" y2="166.00" stroke="black" stroke-width="2.00"/>
+  <line x1="936.00" y1="666.00" x2="969.00" y2="666.00" stroke="black" stroke-width="2.00"/>
+  <line x1="192.00" y1="149.00" x2="219.00" y2="149.00" stroke="black" stroke-width="2.00"/>
+  <line x1="167.00" y1="143.00" x2="192.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="143.00" x2="442.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="143.00" x2="692.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="944.00" y1="143.00" x2="969.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="167.00" y1="166.00" x2="192.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="166.00" x2="442.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="166.00" x2="692.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="167.00" y1="409.00" x2="192.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="409.00" x2="442.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="409.00" x2="692.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="944.00" y1="409.00" x2="969.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="167.00" y1="432.00" x2="192.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="432.00" x2="442.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="432.00" x2="692.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="944.00" y1="432.00" x2="969.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="167.00" y1="643.00" x2="192.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="643.00" x2="442.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="643.00" x2="692.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="944.00" y1="643.00" x2="969.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="167.00" y1="666.00" x2="192.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="666.00" x2="442.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="666.00" x2="692.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="186.00" y1="391.00" x2="210.00" y2="392.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="436.00" y1="391.00" x2="460.00" y2="392.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="686.00" y1="391.00" x2="710.00" y2="392.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="963.00" y1="391.00" x2="986.75" y2="391.99" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="186.00" y1="625.00" x2="210.00" y2="626.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="436.00" y1="625.00" x2="460.00" y2="626.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="686.00" y1="625.00" x2="710.00" y2="626.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="963.00" y1="625.00" x2="986.75" y2="625.99" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="400.00" y1="161.00" x2="401.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="650.00" y1="161.00" x2="651.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="927.00" y1="161.00" x2="928.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="650.00" y1="427.00" x2="651.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="927.00" y1="427.00" x2="928.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="400.00" y1="661.00" x2="401.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="650.00" y1="661.00" x2="651.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="927.00" y1="661.00" x2="928.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="210.00" y1="161.00" x2="209.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="460.00" y1="161.00" x2="459.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="710.00" y1="161.00" x2="709.00" y2="185.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="460.00" y1="427.00" x2="459.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="710.00" y1="427.00" x2="709.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="210.00" y1="661.00" x2="209.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="460.00" y1="661.00" x2="459.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="710.00" y1="661.00" x2="709.00" y2="685.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="174.00" y1="391.00" x2="150.25" y2="391.99" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="424.00" y1="391.00" x2="400.00" y2="392.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="674.00" y1="391.00" x2="650.00" y2="392.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="951.00" y1="391.00" x2="927.00" y2="392.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="174.00" y1="625.00" x2="150.25" y2="625.99" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="424.00" y1="625.00" x2="400.00" y2="626.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="674.00" y1="625.00" x2="650.00" y2="626.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="951.00" y1="625.00" x2="927.00" y2="626.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="167.00" y1="143.00" x2="167.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="192.00" y1="143.00" x2="192.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="143.00" x2="417.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="442.00" y1="143.00" x2="442.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="143.00" x2="667.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="692.00" y1="143.00" x2="692.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="944.00" y1="143.00" x2="944.00" y2="166.00" stroke="black" stroke-width="2.09" data-semantic-name="concrete_column"/>
+  <line x1="969.00" y1="143.00" x2="969.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="167.00" y1="409.00" x2="167.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="192.00" y1="409.00" x2="192.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="409.00" x2="417.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="442.00" y1="409.00" x2="442.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="409.00" x2="667.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="692.00" y1="409.00" x2="692.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="944.00" y1="409.00" x2="944.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="969.00" y1="409.00" x2="969.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="167.00" y1="643.00" x2="167.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="192.00" y1="643.00" x2="192.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="417.00" y1="643.00" x2="417.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="442.00" y1="643.00" x2="442.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="667.00" y1="643.00" x2="667.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="692.00" y1="643.00" x2="692.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="944.00" y1="643.00" x2="944.00" y2="666.00" stroke="black" stroke-width="2.09" data-semantic-name="concrete_column"/>
+  <line x1="969.00" y1="643.00" x2="969.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="460.00" y1="155.00" x2="442.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="460.00" y1="421.00" x2="442.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="460.00" y1="655.00" x2="442.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="204.00" y1="155.00" x2="219.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="138.00" y1="155.00" x2="124.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="144.00" y1="155.00" x2="158.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="184.00" y1="155.00" x2="198.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="222.57" y1="155.00" x2="238.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="244.00" y1="155.00" x2="258.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="264.00" y1="155.00" x2="278.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="284.00" y1="155.00" x2="298.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="304.00" y1="155.00" x2="318.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="324.00" y1="155.00" x2="338.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="344.00" y1="155.00" x2="358.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="364.00" y1="155.00" x2="378.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="384.00" y1="155.00" x2="400.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="424.00" y1="155.00" x2="438.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="464.00" y1="155.00" x2="478.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="484.00" y1="155.00" x2="498.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="504.00" y1="155.00" x2="518.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="524.00" y1="155.00" x2="538.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="544.00" y1="155.00" x2="558.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="564.00" y1="155.00" x2="578.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="584.00" y1="155.00" x2="598.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="604.00" y1="155.00" x2="618.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="624.00" y1="155.00" x2="638.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="644.00" y1="155.00" x2="658.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="684.00" y1="155.00" x2="698.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="704.00" y1="155.00" x2="718.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="724.00" y1="155.00" x2="738.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="744.00" y1="155.00" x2="758.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="764.00" y1="155.00" x2="778.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="784.00" y1="155.00" x2="798.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="804.00" y1="155.00" x2="818.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="824.00" y1="155.00" x2="838.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="844.00" y1="155.00" x2="858.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="864.00" y1="155.00" x2="878.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="884.00" y1="155.00" x2="898.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="904.00" y1="155.00" x2="918.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="155.00" x2="944.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="964.00" y1="155.00" x2="978.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="138.00" y1="421.00" x2="124.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="144.00" y1="421.00" x2="158.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="184.00" y1="421.00" x2="198.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="204.00" y1="421.00" x2="218.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="224.00" y1="421.00" x2="238.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="244.00" y1="421.00" x2="258.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="264.00" y1="421.00" x2="278.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="284.00" y1="421.00" x2="298.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="304.00" y1="421.00" x2="318.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="324.00" y1="421.00" x2="338.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="344.00" y1="421.00" x2="358.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="364.00" y1="421.00" x2="378.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="384.00" y1="421.00" x2="400.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="424.00" y1="421.00" x2="438.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="484.00" y1="421.00" x2="498.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="504.00" y1="421.00" x2="518.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="524.00" y1="421.00" x2="538.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="544.00" y1="421.00" x2="558.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="564.00" y1="421.00" x2="578.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="584.00" y1="421.00" x2="598.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="604.00" y1="421.00" x2="618.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="624.00" y1="421.00" x2="638.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="644.00" y1="421.00" x2="658.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="684.00" y1="421.00" x2="698.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="704.00" y1="421.00" x2="718.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="724.00" y1="421.00" x2="738.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="744.00" y1="421.00" x2="758.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="764.00" y1="421.00" x2="778.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="784.00" y1="421.00" x2="798.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="804.00" y1="421.00" x2="818.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="824.00" y1="421.00" x2="838.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="844.00" y1="421.00" x2="858.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="864.00" y1="421.00" x2="878.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="884.00" y1="421.00" x2="898.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="904.00" y1="421.00" x2="918.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="964.00" y1="421.00" x2="978.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="138.00" y1="655.00" x2="124.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="144.00" y1="655.00" x2="158.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="184.00" y1="655.00" x2="198.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="204.00" y1="655.00" x2="218.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="224.00" y1="655.00" x2="238.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="244.00" y1="655.00" x2="258.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="264.00" y1="655.00" x2="278.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="284.00" y1="655.00" x2="298.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="304.00" y1="655.00" x2="318.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="324.00" y1="655.00" x2="338.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="344.00" y1="655.00" x2="358.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="364.00" y1="655.00" x2="378.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="384.00" y1="655.00" x2="400.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="424.00" y1="655.00" x2="438.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="464.00" y1="655.00" x2="478.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="484.00" y1="655.00" x2="498.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="504.00" y1="655.00" x2="518.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="524.00" y1="655.00" x2="538.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="544.00" y1="655.00" x2="558.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="564.00" y1="655.00" x2="578.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="584.00" y1="655.00" x2="598.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="604.00" y1="655.00" x2="618.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="624.00" y1="655.00" x2="638.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="644.00" y1="655.00" x2="658.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="684.00" y1="655.00" x2="698.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="704.00" y1="655.00" x2="718.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="724.00" y1="655.00" x2="738.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="744.00" y1="655.00" x2="758.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="764.00" y1="655.00" x2="778.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="784.00" y1="655.00" x2="798.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="804.00" y1="655.00" x2="818.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="824.00" y1="655.00" x2="838.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="844.00" y1="655.00" x2="858.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="864.00" y1="655.00" x2="878.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="884.00" y1="655.00" x2="898.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="904.00" y1="655.00" x2="918.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="655.00" x2="944.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="964.00" y1="655.00" x2="978.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="159.00" x2="180.00" y2="173.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="159.00" x2="430.00" y2="173.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="159.00" x2="680.00" y2="173.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="159.00" x2="957.00" y2="173.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="179.00" x2="180.00" y2="193.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="179.00" x2="430.00" y2="193.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="179.00" x2="680.00" y2="193.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="179.00" x2="957.00" y2="193.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="199.00" x2="180.00" y2="213.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="199.00" x2="430.00" y2="213.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="199.00" x2="680.00" y2="213.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="199.00" x2="957.00" y2="213.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="219.00" x2="180.00" y2="233.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="219.00" x2="430.00" y2="233.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="219.00" x2="680.00" y2="233.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="219.00" x2="957.00" y2="233.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="239.00" x2="180.00" y2="253.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="239.00" x2="430.00" y2="253.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="239.00" x2="680.00" y2="253.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="239.00" x2="957.00" y2="253.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="259.00" x2="180.00" y2="273.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="259.00" x2="430.00" y2="273.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="259.00" x2="680.00" y2="273.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="259.00" x2="957.00" y2="273.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="279.00" x2="180.00" y2="293.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="279.00" x2="430.00" y2="293.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="279.00" x2="680.00" y2="293.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="279.00" x2="957.00" y2="293.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="299.00" x2="180.00" y2="313.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="299.00" x2="430.00" y2="313.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="299.00" x2="680.00" y2="313.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="299.00" x2="957.00" y2="313.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="319.00" x2="180.00" y2="333.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="319.00" x2="430.00" y2="333.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="319.00" x2="680.00" y2="333.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="319.00" x2="957.00" y2="333.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="339.00" x2="180.00" y2="353.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="339.00" x2="430.00" y2="353.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="339.00" x2="680.00" y2="353.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="339.00" x2="957.00" y2="353.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="359.00" x2="180.00" y2="373.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="359.00" x2="430.00" y2="373.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="359.00" x2="680.00" y2="373.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="359.00" x2="957.00" y2="373.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="459.00" x2="180.00" y2="473.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="459.00" x2="430.00" y2="473.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="459.00" x2="680.00" y2="473.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="459.00" x2="957.00" y2="473.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="479.00" x2="180.00" y2="493.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="479.00" x2="430.00" y2="493.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="479.00" x2="680.00" y2="493.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="479.00" x2="957.00" y2="493.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="499.00" x2="180.00" y2="513.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="499.00" x2="430.00" y2="513.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="499.00" x2="680.00" y2="513.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="499.00" x2="957.00" y2="513.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="519.00" x2="180.00" y2="533.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="519.00" x2="430.00" y2="533.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="519.00" x2="680.00" y2="533.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="519.00" x2="957.00" y2="533.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="539.00" x2="180.00" y2="553.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="539.00" x2="430.00" y2="553.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="539.00" x2="680.00" y2="553.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="539.00" x2="957.00" y2="553.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="559.00" x2="180.00" y2="573.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="559.00" x2="430.00" y2="573.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="559.00" x2="680.00" y2="573.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="559.00" x2="957.00" y2="573.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="579.00" x2="180.00" y2="593.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="579.00" x2="430.00" y2="593.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="579.00" x2="680.00" y2="593.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="579.00" x2="957.00" y2="593.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="599.00" x2="180.00" y2="613.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="599.00" x2="430.00" y2="613.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="599.00" x2="680.00" y2="613.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="599.00" x2="957.00" y2="613.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="619.00" x2="180.00" y2="633.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="619.00" x2="430.00" y2="633.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="619.00" x2="680.00" y2="633.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="619.00" x2="957.00" y2="633.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="659.00" x2="180.00" y2="673.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="659.00" x2="430.00" y2="673.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="659.00" x2="680.00" y2="673.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="659.00" x2="957.00" y2="673.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="679.00" x2="180.00" y2="693.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="679.00" x2="430.00" y2="693.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="679.00" x2="680.00" y2="693.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="679.00" x2="957.00" y2="693.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="404.00" y1="155.00" x2="417.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="404.00" y1="421.00" x2="417.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="404.00" y1="655.00" x2="417.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="944.00" y1="421.00" x2="957.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="421.00" x2="180.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="421.00" x2="680.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="986.75" y1="155.00" x2="999.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="986.75" y1="421.00" x2="999.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="986.75" y1="655.00" x2="999.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="174.00" y1="391.00" x2="186.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="424.00" y1="391.00" x2="436.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="674.00" y1="391.00" x2="686.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="951.00" y1="391.00" x2="963.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="174.00" y1="625.00" x2="186.00" y2="625.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="424.00" y1="625.00" x2="436.00" y2="625.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="674.00" y1="625.00" x2="686.00" y2="625.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="951.00" y1="625.00" x2="963.00" y2="625.00" stroke="black" stroke-width="2.00" data-semantic-name="foundation"/>
+  <line x1="180.00" y1="81.00" x2="180.00" y2="93.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="81.00" x2="957.00" y2="93.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="379.00" x2="180.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="379.00" x2="430.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="379.00" x2="680.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="379.00" x2="957.00" y2="391.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="439.00" x2="180.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="439.00" x2="430.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="439.00" x2="680.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="439.00" x2="957.00" y2="451.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="699.00" x2="180.00" y2="711.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="699.00" x2="430.00" y2="711.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="699.00" x2="680.00" y2="711.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="699.00" x2="957.00" y2="711.00" stroke="black" stroke-width="2.00"/>
+  <line x1="180.00" y1="155.00" x2="167.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="155.00" x2="667.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="938.00" y1="155.00" x2="927.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="421.00" x2="167.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="421.00" x2="667.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="938.00" y1="421.00" x2="927.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="655.00" x2="167.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="655.00" x2="667.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="938.00" y1="655.00" x2="927.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="421.00" x2="430.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="421.00" x2="957.00" y2="432.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="191.00" y1="176.00" x2="192.00" y2="166.00" stroke="black" stroke-width="2.00"/>
+  <line x1="441.00" y1="176.00" x2="442.00" y2="166.00" stroke="black" stroke-width="2.00"/>
+  <line x1="691.00" y1="176.00" x2="692.00" y2="166.00" stroke="black" stroke-width="2.00"/>
+  <line x1="191.00" y1="676.00" x2="192.00" y2="666.00" stroke="black" stroke-width="2.00"/>
+  <line x1="441.00" y1="676.00" x2="442.00" y2="666.00" stroke="black" stroke-width="2.00"/>
+  <line x1="691.00" y1="676.00" x2="692.00" y2="666.00" stroke="black" stroke-width="2.00"/>
+  <line x1="180.00" y1="155.00" x2="180.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="155.00" x2="430.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="155.00" x2="680.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="155.00" x2="957.00" y2="143.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="399.00" x2="180.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="399.00" x2="430.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="399.00" x2="680.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="399.00" x2="957.00" y2="409.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="180.00" y1="655.00" x2="180.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="430.00" y1="655.00" x2="430.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="680.00" y1="655.00" x2="680.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="957.00" y1="655.00" x2="957.00" y2="643.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="946.00" y1="175.00" x2="945.00" y2="166.00" stroke="black" stroke-width="2.00"/>
+  <line x1="946.00" y1="675.00" x2="945.00" y2="666.00" stroke="black" stroke-width="2.00"/>
+  <line x1="233.00" y1="149.00" x2="224.00" y2="150.00" stroke="black" stroke-width="2.00"/>
+  <line x1="1004.00" y1="155.00" x2="1013.00" y2="155.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="1004.00" y1="421.00" x2="1013.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="1004.00" y1="655.00" x2="1013.00" y2="655.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="936.00" y1="166.00" x2="932.00" y2="174.00" stroke="black" stroke-width="2.00"/>
+  <line x1="936.00" y1="666.00" x2="932.00" y2="674.00" stroke="black" stroke-width="2.00"/>
+  <line x1="205.00" y1="172.00" x2="201.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="455.00" y1="172.00" x2="451.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="705.00" y1="172.00" x2="701.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="205.00" y1="672.00" x2="201.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="455.00" y1="672.00" x2="451.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="705.00" y1="672.00" x2="701.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="222.57" y1="155.00" x2="224.00" y2="150.00" stroke="black" stroke-width="2.00"/>
+  <line x1="201.00" y1="179.00" x2="194.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="451.00" y1="179.00" x2="444.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="701.00" y1="179.00" x2="694.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="936.00" y1="179.00" x2="943.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="201.00" y1="679.00" x2="194.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="451.00" y1="679.00" x2="444.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="701.00" y1="679.00" x2="694.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="936.00" y1="679.00" x2="943.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="932.00" y1="174.00" x2="936.00" y2="179.00" stroke="black" stroke-width="2.00"/>
+  <line x1="932.00" y1="674.00" x2="936.00" y2="679.00" stroke="black" stroke-width="2.00"/>
+  <line x1="467.00" y1="421.00" x2="466.00" y2="427.00" stroke="black" stroke-width="2.00"/>
+  <line x1="219.00" y1="149.00" x2="219.00" y2="155.00" stroke="black" stroke-width="2.00"/>
+  <line x1="233.00" y1="149.00" x2="233.00" y2="155.00" stroke="black" stroke-width="2.83"/>
+  <line x1="473.00" y1="421.00" x2="473.00" y2="427.00" stroke="black" stroke-width="2.00"/>
+  <line x1="478.00" y1="421.00" x2="478.00" y2="427.00" stroke="black" stroke-width="2.00"/>
+  <line x1="227.00" y1="158.00" x2="222.00" y2="157.00" stroke="black" stroke-width="2.00"/>
+  <line x1="219.00" y1="149.00" x2="224.00" y2="150.00" stroke="black" stroke-width="2.00"/>
+  <line x1="473.00" y1="421.00" x2="478.00" y2="421.00" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <line x1="943.00" y1="179.00" x2="946.00" y2="175.00" stroke="black" stroke-width="2.00"/>
+  <line x1="943.00" y1="679.00" x2="946.00" y2="675.00" stroke="black" stroke-width="2.00"/>
+  <line x1="945.00" y1="166.00" x2="969.00" y2="166.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <line x1="210.00" y1="447.00" x2="210.00" y2="451.00" stroke="black" stroke-width="1.00" data-semantic-name="foundation"/>
+  <line x1="400.00" y1="447.00" x2="400.00" y2="451.00" stroke="black" stroke-width="1.00" data-semantic-name="foundation"/>
+  <line x1="945.00" y1="666.00" x2="969.00" y2="666.00" stroke="black" stroke-width="2.00" data-semantic-name="concrete_column"/>
+  <path d="M 692.29 166.55 A 8.90 8.90 0 0 1 705.03 171.99" fill="none" stroke="black" stroke-width="2.00"/>
+  <path d="M 192.29 666.55 A 8.90 8.90 0 0 1 205.03 671.99" fill="none" stroke="black" stroke-width="2.00"/>
+  <path d="M 692.29 666.55 A 8.90 8.90 0 0 1 705.03 671.99" fill="none" stroke="black" stroke-width="2.00"/>
+  <path d="M 192.29 166.55 A 8.90 8.90 0 0 1 205.03 171.99" fill="none" stroke="black" stroke-width="2.00"/>
+  <path d="M 442.29 166.55 A 8.90 8.90 0 0 1 455.03 171.99" fill="none" stroke="black" stroke-width="2.00"/>
+  <path d="M 442.29 666.55 A 8.90 8.90 0 0 1 455.03 671.99" fill="none" stroke="black" stroke-width="2.00"/>
+  <circle cx="109.56" cy="421.18" r="14.00" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <circle cx="109.59" cy="154.51" r="13.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <circle cx="109.59" cy="654.51" r="13.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <circle cx="179.59" cy="724.51" r="13.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <circle cx="429.59" cy="724.51" r="13.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <circle cx="679.59" cy="724.51" r="13.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <circle cx="957.28" cy="724.52" r="13.92" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="grid"/>
+  <circle cx="939.33" cy="136.54" r="7.01" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="939.33" cy="636.54" r="7.01" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="975.28" cy="172.48" r="7.00" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="975.28" cy="672.48" r="7.00" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="975.30" cy="136.50" r="6.99" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="975.30" cy="636.50" r="6.99" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="939.31" cy="439.12" r="6.98" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="939.30" cy="403.18" r="6.98" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="975.28" cy="403.15" r="6.97" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="975.28" cy="439.15" r="6.97" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="197.57" cy="136.54" r="6.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="447.57" cy="136.54" r="6.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="697.57" cy="136.54" r="6.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="197.57" cy="636.54" r="6.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="447.57" cy="636.54" r="6.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="697.57" cy="636.54" r="6.96" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="161.63" cy="172.47" r="6.95" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="411.63" cy="172.47" r="6.95" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="661.63" cy="172.47" r="6.95" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="161.63" cy="672.47" r="6.95" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="411.63" cy="672.47" r="6.95" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="661.63" cy="672.47" r="6.95" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="161.60" cy="136.50" r="6.94" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="411.60" cy="136.50" r="6.94" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="661.60" cy="136.50" r="6.94" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="161.60" cy="636.50" r="6.94" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="411.60" cy="636.50" r="6.94" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="661.60" cy="636.50" r="6.94" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="197.52" cy="439.11" r="6.90" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="447.52" cy="439.11" r="6.90" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="697.52" cy="439.11" r="6.90" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="197.53" cy="403.16" r="6.90" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="447.53" cy="403.16" r="6.90" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="697.53" cy="403.16" r="6.90" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="161.54" cy="403.14" r="6.89" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="411.54" cy="403.14" r="6.89" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="661.54" cy="403.14" r="6.89" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="161.54" cy="439.14" r="6.89" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="411.54" cy="439.14" r="6.89" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="661.54" cy="439.14" r="6.89" fill="none" stroke="black" stroke-width="2.00" data-semantic-name="pile"/>
+  <circle cx="939.33" cy="173.46" r="7.01" fill="none" stroke="black" stroke-width="1.00" data-semantic-name="pile"/>
+  <circle cx="939.33" cy="673.46" r="7.01" fill="none" stroke="black" stroke-width="1.00" data-semantic-name="pile"/>
+  <text x="285.00" y="464.80" font-size="10.20" fill="black" stroke="none">8巳22</text>
+  <text x="1057.00" y="857.80" font-size="10.20" fill="black" stroke="none">1:1閬</text>
+  <text x="986.80" y="553.00" font-size="10.20" fill="black" stroke="none" transform="rotate(-90.00 986.80 553.00)">42閬</text>
+  <text x="926.00" y="821.00" font-size="16.00" fill="black" stroke="none">Framing Plan 014</text>
+  <text x="549.00" y="81.00" font-size="13.00" fill="black" stroke="none">14000</text>
+  <text x="988.00" y="304.00" font-size="13.00" fill="black" stroke="none" transform="rotate(-90.00 988.00 304.00)">4800</text>
+  <text x="803.00" y="113.00" font-size="13.00" fill="black" stroke="none">5000</text>
+  <text x="289.00" y="113.00" font-size="13.00" fill="black" stroke="none">4500</text>
+  <text x="539.00" y="113.00" font-size="13.00" fill="black" stroke="none">4500</text>
+  <text x="926.00" y="859.00" font-size="13.00" fill="black" stroke="none">S-014</text>
+  <text x="801.00" y="141.00" font-size="13.00" fill="black" stroke="none">KL3</text>
+  <text x="537.00" y="141.00" font-size="13.00" fill="black" stroke="none">KL2</text>
+  <text x="416.00" y="302.00" font-size="13.00" fill="black" stroke="none" transform="rotate(-90.00 416.00 302.00)">KL2</text>
+  <text x="287.00" y="141.00" font-size="13.00" fill="black" stroke="none">KL1</text>
+  <text x="215.00" y="160.00" font-size="12.00" fill="black" stroke="none">JC1</text>
+  <text x="465.00" y="427.00" font-size="12.00" fill="black" stroke="none">ZH</text>
+  <text x="105.00" y="427.00" font-size="14.00" fill="black" stroke="none">B</text>
+  <text x="105.00" y="660.00" font-size="14.00" fill="black" stroke="none">C</text>
+  <text x="105.00" y="160.00" font-size="14.00" fill="black" stroke="none">A</text>
+  <text x="676.00" y="730.00" font-size="14.00" fill="black" stroke="none">3</text>
+  <text x="426.00" y="730.00" font-size="14.00" fill="black" stroke="none">2</text>
+  <text x="953.00" y="730.00" font-size="14.00" fill="black" stroke="none">4</text>
+  <text x="176.00" y="730.00" font-size="14.00" fill="black" stroke="none">1</text>
+</svg>

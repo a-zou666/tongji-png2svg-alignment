@@ -1,0 +1,240 @@
+{
+  "label": "after_rules_same_ruler",
+  "mean": {
+    "vector_f1": 0.9931,
+    "semantic_macro_f1": 0.3754,
+    "render_f1": 0.9939,
+    "text_f1": 0.5584,
+    "total_score": 76.451
+  },
+  "samples": [
+    {
+      "problem_id": "001",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.998447,
+      "semantic_macro_f1": 0.410303,
+      "render_f1": 0.998494,
+      "text_f1": 0.703911,
+      "total_score": 79.26,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "concrete_column": 0.0,
+        "double_leaf_door": 0.9684,
+        "glass": 0.2157,
+        "grid": 0.8989,
+        "opening": 0.0,
+        "single_leaf_door": 0.9825,
+        "stairs": 0.3956,
+        "steel_beam": 0.0,
+        "wall": 0.642
+      }
+    },
+    {
+      "problem_id": "002",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.987529,
+      "semantic_macro_f1": 0.504086,
+      "render_f1": 0.983411,
+      "text_f1": 0.584958,
+      "total_score": 80.14,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "concrete_column": 0.0,
+        "double_leaf_door": 0.9769,
+        "elevator": 0.9285,
+        "glass": 0.0801,
+        "grid": 0.8887,
+        "opening": 0.2383,
+        "single_leaf_door": 0.9755,
+        "stairs": 0.9581,
+        "steel_beam": 0.0,
+        "wall": 0.4989
+      }
+    },
+    {
+      "problem_id": "003",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.997608,
+      "semantic_macro_f1": 0.572918,
+      "render_f1": 0.997918,
+      "text_f1": 0.710938,
+      "total_score": 84.16,
+      "per_class_f1": {
+        "concrete_column": 0.0,
+        "double_leaf_door": 0.8148,
+        "elevator": 0.3925,
+        "glass": 0.4565,
+        "grid": 0.9255,
+        "opening": 0.0,
+        "single_leaf_door": 0.9631,
+        "stairs": 0.9282,
+        "wall": 0.6755
+      }
+    },
+    {
+      "problem_id": "004",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.991144,
+      "semantic_macro_f1": 0.550048,
+      "render_f1": 0.993214,
+      "text_f1": 0.308316,
+      "total_score": 79.09,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "concrete_column": 0.0384,
+        "double_leaf_door": 0.8923,
+        "elevator": 0.5321,
+        "glass": 0.1325,
+        "grid": 0.8566,
+        "opening": 0.0,
+        "other_plumbing_fixture": 0.6891,
+        "single_leaf_door": 0.8701,
+        "sink": 1.0,
+        "sofa": 0.7956,
+        "squat_toilet": 1.0,
+        "stairs": 0.6033,
+        "steel_beam": 0.0,
+        "table": 0.3114,
+        "urinal": 0.9981,
+        "wall": 0.6312
+      }
+    },
+    {
+      "problem_id": "005",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.994469,
+      "semantic_macro_f1": 0.522171,
+      "render_f1": 0.995673,
+      "text_f1": 0.364279,
+      "total_score": 79.0,
+      "per_class_f1": {
+        "bathtub": 0.9759,
+        "bed": 0.782,
+        "chair": 0.1225,
+        "concrete_beam": 0.0,
+        "concrete_column": 0.3182,
+        "double_leaf_door": 0.9834,
+        "elevator": 0.9527,
+        "glass": 0.2345,
+        "grid": 0.8467,
+        "opening": 0.0,
+        "other_plumbing_fixture": 0.5465,
+        "rebar": 0.0,
+        "single_leaf_door": 0.8567,
+        "sink": 1.0,
+        "squat_toilet": 1.0,
+        "stairs": 0.2032,
+        "steel_beam": 0.0,
+        "steel_column": 0.0,
+        "table": 0.2648,
+        "toilet": 0.9524,
+        "urinal": 0.9984,
+        "wall": 0.4498
+      }
+    },
+    {
+      "problem_id": "006",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.99867,
+      "semantic_macro_f1": 0.30417,
+      "render_f1": 0.998521,
+      "text_f1": 0.791209,
+      "total_score": 76.95,
+      "per_class_f1": {
+        "concrete_beam": 0.0961,
+        "concrete_column": 0.4838,
+        "drain": 0.2056,
+        "glass": 0.7722,
+        "opening": 0.0,
+        "rebar": 0.0,
+        "stairs": 0.8822,
+        "steel_beam": 0.0,
+        "wall": 0.2976
+      }
+    },
+    {
+      "problem_id": "007",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.995741,
+      "semantic_macro_f1": 0.289144,
+      "render_f1": 0.996734,
+      "text_f1": 0.6499,
+      "total_score": 74.94,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "concrete_column": 0.6444,
+        "foundation": 0.8742,
+        "grid": 0.7945,
+        "opening": 0.0,
+        "steel_beam": 0.0,
+        "steel_column": 0.0,
+        "wall": 0.0
+      }
+    },
+    {
+      "problem_id": "008",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.988839,
+      "semantic_macro_f1": 0.234678,
+      "render_f1": 0.990968,
+      "text_f1": 0.86921,
+      "total_score": 75.11,
+      "per_class_f1": {
+        "concrete_beam": 0.7118,
+        "concrete_column": 0.4261,
+        "opening": 0.0,
+        "rebar": 0.0355,
+        "steel_beam": 0.0
+      }
+    },
+    {
+      "problem_id": "009",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.992678,
+      "semantic_macro_f1": 0.17274,
+      "render_f1": 0.99435,
+      "text_f1": 0.377218,
+      "total_score": 68.55,
+      "per_class_f1": {
+        "concrete_beam": 0.2781,
+        "concrete_column": 0.1958,
+        "glass": 0.0,
+        "grid": 0.9255,
+        "opening": 0.0185,
+        "rebar": 0.0,
+        "steel_beam": 0.0959,
+        "steel_column": 0.0,
+        "wall": 0.0407
+      }
+    },
+    {
+      "problem_id": "010",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.986313,
+      "semantic_macro_f1": 0.194119,
+      "render_f1": 0.98972,
+      "text_f1": 0.223568,
+      "total_score": 67.31,
+      "per_class_f1": {
+        "concrete_beam": 0.4004,
+        "concrete_column": 0.1367,
+        "glass": 0.0,
+        "grid": 0.9154,
+        "opening": 0.0592,
+        "rebar": 0.008,
+        "steel_beam": 0.0333,
+        "steel_column": 0.0
+      }
+    }
+  ]
+}

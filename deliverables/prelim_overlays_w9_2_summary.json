@@ -1,0 +1,501 @@
+{
+  "zip_path": "deliverables\\tianchi_532537_w9_2_submission.zip",
+  "zip_bytes": 1019207,
+  "zip_mb": 0.972,
+  "flat_entries_count": 20,
+  "verified_ids": [
+    "001.svg",
+    "002.svg",
+    "003.svg",
+    "004.svg",
+    "005.svg",
+    "006.svg",
+    "007.svg",
+    "008.svg",
+    "009.svg",
+    "010.svg",
+    "011.svg",
+    "012.svg",
+    "013.svg",
+    "014.svg",
+    "015.svg",
+    "016.svg",
+    "017.svg",
+    "018.svg",
+    "019.svg",
+    "020.svg"
+  ],
+  "total_bad_arcs": 0,
+  "total_bad_semantics": 0,
+  "total_non_150_stroke_widths": 0,
+  "per_drawing": {
+    "001": {
+      "counts": {
+        "line": 3621,
+        "path": 206,
+        "circle": 45
+      },
+      "stroke_widths": {
+        "1.50": 3872
+      },
+      "semantics": {
+        "wall": 735,
+        "grid": 14,
+        "annotation": 136,
+        "glass": 82,
+        "concrete_column": 387,
+        "table": 7,
+        "opening": 12,
+        "stairs": 18,
+        "double_leaf_door": 28,
+        "single_leaf_door": 42
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "002": {
+      "counts": {
+        "line": 3898,
+        "path": 297,
+        "circle": 51
+      },
+      "stroke_widths": {
+        "1.50": 4246
+      },
+      "semantics": {
+        "annotation": 195,
+        "grid": 82,
+        "concrete_column": 197,
+        "wall": 434,
+        "glass": 172,
+        "parking_space": 75,
+        "other_door": 2,
+        "single_leaf_door": 58,
+        "bathtub": 4,
+        "double_leaf_door": 77,
+        "table": 8
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "003": {
+      "counts": {
+        "line": 3132,
+        "path": 569,
+        "circle": 42
+      },
+      "stroke_widths": {
+        "1.50": 3743
+      },
+      "semantics": {
+        "annotation": 144,
+        "grid": 19,
+        "wall": 737,
+        "glass": 69,
+        "concrete_column": 19,
+        "parking_space": 5,
+        "opening": 30,
+        "other_plumbing_fixture": 10,
+        "elevator": 13,
+        "bathtub": 62,
+        "other_door": 2,
+        "single_leaf_door": 54,
+        "sink": 723,
+        "drain": 4
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "004": {
+      "counts": {
+        "line": 1239,
+        "path": 123,
+        "circle": 16
+      },
+      "stroke_widths": {
+        "1.50": 1378
+      },
+      "semantics": {
+        "annotation": 55,
+        "wall": 238,
+        "grid": 11,
+        "glass": 80,
+        "stairs": 78,
+        "opening": 50,
+        "elevator": 26,
+        "single_leaf_door": 6,
+        "double_leaf_door": 4
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "005": {
+      "counts": {
+        "line": 3404,
+        "path": 392,
+        "circle": 49
+      },
+      "stroke_widths": {
+        "1.50": 3845
+      },
+      "semantics": {
+        "grid": 29,
+        "annotation": 169,
+        "wall": 722,
+        "glass": 71,
+        "single_leaf_door": 34,
+        "sofa": 29,
+        "stairs": 7,
+        "double_leaf_door": 16,
+        "sink": 111,
+        "toilet": 33,
+        "drain": 1
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "006": {
+      "counts": {
+        "line": 2574,
+        "path": 253,
+        "circle": 67
+      },
+      "stroke_widths": {
+        "1.50": 2894
+      },
+      "semantics": {
+        "annotation": 111,
+        "grid": 29,
+        "concrete_column": 287,
+        "wall": 565,
+        "glass": 144,
+        "stairs": 159,
+        "bathtub": 229,
+        "single_leaf_door": 101,
+        "double_leaf_door": 13
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "007": {
+      "counts": {
+        "line": 1536,
+        "path": 156,
+        "circle": 14
+      },
+      "stroke_widths": {
+        "1.50": 1706
+      },
+      "semantics": {
+        "annotation": 39,
+        "wall": 495,
+        "glass": 37,
+        "stairs": 153,
+        "other_plumbing_fixture": 4,
+        "single_leaf_door": 82,
+        "sink": 30
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "008": {
+      "counts": {
+        "line": 3318,
+        "path": 225,
+        "circle": 36
+      },
+      "stroke_widths": {
+        "1.50": 3579
+      },
+      "semantics": {
+        "annotation": 166,
+        "glass": 139,
+        "wall": 664,
+        "grid": 25,
+        "concrete_beam": 8,
+        "concrete_column": 118,
+        "stairs": 104,
+        "single_leaf_door": 58,
+        "opening": 12,
+        "elevator": 11,
+        "parking_space": 12,
+        "double_leaf_door": 6
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "009": {
+      "counts": {
+        "line": 923,
+        "path": 44
+      },
+      "stroke_widths": {
+        "1.50": 967
+      },
+      "semantics": {
+        "wall": 278,
+        "glass": 85,
+        "concrete_column": 14,
+        "opening": 34,
+        "elevator": 8,
+        "single_leaf_door": 20
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "010": {
+      "counts": {
+        "line": 5413,
+        "path": 628,
+        "circle": 23
+      },
+      "stroke_widths": {
+        "1.50": 6064
+      },
+      "semantics": {
+        "wall": 1077,
+        "stairs": 48,
+        "glass": 78,
+        "elevator": 63,
+        "annotation": 7,
+        "bathtub": 235,
+        "single_leaf_door": 100,
+        "opening": 28,
+        "squat_toilet": 230,
+        "concrete_column": 190,
+        "toilet": 321,
+        "sink": 8
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "011": {
+      "counts": {
+        "line": 2699,
+        "path": 180,
+        "circle": 27
+      },
+      "stroke_widths": {
+        "1.50": 2906
+      },
+      "semantics": {
+        "wall": 533,
+        "annotation": 13,
+        "glass": 43,
+        "concrete_column": 28,
+        "opening": 9,
+        "stairs": 55,
+        "elevator": 21,
+        "single_leaf_door": 52,
+        "double_leaf_door": 25,
+        "toilet": 122,
+        "chair": 1044,
+        "table": 22
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "012": {
+      "counts": {
+        "line": 3696,
+        "path": 315,
+        "circle": 58
+      },
+      "stroke_widths": {
+        "1.50": 4069
+      },
+      "semantics": {
+        "annotation": 134,
+        "wall": 822,
+        "glass": 179,
+        "grid": 46,
+        "concrete_column": 50,
+        "opening": 20,
+        "stairs": 34,
+        "table": 11,
+        "single_leaf_door": 75,
+        "double_leaf_door": 4,
+        "drain": 3
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "013": {
+      "counts": {
+        "line": 1993,
+        "path": 141,
+        "circle": 27
+      },
+      "stroke_widths": {
+        "1.50": 2161
+      },
+      "semantics": {
+        "wall": 517,
+        "annotation": 86,
+        "glass": 21,
+        "grid": 6,
+        "concrete_column": 26,
+        "double_leaf_door": 8
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "014": {
+      "counts": {
+        "line": 2091,
+        "path": 371,
+        "circle": 37
+      },
+      "stroke_widths": {
+        "1.50": 2499
+      },
+      "semantics": {
+        "annotation": 158,
+        "grid": 24,
+        "wall": 373,
+        "glass": 72,
+        "opening": 13,
+        "stairs": 92,
+        "other_plumbing_fixture": 12,
+        "single_leaf_door": 30,
+        "squat_toilet": 113,
+        "sink": 292
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "015": {
+      "counts": {
+        "line": 1674,
+        "path": 195,
+        "circle": 69
+      },
+      "stroke_widths": {
+        "1.50": 1938
+      },
+      "semantics": {
+        "annotation": 16,
+        "glass": 34,
+        "wall": 681,
+        "concrete_column": 116,
+        "parking_space": 8,
+        "stairs": 5,
+        "elevator": 17
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "016": {
+      "counts": {
+        "line": 3807,
+        "path": 274,
+        "circle": 48
+      },
+      "stroke_widths": {
+        "1.50": 4129
+      },
+      "semantics": {
+        "annotation": 121,
+        "concrete_beam": 879,
+        "concrete_column": 166,
+        "grid": 76,
+        "opening": 55,
+        "rebar": 6,
+        "steel_column": 18
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "017": {
+      "counts": {
+        "line": 1694,
+        "path": 150,
+        "circle": 52
+      },
+      "stroke_widths": {
+        "1.50": 1896
+      },
+      "semantics": {
+        "annotation": 107,
+        "wall": 488,
+        "glass": 135,
+        "grid": 34,
+        "opening": 8,
+        "stairs": 66,
+        "single_leaf_door": 77,
+        "double_leaf_door": 12,
+        "bathtub": 15,
+        "elevator": 6
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "018": {
+      "counts": {
+        "line": 1051,
+        "path": 13,
+        "circle": 24
+      },
+      "stroke_widths": {
+        "1.50": 1088
+      },
+      "semantics": {
+        "concrete_column": 125,
+        "concrete_beam": 158,
+        "grid": 11,
+        "annotation": 89,
+        "rebar": 4,
+        "opening": 10
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "019": {
+      "counts": {
+        "line": 4275,
+        "path": 188,
+        "circle": 13
+      },
+      "stroke_widths": {
+        "1.50": 4476
+      },
+      "semantics": {
+        "wall": 1284,
+        "concrete_column": 643,
+        "glass": 140,
+        "annotation": 12,
+        "stairs": 57,
+        "bed": 120,
+        "bathtub": 11,
+        "elevator": 8,
+        "table": 4,
+        "single_leaf_door": 104,
+        "double_leaf_door": 12,
+        "chair": 49
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    },
+    "020": {
+      "counts": {
+        "line": 1406,
+        "path": 52,
+        "circle": 57
+      },
+      "stroke_widths": {
+        "1.50": 1515
+      },
+      "semantics": {
+        "grid": 54,
+        "annotation": 64,
+        "concrete_beam": 475,
+        "concrete_column": 250,
+        "opening": 89,
+        "steel_beam": 13,
+        "rebar": 15
+      },
+      "bad_semantics": [],
+      "bad_arcs": 0
+    }
+  }
+}

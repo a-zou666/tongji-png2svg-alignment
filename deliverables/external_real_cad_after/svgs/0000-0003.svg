@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <line x1="14.00" y1="1.00" x2="14.00" y2="994.00" stroke="black" stroke-width="2.00"/>
+  <line x1="309.50" y1="1.00" x2="309.50" y2="720.00" stroke="black" stroke-width="2.00" data-semantic-name="wall"/>
+  <line x1="329.50" y1="1.00" x2="329.50" y2="700.00" stroke="black" stroke-width="2.00" data-semantic-name="wall"/>
+  <line x1="309.50" y1="720.00" x2="999.00" y2="720.00" stroke="black" stroke-width="2.00" data-semantic-name="wall"/>
+  <line x1="329.50" y1="700.00" x2="999.00" y2="700.00" stroke="black" stroke-width="2.00" data-semantic-name="wall"/>
+  <line x1="649.00" y1="314.00" x2="999.00" y2="314.00" stroke="black" stroke-width="2.00"/>
+  <line x1="649.00" y1="994.00" x2="999.00" y2="994.00" stroke="black" stroke-width="2.00"/>
+  <line x1="1.00" y1="314.00" x2="239.00" y2="314.00" stroke="black" stroke-width="2.00"/>
+  <line x1="1.00" y1="994.00" x2="239.00" y2="994.00" stroke="black" stroke-width="2.00"/>
+  <line x1="3.00" y1="3.00" x2="1.00" y2="8.00" stroke="black" stroke-width="2.83"/>
+  <line x1="3.00" y1="13.00" x2="1.00" y2="18.00" stroke="black" stroke-width="2.83"/>
+  <line x1="3.00" y1="683.00" x2="1.00" y2="688.00" stroke="black" stroke-width="2.83"/>
+  <line x1="3.00" y1="693.00" x2="1.00" y2="698.00" stroke="black" stroke-width="2.83"/>
+</svg>

@@ -1,0 +1,892 @@
+{
+  "pred_dir": "deliverables\\official_sample_w8_rules",
+  "ref_dir": "F:\\bs_code\\code\\tongji-png2svg\\data\\official_sample",
+  "mean_strict": {
+    "total_score": 47.62,
+    "vector_f1": 0.2339,
+    "semantic_macro_f1": 0.3269,
+    "render_f1": 0.9934,
+    "text_f1": 0.8589
+  },
+  "mean_legacy": {
+    "total_score": 86.709,
+    "vector_f1": 0.9924,
+    "semantic_macro_f1": 0.6184,
+    "render_f1": 0.9935,
+    "text_f1": 0.8589
+  },
+  "rows": [
+    {
+      "id": "001",
+      "width": 4120,
+      "height": 1998,
+      "strict": {
+        "total_score": 52.44,
+        "vector_f1": 0.2241,
+        "semantic_macro_f1": 0.4615,
+        "render_f1": 0.9984,
+        "text_f1": 0.9659,
+        "per_class_f1": {
+          "concrete_column": 1.0,
+          "double_leaf_door": 0.2509,
+          "glass": 0.7346,
+          "grid": 0.0,
+          "single_leaf_door": 0.1528,
+          "stairs": 0.7258,
+          "wall": 0.3666
+        }
+      },
+      "legacy": {
+        "total_score": 93.55,
+        "vector_f1": 0.9982,
+        "semantic_macro_f1": 0.8,
+        "render_f1": 0.9983,
+        "text_f1": 0.9659,
+        "per_class_f1": {
+          "concrete_column": 1.0,
+          "double_leaf_door": 0.8641,
+          "glass": 0.8301,
+          "grid": 0.6498,
+          "single_leaf_door": 0.4108,
+          "stairs": 0.9996,
+          "wall": 0.8458
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 750,
+          "path": 24,
+          "circle": 27,
+          "text": 85
+        },
+        "stroke_widths_top": {
+          "1.50": 801
+        },
+        "semantics": {
+          "wall": 169,
+          "grid": 77,
+          "glass": 74,
+          "annotation": 51,
+          "stairs": 45,
+          "double_leaf_door": 61,
+          "single_leaf_door": 8,
+          "concrete_column": 1
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 759,
+          "text": 49,
+          "circle": 31,
+          "path": 34
+        },
+        "stroke_widths_top": {
+          "1.5": 873
+        },
+        "semantics": {
+          "grid": 27,
+          "annotation": 366,
+          "wall": 197,
+          "stairs": 52,
+          "double_leaf_door": 60,
+          "concrete_column": 2,
+          "single_leaf_door": 4,
+          "glass": 116
+        }
+      }
+    },
+    {
+      "id": "002",
+      "width": 4120,
+      "height": 2428,
+      "strict": {
+        "total_score": 50.75,
+        "vector_f1": 0.2648,
+        "semantic_macro_f1": 0.3946,
+        "render_f1": 0.9881,
+        "text_f1": 0.8563,
+        "per_class_f1": {
+          "concrete_column": 0.0,
+          "double_leaf_door": 0.4131,
+          "elevator": 0.622,
+          "glass": 0.3898,
+          "grid": 0.1694,
+          "opening": 0.3441,
+          "single_leaf_door": 0.5217,
+          "stairs": 0.75,
+          "wall": 0.3417
+        }
+      },
+      "legacy": {
+        "total_score": 90.69,
+        "vector_f1": 0.9882,
+        "semantic_macro_f1": 0.7623,
+        "render_f1": 0.9864,
+        "text_f1": 0.8563,
+        "per_class_f1": {
+          "concrete_column": 0.0,
+          "double_leaf_door": 0.9759,
+          "elevator": 0.8911,
+          "glass": 0.8908,
+          "grid": 0.8763,
+          "opening": 0.5797,
+          "single_leaf_door": 0.931,
+          "stairs": 0.9921,
+          "wall": 0.7237
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 1733,
+          "path": 49,
+          "circle": 14,
+          "text": 155
+        },
+        "stroke_widths_top": {
+          "1.50": 1796
+        },
+        "semantics": {
+          "grid": 82,
+          "wall": 311,
+          "glass": 81,
+          "annotation": 18,
+          "opening": 51,
+          "stairs": 71,
+          "elevator": 64,
+          "single_leaf_door": 59,
+          "double_leaf_door": 30,
+          "concrete_column": 1
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 995,
+          "text": 56,
+          "path": 54,
+          "circle": 23
+        },
+        "stroke_widths_top": {
+          "1.5": 1128
+        },
+        "semantics": {
+          "wall": 472,
+          "grid": 16,
+          "annotation": 161,
+          "elevator": 102,
+          "stairs": 81,
+          "opening": 58,
+          "double_leaf_door": 28,
+          "single_leaf_door": 56,
+          "glass": 78
+        }
+      }
+    },
+    {
+      "id": "003",
+      "width": 4120,
+      "height": 2977,
+      "strict": {
+        "total_score": 47.62,
+        "vector_f1": 0.2258,
+        "semantic_macro_f1": 0.336,
+        "render_f1": 0.9977,
+        "text_f1": 0.855,
+        "per_class_f1": {
+          "double_leaf_door": 0.283,
+          "elevator": 0.2416,
+          "glass": 0.7377,
+          "grid": 0.0,
+          "parking_space": 0.0,
+          "single_leaf_door": 0.191,
+          "stairs": 0.6815,
+          "wall": 0.5533
+        }
+      },
+      "legacy": {
+        "total_score": 89.67,
+        "vector_f1": 0.9975,
+        "semantic_macro_f1": 0.7088,
+        "render_f1": 0.9978,
+        "text_f1": 0.855,
+        "per_class_f1": {
+          "double_leaf_door": 0.7094,
+          "elevator": 0.8734,
+          "glass": 0.8329,
+          "grid": 0.9218,
+          "parking_space": 0.0,
+          "single_leaf_door": 0.4695,
+          "stairs": 0.9839,
+          "wall": 0.8792
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 722,
+          "path": 10,
+          "circle": 34,
+          "text": 125
+        },
+        "stroke_widths_top": {
+          "1.50": 766
+        },
+        "semantics": {
+          "grid": 36,
+          "wall": 120,
+          "glass": 59,
+          "parking_space": 6,
+          "annotation": 65,
+          "stairs": 42,
+          "elevator": 18,
+          "double_leaf_door": 49,
+          "single_leaf_door": 11
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 689,
+          "text": 74,
+          "circle": 35,
+          "path": 19
+        },
+        "stroke_widths_top": {
+          "1.5": 817
+        },
+        "semantics": {
+          "grid": 23,
+          "annotation": 289,
+          "wall": 195,
+          "double_leaf_door": 55,
+          "single_leaf_door": 2,
+          "glass": 76,
+          "elevator": 38,
+          "stairs": 45
+        }
+      }
+    },
+    {
+      "id": "004",
+      "width": 4120,
+      "height": 2621,
+      "strict": {
+        "total_score": 47.08,
+        "vector_f1": 0.2126,
+        "semantic_macro_f1": 0.359,
+        "render_f1": 0.9933,
+        "text_f1": 0.7937,
+        "per_class_f1": {
+          "concrete_column": 0.6667,
+          "double_leaf_door": 0.2206,
+          "elevator": 0.3934,
+          "glass": 0.3613,
+          "grid": 0.0316,
+          "opening": 0.7459,
+          "other_plumbing_fixture": 0.2666,
+          "single_leaf_door": 0.3599,
+          "sink": 0.0456,
+          "sofa": 0.1676,
+          "squat_toilet": 0.5361,
+          "stairs": 0.5745,
+          "table": 0.0,
+          "urinal": 0.5564,
+          "wall": 0.4582
+        }
+      },
+      "legacy": {
+        "total_score": 92.03,
+        "vector_f1": 0.9902,
+        "semantic_macro_f1": 0.8213,
+        "render_f1": 0.9925,
+        "text_f1": 0.7937,
+        "per_class_f1": {
+          "concrete_column": 0.6667,
+          "double_leaf_door": 0.8424,
+          "elevator": 0.8406,
+          "glass": 0.6193,
+          "grid": 0.7089,
+          "opening": 1.0,
+          "other_plumbing_fixture": 0.6949,
+          "single_leaf_door": 0.8136,
+          "sink": 1.0,
+          "sofa": 0.6234,
+          "squat_toilet": 0.9996,
+          "stairs": 0.9642,
+          "table": 0.6951,
+          "urinal": 0.9982,
+          "wall": 0.8533
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 2852,
+          "path": 82,
+          "circle": 71,
+          "text": 154
+        },
+        "stroke_widths_top": {
+          "1.50": 3005
+        },
+        "semantics": {
+          "wall": 532,
+          "grid": 77,
+          "annotation": 79,
+          "glass": 102,
+          "opening": 10,
+          "stairs": 140,
+          "table": 14,
+          "other_plumbing_fixture": 75,
+          "elevator": 15,
+          "sofa": 26,
+          "double_leaf_door": 74,
+          "single_leaf_door": 54,
+          "squat_toilet": 396,
+          "urinal": 191,
+          "sink": 187,
+          "concrete_column": 1
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 3331,
+          "text": 91,
+          "path": 601,
+          "circle": 59
+        },
+        "stroke_widths_top": {
+          "1.5": 4082
+        },
+        "semantics": {
+          "grid": 65,
+          "annotation": 1466,
+          "wall": 605,
+          "other_plumbing_fixture": 265,
+          "elevator": 22,
+          "stairs": 258,
+          "concrete_column": 4,
+          "squat_toilet": 252,
+          "sink": 264,
+          "urinal": 150,
+          "sofa": 282,
+          "double_leaf_door": 104,
+          "glass": 184,
+          "single_leaf_door": 52,
+          "table": 12,
+          "opening": 6
+        }
+      }
+    },
+    {
+      "id": "005",
+      "width": 4120,
+      "height": 2208,
+      "strict": {
+        "total_score": 49.31,
+        "vector_f1": 0.2292,
+        "semantic_macro_f1": 0.3718,
+        "render_f1": 0.9955,
+        "text_f1": 0.9075,
+        "per_class_f1": {
+          "bathtub": 0.378,
+          "bed": 0.1835,
+          "chair": 0.2856,
+          "concrete_column": 0.6008,
+          "double_leaf_door": 0.3362,
+          "elevator": 0.5756,
+          "glass": 0.5506,
+          "grid": 0.0,
+          "opening": 0.6625,
+          "other_plumbing_fixture": 0.4723,
+          "single_leaf_door": 0.297,
+          "sink": 0.0464,
+          "squat_toilet": 0.4258,
+          "stairs": 0.5159,
+          "table": 0.4725,
+          "toilet": 0.2448,
+          "urinal": 0.1929,
+          "wall": 0.4528
+        }
+      },
+      "legacy": {
+        "total_score": 95.06,
+        "vector_f1": 0.9948,
+        "semantic_macro_f1": 0.8761,
+        "render_f1": 0.9955,
+        "text_f1": 0.9075,
+        "per_class_f1": {
+          "bathtub": 0.9754,
+          "bed": 0.7202,
+          "chair": 0.9992,
+          "concrete_column": 0.8126,
+          "double_leaf_door": 0.9834,
+          "elevator": 0.9072,
+          "glass": 0.8929,
+          "grid": 0.597,
+          "opening": 0.9531,
+          "other_plumbing_fixture": 0.5465,
+          "single_leaf_door": 0.7548,
+          "sink": 1.0,
+          "squat_toilet": 1.0,
+          "stairs": 0.9461,
+          "table": 0.9934,
+          "toilet": 0.9462,
+          "urinal": 0.9984,
+          "wall": 0.7433
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 5207,
+          "path": 95,
+          "circle": 44,
+          "text": 527
+        },
+        "stroke_widths_top": {
+          "1.50": 5346
+        },
+        "semantics": {
+          "wall": 804,
+          "grid": 149,
+          "glass": 158,
+          "annotation": 82,
+          "concrete_column": 516,
+          "opening": 8,
+          "stairs": 129,
+          "table": 58,
+          "bed": 74,
+          "other_plumbing_fixture": 28,
+          "bathtub": 294,
+          "elevator": 20,
+          "single_leaf_door": 92,
+          "double_leaf_door": 4,
+          "chair": 147,
+          "toilet": 190,
+          "urinal": 40,
+          "sink": 661,
+          "squat_toilet": 121
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 5514,
+          "text": 203,
+          "path": 1781,
+          "circle": 237
+        },
+        "stroke_widths_top": {
+          "1.5": 7735
+        },
+        "semantics": {
+          "wall": 1119,
+          "other_plumbing_fixture": 103,
+          "annotation": 1223,
+          "grid": 89,
+          "stairs": 177,
+          "squat_toilet": 70,
+          "urinal": 45,
+          "sink": 1575,
+          "table": 60,
+          "bed": 184,
+          "chair": 144,
+          "bathtub": 816,
+          "elevator": 38,
+          "toilet": 368,
+          "double_leaf_door": 10,
+          "glass": 246,
+          "single_leaf_door": 390,
+          "opening": 12,
+          "concrete_column": 560
+        }
+      }
+    },
+    {
+      "id": "006",
+      "width": 4120,
+      "height": 4047,
+      "strict": {
+        "total_score": 54.68,
+        "vector_f1": 0.3854,
+        "semantic_macro_f1": 0.337,
+        "render_f1": 0.9986,
+        "text_f1": 0.9185,
+        "per_class_f1": {
+          "concrete_beam": 0.6061,
+          "concrete_column": 0.6222,
+          "drain": 0.464,
+          "glass": 0.0,
+          "rebar": 0.0,
+          "stairs": 0.7612,
+          "steel_beam": 0.0,
+          "wall": 0.2424
+        }
+      },
+      "legacy": {
+        "total_score": 82.19,
+        "vector_f1": 0.9986,
+        "semantic_macro_f1": 0.4365,
+        "render_f1": 0.9985,
+        "text_f1": 0.9185,
+        "per_class_f1": {
+          "concrete_beam": 0.8307,
+          "concrete_column": 0.8457,
+          "drain": 0.464,
+          "glass": 0.0,
+          "rebar": 0.0,
+          "stairs": 0.8992,
+          "steel_beam": 0.0,
+          "wall": 0.4526
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 1300,
+          "path": 3,
+          "circle": 4,
+          "text": 480
+        },
+        "stroke_widths_top": {
+          "1.50": 1307
+        },
+        "semantics": {
+          "concrete_beam": 337,
+          "wall": 44,
+          "concrete_column": 229,
+          "stairs": 27,
+          "rebar": 5,
+          "steel_beam": 2,
+          "drain": 3
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 1271,
+          "circle": 11,
+          "text": 76,
+          "path": 309
+        },
+        "stroke_widths_top": {
+          "1.5": 1667
+        },
+        "semantics": {
+          "wall": 152,
+          "drain": 8,
+          "annotation": 808,
+          "concrete_beam": 235,
+          "concrete_column": 247,
+          "glass": 54,
+          "stairs": 28
+        }
+      }
+    },
+    {
+      "id": "007",
+      "width": 4120,
+      "height": 4049,
+      "strict": {
+        "total_score": 47.73,
+        "vector_f1": 0.2294,
+        "semantic_macro_f1": 0.3465,
+        "render_f1": 0.9959,
+        "text_f1": 0.8242,
+        "per_class_f1": {
+          "concrete_column": 0.7887,
+          "foundation": 0.8809,
+          "glass": 0.0,
+          "grid": 0.0527,
+          "wall": 0.0103
+        }
+      },
+      "legacy": {
+        "total_score": 86.52,
+        "vector_f1": 0.9954,
+        "semantic_macro_f1": 0.6178,
+        "render_f1": 0.9965,
+        "text_f1": 0.8242,
+        "per_class_f1": {
+          "concrete_column": 0.908,
+          "foundation": 0.8904,
+          "glass": 0.0,
+          "grid": 0.8476,
+          "wall": 0.4429
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 2964,
+          "path": 3,
+          "text": 2149
+        },
+        "stroke_widths_top": {
+          "1.50": 2967
+        },
+        "semantics": {
+          "grid": 105,
+          "concrete_column": 384,
+          "wall": 239,
+          "glass": 7,
+          "foundation": 257,
+          "annotation": 3
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 2666,
+          "text": 580
+        },
+        "stroke_widths_top": {
+          "1.5": 3246
+        },
+        "semantics": {
+          "annotation": 1795,
+          "grid": 28,
+          "wall": 25,
+          "concrete_column": 328,
+          "foundation": 312
+        }
+      }
+    },
+    {
+      "id": "008",
+      "width": 3655,
+      "height": 4120,
+      "strict": {
+        "total_score": 45.74,
+        "vector_f1": 0.2187,
+        "semantic_macro_f1": 0.2663,
+        "render_f1": 0.9891,
+        "text_f1": 0.9224,
+        "per_class_f1": {
+          "concrete_beam": 0.2799,
+          "concrete_column": 0.7804,
+          "glass": 0.0,
+          "rebar": 0.804,
+          "single_leaf_door": 0.0,
+          "steel_beam": 0.0,
+          "wall": 0.0
+        }
+      },
+      "legacy": {
+        "total_score": 79.21,
+        "vector_f1": 0.9883,
+        "semantic_macro_f1": 0.3547,
+        "render_f1": 0.9903,
+        "text_f1": 0.9224,
+        "per_class_f1": {
+          "concrete_beam": 0.8209,
+          "concrete_column": 0.8541,
+          "glass": 0.0,
+          "rebar": 0.8083,
+          "single_leaf_door": 0.0,
+          "steel_beam": 0.0,
+          "wall": 0.0
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 2573,
+          "path": 26,
+          "text": 2842
+        },
+        "stroke_widths_top": {
+          "1.50": 2599
+        },
+        "semantics": {
+          "concrete_beam": 322,
+          "wall": 178,
+          "concrete_column": 168,
+          "annotation": 37,
+          "rebar": 297,
+          "glass": 1,
+          "steel_beam": 1,
+          "single_leaf_door": 2
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 1431,
+          "text": 437
+        },
+        "stroke_widths_top": {
+          "1.5": 1868
+        },
+        "semantics": {
+          "annotation": 505,
+          "concrete_beam": 402,
+          "rebar": 380,
+          "concrete_column": 144
+        }
+      }
+    },
+    {
+      "id": "009",
+      "width": 4120,
+      "height": 1728,
+      "strict": {
+        "total_score": 38.77,
+        "vector_f1": 0.158,
+        "semantic_macro_f1": 0.1631,
+        "render_f1": 0.993,
+        "text_f1": 0.7692,
+        "per_class_f1": {
+          "concrete_beam": 0.3288,
+          "concrete_column": 0.3459,
+          "glass": 0.0,
+          "grid": 0.0856,
+          "opening": 0.1051,
+          "rebar": 0.6764,
+          "single_leaf_door": 0.0,
+          "steel_beam": 0.0868,
+          "steel_column": 0.0,
+          "wall": 0.0023
+        }
+      },
+      "legacy": {
+        "total_score": 78.04,
+        "vector_f1": 0.9918,
+        "semantic_macro_f1": 0.3602,
+        "render_f1": 0.9934,
+        "text_f1": 0.7692,
+        "per_class_f1": {
+          "concrete_beam": 0.7289,
+          "concrete_column": 0.6091,
+          "glass": 0.0,
+          "grid": 0.7917,
+          "opening": 0.1825,
+          "rebar": 0.7211,
+          "single_leaf_door": 0.0,
+          "steel_beam": 0.4631,
+          "steel_column": 0.0,
+          "wall": 0.1053
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 3724,
+          "path": 22,
+          "circle": 38,
+          "text": 1148
+        },
+        "stroke_widths_top": {
+          "1.50": 3784
+        },
+        "semantics": {
+          "steel_beam": 104,
+          "concrete_column": 346,
+          "concrete_beam": 440,
+          "grid": 122,
+          "wall": 244,
+          "glass": 13,
+          "annotation": 45,
+          "opening": 67,
+          "steel_column": 9,
+          "rebar": 46,
+          "single_leaf_door": 2
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 3659,
+          "text": 274,
+          "circle": 75,
+          "path": 8
+        },
+        "stroke_widths_top": {
+          "1.5": 4016
+        },
+        "semantics": {
+          "grid": 40,
+          "concrete_beam": 545,
+          "steel_beam": 202,
+          "annotation": 1617,
+          "rebar": 60,
+          "wall": 256,
+          "opening": 447,
+          "concrete_column": 248,
+          "steel_column": 8
+        }
+      }
+    },
+    {
+      "id": "010",
+      "width": 4120,
+      "height": 2192,
+      "strict": {
+        "total_score": 42.08,
+        "vector_f1": 0.1908,
+        "semantic_macro_f1": 0.2332,
+        "render_f1": 0.9845,
+        "text_f1": 0.7768,
+        "per_class_f1": {
+          "concrete_beam": 0.3515,
+          "concrete_column": 0.4944,
+          "glass": 0.0,
+          "grid": 0.0284,
+          "opening": 0.1965,
+          "rebar": 0.5561,
+          "steel_beam": 0.4718,
+          "steel_column": 0.0,
+          "wall": 0.0
+        }
+      },
+      "legacy": {
+        "total_score": 80.13,
+        "vector_f1": 0.9814,
+        "semantic_macro_f1": 0.4465,
+        "render_f1": 0.9857,
+        "text_f1": 0.7768,
+        "per_class_f1": {
+          "concrete_beam": 0.763,
+          "concrete_column": 0.795,
+          "glass": 0.0,
+          "grid": 0.8316,
+          "opening": 0.5384,
+          "rebar": 0.6109,
+          "steel_beam": 0.4794,
+          "steel_column": 0.0,
+          "wall": 0.0
+        }
+      },
+      "pred_stats": {
+        "counts": {
+          "line": 8857,
+          "path": 13,
+          "circle": 50,
+          "text": 7555
+        },
+        "stroke_widths_top": {
+          "1.50": 8920
+        },
+        "semantics": {
+          "concrete_beam": 1449,
+          "concrete_column": 848,
+          "opening": 424,
+          "grid": 559,
+          "wall": 99,
+          "glass": 7,
+          "rebar": 160,
+          "steel_beam": 43,
+          "annotation": 146,
+          "steel_column": 3
+        }
+      },
+      "ref_stats": {
+        "counts": {
+          "line": 6797,
+          "text": 1292,
+          "circle": 50,
+          "path": 120
+        },
+        "stroke_widths_top": {
+          "1.5": 8259
+        },
+        "semantics": {
+          "grid": 72,
+          "annotation": 1710,
+          "concrete_beam": 2250,
+          "steel_beam": 130,
+          "rebar": 210,
+          "concrete_column": 708,
+          "opening": 1887
+        }
+      }
+    }
+  ]
+}

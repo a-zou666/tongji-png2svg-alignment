@@ -1,0 +1,102 @@
+{
+  "ruler_version": "strict-e1b-conservative-v1",
+  "point": 56.4,
+  "low": 31.1,
+  "high": 81.7,
+  "interval_width": 50.6,
+  "loo_errors": [
+    0.080181,
+    0.169212,
+    0.414274
+  ],
+  "loo_mae": 0.221222,
+  "mean_baseline_errors": [
+    0.445,
+    0.19,
+    0.635
+  ],
+  "mean_baseline_mae": 0.423333,
+  "extrapolated": true,
+  "outside_anchor_range": [
+    "total_score",
+    "vector_f1",
+    "semantic_macro_f1",
+    "render_f1",
+    "text_f1",
+    "official_vector_f1"
+  ],
+  "vector_input": "mean(strict, official)",
+  "reliability": "不可靠（超出锚点范围）。仅 3 个真实锚点，区间无名义覆盖率",
+  "strict_anchor_range": [
+    57.011,
+    60.033
+  ],
+  "anchor_count": 3,
+  "calibration_radius": 1.0,
+  "extrapolation_radius": 14.411,
+  "domain_radius": 9.853,
+  "band_method": "Nonnegative ridge. Empirical sensitivity range, no nominal coverage.",
+  "ruler": "current",
+  "domain_shift": {
+    "local_drawings": 10,
+    "live_drawings": 20,
+    "local_sd": 9.256,
+    "fallback_sd": false,
+    "sampling_radius": 7.169,
+    "health_extra": 1.412,
+    "health_missing": false,
+    "dev_extra": 1.272,
+    "dev_missing": false,
+    "cap": 14.339,
+    "radius": 9.853
+  },
+  "predicted_live_score": 56.4,
+  "uncertainty_band": [
+    31.1,
+    81.7
+  ],
+  "extrapolation": true,
+  "strict_mean": 69.377,
+  "calibration_delta": -13.0,
+  "components": {
+    "vector_f1": {
+      "strict": 0.5682,
+      "official": 0.9014,
+      "legacy": 0.9883,
+      "strict_points": 22.728
+    },
+    "semantic_macro_f1": {
+      "strict": 0.6089,
+      "official": 0.7592,
+      "legacy": 0.8158,
+      "strict_points": 18.267
+    },
+    "render_f1": {
+      "strict": 0.9894,
+      "official": 0.9894,
+      "legacy": 0.9896,
+      "strict_points": 19.788
+    },
+    "text_f1": {
+      "strict": 0.8592,
+      "official": 0.8592,
+      "legacy": 0.8592,
+      "strict_points": 8.592
+    }
+  },
+  "diagnostics_only": {
+    "floorplancad_dev_20": {
+      "active_macro_f1": 0.5432,
+      "gt_only_macro_f1": 0.5611,
+      "geometry_recall": 0.9634,
+      "fp_classes": 6,
+      "fn_classes": 10
+    },
+    "health": {
+      "n_drawings": 20,
+      "total_flags": 13,
+      "mean_target_labeled_ratio": 0.40594,
+      "mean_text_chars_per_100k_ink": 116.071806
+    }
+  }
+}

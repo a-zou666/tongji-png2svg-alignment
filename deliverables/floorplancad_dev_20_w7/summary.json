@@ -1,0 +1,2281 @@
+{
+  "split": "floorplancad_dev_20",
+  "n_drawings": 20,
+  "valid_svgs": 20,
+  "mean_semantic_macro_f1_active": 0.5122,
+  "mean_semantic_macro_f1_gt_only": 0.533,
+  "dataset_16class_macro_of_micro_f1": 0.6008,
+  "mean_geom_recall_on_human_gt": 0.9611,
+  "mean_elapsed_ms": 5151.4,
+  "per_class_summary": {
+    "bed": {
+      "gt_drawings": 17,
+      "active_drawings": 18,
+      "micro_prec": 0.8422,
+      "micro_rec": 0.7028,
+      "micro_f1": 0.7662,
+      "mean_f1_active": 0.6921,
+      "gt_px": 283963,
+      "pred_px": 69633
+    },
+    "chair": {
+      "gt_drawings": 20,
+      "active_drawings": 20,
+      "micro_prec": 0.3523,
+      "micro_rec": 0.4587,
+      "micro_f1": 0.3985,
+      "mean_f1_active": 0.3824,
+      "gt_px": 69107,
+      "pred_px": 27392
+    },
+    "double_leaf_door": {
+      "gt_drawings": 10,
+      "active_drawings": 10,
+      "micro_prec": 0.6648,
+      "micro_rec": 0.648,
+      "micro_f1": 0.6563,
+      "mean_f1_active": 0.591,
+      "gt_px": 23498,
+      "pred_px": 10308
+    },
+    "glass": {
+      "gt_drawings": 20,
+      "active_drawings": 20,
+      "micro_prec": 0.3472,
+      "micro_rec": 0.2876,
+      "micro_f1": 0.3146,
+      "mean_f1_active": 0.2734,
+      "gt_px": 127396,
+      "pred_px": 39025
+    },
+    "other_door": {
+      "gt_drawings": 13,
+      "active_drawings": 14,
+      "micro_prec": 0.8577,
+      "micro_rec": 0.4055,
+      "micro_f1": 0.5506,
+      "mean_f1_active": 0.3915,
+      "gt_px": 13234,
+      "pred_px": 2144
+    },
+    "single_leaf_door": {
+      "gt_drawings": 20,
+      "active_drawings": 20,
+      "micro_prec": 0.5638,
+      "micro_rec": 0.5799,
+      "micro_f1": 0.5718,
+      "mean_f1_active": 0.5618,
+      "gt_px": 133366,
+      "pred_px": 52211
+    },
+    "sink": {
+      "gt_drawings": 19,
+      "active_drawings": 20,
+      "micro_prec": 0.791,
+      "micro_rec": 0.5824,
+      "micro_f1": 0.6709,
+      "mean_f1_active": 0.5817,
+      "gt_px": 47585,
+      "pred_px": 11269
+    },
+    "sofa": {
+      "gt_drawings": 16,
+      "active_drawings": 16,
+      "micro_prec": 0.8019,
+      "micro_rec": 0.5772,
+      "micro_f1": 0.6712,
+      "mean_f1_active": 0.536,
+      "gt_px": 93533,
+      "pred_px": 19170
+    },
+    "stairs": {
+      "gt_drawings": 6,
+      "active_drawings": 6,
+      "micro_prec": 0.8422,
+      "micro_rec": 0.7261,
+      "micro_f1": 0.7798,
+      "mean_f1_active": 0.7742,
+      "gt_px": 133731,
+      "pred_px": 36026
+    },
+    "table": {
+      "gt_drawings": 18,
+      "active_drawings": 20,
+      "micro_prec": 0.6406,
+      "micro_rec": 0.6417,
+      "micro_f1": 0.6412,
+      "mean_f1_active": 0.5396,
+      "gt_px": 55719,
+      "pred_px": 18661
+    },
+    "toilet": {
+      "gt_drawings": 13,
+      "active_drawings": 15,
+      "micro_prec": 0.9311,
+      "micro_rec": 0.4878,
+      "micro_f1": 0.6402,
+      "mean_f1_active": 0.5375,
+      "gt_px": 22507,
+      "pred_px": 2990
+    },
+    "wall": {
+      "gt_drawings": 20,
+      "active_drawings": 20,
+      "micro_prec": 0.4796,
+      "micro_rec": 0.6389,
+      "micro_f1": 0.5479,
+      "mean_f1_active": 0.5061,
+      "gt_px": 857495,
+      "pred_px": 430695
+    }
+  },
+  "rows": [
+    {
+      "id": "0001-0039",
+      "filename": "0001-0039.png",
+      "valid_svg": true,
+      "elapsed_ms": 5423.4,
+      "geom_recall_on_gt": 0.9734,
+      "semantic_macro_f1_active": 0.4573,
+      "semantic_macro_f1_gt_only": 0.4573,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [
+        "other_door"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.5657,
+          "rec": 0.398,
+          "f1": 0.4673,
+          "gt_px": 7424,
+          "pred_px": 1232
+        },
+        "chair": {
+          "prec": 0.3574,
+          "rec": 0.4751,
+          "f1": 0.4079,
+          "gt_px": 2747,
+          "pred_px": 1203
+        },
+        "glass": {
+          "prec": 0.172,
+          "rec": 0.3995,
+          "f1": 0.2404,
+          "gt_px": 4188,
+          "pred_px": 2919
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1120,
+          "pred_px": 0
+        },
+        "single_leaf_door": {
+          "prec": 0.4986,
+          "rec": 0.5882,
+          "f1": 0.5397,
+          "gt_px": 4781,
+          "pred_px": 1741
+        },
+        "sink": {
+          "prec": 0.4511,
+          "rec": 0.3475,
+          "f1": 0.3926,
+          "gt_px": 1410,
+          "pred_px": 235
+        },
+        "stairs": {
+          "prec": 0.9073,
+          "rec": 0.7114,
+          "f1": 0.7975,
+          "gt_px": 16656,
+          "pred_px": 3344
+        },
+        "table": {
+          "prec": 0.7105,
+          "rec": 0.7367,
+          "f1": 0.7234,
+          "gt_px": 2085,
+          "pred_px": 639
+        },
+        "wall": {
+          "prec": 0.621,
+          "rec": 0.4888,
+          "f1": 0.547,
+          "gt_px": 63643,
+          "pred_px": 15401
+        }
+      }
+    },
+    {
+      "id": "0001-0055",
+      "filename": "0001-0055.png",
+      "valid_svg": true,
+      "elapsed_ms": 4820.2,
+      "geom_recall_on_gt": 0.9607,
+      "semantic_macro_f1_active": 0.4285,
+      "semantic_macro_f1_gt_only": 0.4285,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [
+        "other_door",
+        "sofa"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.9344,
+          "rec": 0.7688,
+          "f1": 0.8436,
+          "gt_px": 21792,
+          "pred_px": 6203
+        },
+        "chair": {
+          "prec": 0.3762,
+          "rec": 0.1766,
+          "f1": 0.2403,
+          "gt_px": 3896,
+          "pred_px": 1401
+        },
+        "glass": {
+          "prec": 0.1654,
+          "rec": 0.1261,
+          "f1": 0.1431,
+          "gt_px": 6406,
+          "pred_px": 1300
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1120,
+          "pred_px": 0
+        },
+        "single_leaf_door": {
+          "prec": 0.5989,
+          "rec": 0.6569,
+          "f1": 0.6265,
+          "gt_px": 4756,
+          "pred_px": 2376
+        },
+        "sink": {
+          "prec": 0.9162,
+          "rec": 0.8553,
+          "f1": 0.8847,
+          "gt_px": 4313,
+          "pred_px": 1385
+        },
+        "sofa": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1939,
+          "pred_px": 0
+        },
+        "table": {
+          "prec": 0.9414,
+          "rec": 0.4651,
+          "f1": 0.6226,
+          "gt_px": 2548,
+          "pred_px": 734
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.3968,
+          "f1": 0.5682,
+          "gt_px": 1570,
+          "pred_px": 200
+        },
+        "wall": {
+          "prec": 0.2582,
+          "rec": 0.5732,
+          "f1": 0.356,
+          "gt_px": 23773,
+          "pred_px": 18248
+        }
+      }
+    },
+    {
+      "id": "0014-0042",
+      "filename": "0014-0042.png",
+      "valid_svg": true,
+      "elapsed_ms": 5725.8,
+      "geom_recall_on_gt": 0.962,
+      "semantic_macro_f1_active": 0.6668,
+      "semantic_macro_f1_gt_only": 0.6668,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.9399,
+          "rec": 0.8092,
+          "f1": 0.8697,
+          "gt_px": 20587,
+          "pred_px": 5205
+        },
+        "chair": {
+          "prec": 0.4082,
+          "rec": 0.6528,
+          "f1": 0.5023,
+          "gt_px": 4776,
+          "pred_px": 1803
+        },
+        "double_leaf_door": {
+          "prec": 0.8217,
+          "rec": 0.6762,
+          "f1": 0.7419,
+          "gt_px": 3573,
+          "pred_px": 1537
+        },
+        "glass": {
+          "prec": 0.5192,
+          "rec": 0.337,
+          "f1": 0.4087,
+          "gt_px": 2632,
+          "pred_px": 730
+        },
+        "other_door": {
+          "prec": 1.0,
+          "rec": 0.7526,
+          "f1": 0.8588,
+          "gt_px": 582,
+          "pred_px": 91
+        },
+        "single_leaf_door": {
+          "prec": 0.5568,
+          "rec": 0.6098,
+          "f1": 0.5821,
+          "gt_px": 9396,
+          "pred_px": 3326
+        },
+        "sink": {
+          "prec": 0.9954,
+          "rec": 0.4989,
+          "f1": 0.6647,
+          "gt_px": 5941,
+          "pred_px": 877
+        },
+        "sofa": {
+          "prec": 0.703,
+          "rec": 0.2768,
+          "f1": 0.3972,
+          "gt_px": 6694,
+          "pred_px": 623
+        },
+        "table": {
+          "prec": 0.9591,
+          "rec": 0.9779,
+          "f1": 0.9684,
+          "gt_px": 4528,
+          "pred_px": 1223
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.5571,
+          "f1": 0.7156,
+          "gt_px": 2888,
+          "pred_px": 345
+        },
+        "wall": {
+          "prec": 0.5128,
+          "rec": 0.8008,
+          "f1": 0.6252,
+          "gt_px": 49050,
+          "pred_px": 23473
+        }
+      }
+    },
+    {
+      "id": "0014-0052",
+      "filename": "0014-0052.png",
+      "valid_svg": true,
+      "elapsed_ms": 6258.3,
+      "geom_recall_on_gt": 0.9482,
+      "semantic_macro_f1_active": 0.5161,
+      "semantic_macro_f1_gt_only": 0.5161,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.9355,
+          "rec": 0.796,
+          "f1": 0.8601,
+          "gt_px": 32651,
+          "pred_px": 7812
+        },
+        "chair": {
+          "prec": 0.3603,
+          "rec": 0.7824,
+          "f1": 0.4934,
+          "gt_px": 2872,
+          "pred_px": 1407
+        },
+        "double_leaf_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1184,
+          "pred_px": 1228
+        },
+        "glass": {
+          "prec": 0.1522,
+          "rec": 0.1147,
+          "f1": 0.1308,
+          "gt_px": 7253,
+          "pred_px": 1807
+        },
+        "single_leaf_door": {
+          "prec": 0.5991,
+          "rec": 0.5391,
+          "f1": 0.5675,
+          "gt_px": 7244,
+          "pred_px": 2003
+        },
+        "sink": {
+          "prec": 0.9416,
+          "rec": 0.6869,
+          "f1": 0.7943,
+          "gt_px": 1284,
+          "pred_px": 274
+        },
+        "table": {
+          "prec": 0.7586,
+          "rec": 0.7135,
+          "f1": 0.7354,
+          "gt_px": 1899,
+          "pred_px": 406
+        },
+        "toilet": {
+          "prec": 0.9701,
+          "rec": 0.8075,
+          "f1": 0.8814,
+          "gt_px": 1018,
+          "pred_px": 201
+        },
+        "wall": {
+          "prec": 0.1058,
+          "rec": 0.6571,
+          "f1": 0.1822,
+          "gt_px": 9857,
+          "pred_px": 19358
+        }
+      }
+    },
+    {
+      "id": "0036-0071",
+      "filename": "0036-0071.png",
+      "valid_svg": true,
+      "elapsed_ms": 5104.4,
+      "geom_recall_on_gt": 0.9555,
+      "semantic_macro_f1_active": 0.2677,
+      "semantic_macro_f1_gt_only": 0.2677,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [
+        "other_door",
+        "toilet"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.5729,
+          "rec": 0.6625,
+          "f1": 0.6144,
+          "gt_px": 11175,
+          "pred_px": 3449
+        },
+        "chair": {
+          "prec": 0.2565,
+          "rec": 0.2859,
+          "f1": 0.2704,
+          "gt_px": 4903,
+          "pred_px": 1649
+        },
+        "glass": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 5775,
+          "pred_px": 2924
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1120,
+          "pred_px": 0
+        },
+        "single_leaf_door": {
+          "prec": 0.5561,
+          "rec": 0.4661,
+          "f1": 0.5071,
+          "gt_px": 4602,
+          "pred_px": 1194
+        },
+        "sink": {
+          "prec": 1.0,
+          "rec": 0.3912,
+          "f1": 0.5624,
+          "gt_px": 1416,
+          "pred_px": 142
+        },
+        "sofa": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1948,
+          "pred_px": 421
+        },
+        "table": {
+          "prec": 0.9012,
+          "rec": 0.341,
+          "f1": 0.4947,
+          "gt_px": 4634,
+          "pred_px": 658
+        },
+        "toilet": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 839,
+          "pred_px": 0
+        },
+        "wall": {
+          "prec": 0.1473,
+          "rec": 0.507,
+          "f1": 0.2283,
+          "gt_px": 19500,
+          "pred_px": 20878
+        }
+      }
+    },
+    {
+      "id": "0036-0087",
+      "filename": "0036-0087.png",
+      "valid_svg": true,
+      "elapsed_ms": 4801.7,
+      "geom_recall_on_gt": 0.957,
+      "semantic_macro_f1_active": 0.453,
+      "semantic_macro_f1_gt_only": 0.453,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [
+        "sofa"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.7829,
+          "rec": 0.6919,
+          "f1": 0.7346,
+          "gt_px": 12341,
+          "pred_px": 4054
+        },
+        "chair": {
+          "prec": 0.4514,
+          "rec": 0.2922,
+          "f1": 0.3547,
+          "gt_px": 5836,
+          "pred_px": 1172
+        },
+        "glass": {
+          "prec": 0.0549,
+          "rec": 0.0925,
+          "f1": 0.0689,
+          "gt_px": 6929,
+          "pred_px": 2094
+        },
+        "other_door": {
+          "prec": 0.994,
+          "rec": 1.0,
+          "f1": 0.997,
+          "gt_px": 1120,
+          "pred_px": 500
+        },
+        "single_leaf_door": {
+          "prec": 0.4127,
+          "rec": 0.6274,
+          "f1": 0.4979,
+          "gt_px": 3438,
+          "pred_px": 1587
+        },
+        "sink": {
+          "prec": 0.3903,
+          "rec": 0.4356,
+          "f1": 0.4117,
+          "gt_px": 1476,
+          "pred_px": 1007
+        },
+        "sofa": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1939,
+          "pred_px": 0
+        },
+        "table": {
+          "prec": 0.4029,
+          "rec": 0.6813,
+          "f1": 0.5064,
+          "gt_px": 2278,
+          "pred_px": 1159
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.4153,
+          "f1": 0.5869,
+          "gt_px": 756,
+          "pred_px": 105
+        },
+        "wall": {
+          "prec": 0.292,
+          "rec": 0.5112,
+          "f1": 0.3717,
+          "gt_px": 24853,
+          "pred_px": 15682
+        }
+      }
+    },
+    {
+      "id": "0039-0008",
+      "filename": "0039-0008.png",
+      "valid_svg": true,
+      "elapsed_ms": 2535.2,
+      "geom_recall_on_gt": 0.9449,
+      "semantic_macro_f1_active": 0.4266,
+      "semantic_macro_f1_gt_only": 0.4266,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "stairs",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "stairs",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [
+        "other_door",
+        "table"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.7406,
+          "rec": 0.5566,
+          "f1": 0.6356,
+          "gt_px": 11523,
+          "pred_px": 2706
+        },
+        "chair": {
+          "prec": 0.0791,
+          "rec": 0.0449,
+          "f1": 0.0573,
+          "gt_px": 1604,
+          "pred_px": 354
+        },
+        "glass": {
+          "prec": 0.4386,
+          "rec": 0.9312,
+          "f1": 0.5964,
+          "gt_px": 7410,
+          "pred_px": 6771
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 400,
+          "pred_px": 0
+        },
+        "single_leaf_door": {
+          "prec": 0.3807,
+          "rec": 0.4986,
+          "f1": 0.4318,
+          "gt_px": 3231,
+          "pred_px": 2209
+        },
+        "sink": {
+          "prec": 1.0,
+          "rec": 0.1943,
+          "f1": 0.3254,
+          "gt_px": 1626,
+          "pred_px": 122
+        },
+        "stairs": {
+          "prec": 0.8378,
+          "rec": 0.5371,
+          "f1": 0.6545,
+          "gt_px": 9984,
+          "pred_px": 2435
+        },
+        "table": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 472,
+          "pred_px": 0
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.5845,
+          "f1": 0.7378,
+          "gt_px": 929,
+          "pred_px": 86
+        },
+        "wall": {
+          "prec": 0.8155,
+          "rec": 0.8402,
+          "f1": 0.8276,
+          "gt_px": 53949,
+          "pred_px": 26943
+        }
+      }
+    },
+    {
+      "id": "0049-0200",
+      "filename": "0049-0200.png",
+      "valid_svg": true,
+      "elapsed_ms": 3986.3,
+      "geom_recall_on_gt": 0.963,
+      "semantic_macro_f1_active": 0.646,
+      "semantic_macro_f1_gt_only": 0.7177,
+      "gt_classes": [
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "stairs",
+        "wall"
+      ],
+      "pred_classes": [
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "fp_classes": [
+        "table"
+      ],
+      "fn_classes": [],
+      "per_class": {
+        "chair": {
+          "prec": 0.6543,
+          "rec": 0.8148,
+          "f1": 0.7258,
+          "gt_px": 1258,
+          "pred_px": 324
+        },
+        "double_leaf_door": {
+          "prec": 0.9115,
+          "rec": 0.6505,
+          "f1": 0.7592,
+          "gt_px": 3662,
+          "pred_px": 1514
+        },
+        "glass": {
+          "prec": 0.7598,
+          "rec": 0.2673,
+          "f1": 0.3954,
+          "gt_px": 6095,
+          "pred_px": 916
+        },
+        "other_door": {
+          "prec": 1.0,
+          "rec": 1.0,
+          "f1": 1.0,
+          "gt_px": 1376,
+          "pred_px": 458
+        },
+        "single_leaf_door": {
+          "prec": 0.6132,
+          "rec": 0.4742,
+          "f1": 0.5348,
+          "gt_px": 9197,
+          "pred_px": 2492
+        },
+        "sink": {
+          "prec": 1.0,
+          "rec": 0.7516,
+          "f1": 0.8582,
+          "gt_px": 1280,
+          "pred_px": 167
+        },
+        "sofa": {
+          "prec": 0.9799,
+          "rec": 0.7,
+          "f1": 0.8167,
+          "gt_px": 2757,
+          "pred_px": 399
+        },
+        "stairs": {
+          "prec": 0.9248,
+          "rec": 0.7689,
+          "f1": 0.8397,
+          "gt_px": 27524,
+          "pred_px": 5665
+        },
+        "table": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 0,
+          "pred_px": 614
+        },
+        "wall": {
+          "prec": 0.4545,
+          "rec": 0.635,
+          "f1": 0.5298,
+          "gt_px": 41839,
+          "pred_px": 22130
+        }
+      }
+    },
+    {
+      "id": "0049-0246",
+      "filename": "0049-0246.png",
+      "valid_svg": true,
+      "elapsed_ms": 6054.7,
+      "geom_recall_on_gt": 0.9768,
+      "semantic_macro_f1_active": 0.4727,
+      "semantic_macro_f1_gt_only": 0.5252,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [
+        "sink"
+      ],
+      "fn_classes": [
+        "double_leaf_door"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.7947,
+          "rec": 0.7777,
+          "f1": 0.7861,
+          "gt_px": 7507,
+          "pred_px": 2124
+        },
+        "chair": {
+          "prec": 0.2846,
+          "rec": 0.6925,
+          "f1": 0.4034,
+          "gt_px": 5324,
+          "pred_px": 4220
+        },
+        "double_leaf_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1060,
+          "pred_px": 0
+        },
+        "glass": {
+          "prec": 0.7926,
+          "rec": 0.2672,
+          "f1": 0.3997,
+          "gt_px": 13546,
+          "pred_px": 1741
+        },
+        "single_leaf_door": {
+          "prec": 0.633,
+          "rec": 0.5707,
+          "f1": 0.6002,
+          "gt_px": 6821,
+          "pred_px": 1880
+        },
+        "sink": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 0,
+          "pred_px": 233
+        },
+        "sofa": {
+          "prec": 0.7619,
+          "rec": 0.6911,
+          "f1": 0.7248,
+          "gt_px": 17674,
+          "pred_px": 5444
+        },
+        "table": {
+          "prec": 0.842,
+          "rec": 0.7925,
+          "f1": 0.8165,
+          "gt_px": 5538,
+          "pred_px": 1823
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.3119,
+          "f1": 0.4754,
+          "gt_px": 2918,
+          "pred_px": 161
+        },
+        "wall": {
+          "prec": 0.4685,
+          "rec": 0.5871,
+          "f1": 0.5211,
+          "gt_px": 62481,
+          "pred_px": 25801
+        }
+      }
+    },
+    {
+      "id": "0050-0012",
+      "filename": "0050-0012.png",
+      "valid_svg": true,
+      "elapsed_ms": 6035.7,
+      "geom_recall_on_gt": 0.9467,
+      "semantic_macro_f1_active": 0.4897,
+      "semantic_macro_f1_gt_only": 0.5441,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [
+        "toilet"
+      ],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.8389,
+          "rec": 0.8014,
+          "f1": 0.8197,
+          "gt_px": 20571,
+          "pred_px": 5629
+        },
+        "chair": {
+          "prec": 0.4686,
+          "rec": 0.7023,
+          "f1": 0.5621,
+          "gt_px": 4763,
+          "pred_px": 1624
+        },
+        "double_leaf_door": {
+          "prec": 0.4361,
+          "rec": 0.9153,
+          "f1": 0.5907,
+          "gt_px": 2421,
+          "pred_px": 1729
+        },
+        "glass": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 3378,
+          "pred_px": 1707
+        },
+        "single_leaf_door": {
+          "prec": 0.521,
+          "rec": 0.5858,
+          "f1": 0.5515,
+          "gt_px": 10530,
+          "pred_px": 3747
+        },
+        "sink": {
+          "prec": 0.9094,
+          "rec": 0.8036,
+          "f1": 0.8532,
+          "gt_px": 3941,
+          "pred_px": 1060
+        },
+        "sofa": {
+          "prec": 0.2353,
+          "rec": 0.0464,
+          "f1": 0.0776,
+          "gt_px": 2390,
+          "pred_px": 68
+        },
+        "table": {
+          "prec": 0.9615,
+          "rec": 0.8974,
+          "f1": 0.9284,
+          "gt_px": 4388,
+          "pred_px": 1091
+        },
+        "toilet": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 0,
+          "pred_px": 35
+        },
+        "wall": {
+          "prec": 0.404,
+          "rec": 0.7069,
+          "f1": 0.5141,
+          "gt_px": 36155,
+          "pred_px": 18725
+        }
+      }
+    },
+    {
+      "id": "0050-0022",
+      "filename": "0050-0022.png",
+      "valid_svg": true,
+      "elapsed_ms": 13358.1,
+      "geom_recall_on_gt": 0.9558,
+      "semantic_macro_f1_active": 0.5218,
+      "semantic_macro_f1_gt_only": 0.5798,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [
+        "toilet"
+      ],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.9664,
+          "rec": 0.8385,
+          "f1": 0.8979,
+          "gt_px": 20425,
+          "pred_px": 5181
+        },
+        "chair": {
+          "prec": 0.1161,
+          "rec": 0.502,
+          "f1": 0.1886,
+          "gt_px": 1474,
+          "pred_px": 1223
+        },
+        "double_leaf_door": {
+          "prec": 0.8485,
+          "rec": 0.908,
+          "f1": 0.8772,
+          "gt_px": 2336,
+          "pred_px": 1221
+        },
+        "glass": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 5301,
+          "pred_px": 222
+        },
+        "single_leaf_door": {
+          "prec": 0.5864,
+          "rec": 0.6119,
+          "f1": 0.5989,
+          "gt_px": 7011,
+          "pred_px": 2302
+        },
+        "sink": {
+          "prec": 0.5239,
+          "rec": 0.8028,
+          "f1": 0.634,
+          "gt_px": 1521,
+          "pred_px": 1149
+        },
+        "sofa": {
+          "prec": 0.7237,
+          "rec": 0.6196,
+          "f1": 0.6676,
+          "gt_px": 6535,
+          "pred_px": 1520
+        },
+        "table": {
+          "prec": 0.9015,
+          "rec": 0.9994,
+          "f1": 0.9479,
+          "gt_px": 3149,
+          "pred_px": 1350
+        },
+        "toilet": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 0,
+          "pred_px": 70
+        },
+        "wall": {
+          "prec": 0.2842,
+          "rec": 0.7126,
+          "f1": 0.4063,
+          "gt_px": 25853,
+          "pred_px": 20082
+        }
+      }
+    },
+    {
+      "id": "0050-0042",
+      "filename": "0050-0042.png",
+      "valid_svg": true,
+      "elapsed_ms": 7177.5,
+      "geom_recall_on_gt": 0.9572,
+      "semantic_macro_f1_active": 0.6596,
+      "semantic_macro_f1_gt_only": 0.6596,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.9378,
+          "rec": 0.8075,
+          "f1": 0.8678,
+          "gt_px": 20336,
+          "pred_px": 5197
+        },
+        "chair": {
+          "prec": 0.4115,
+          "rec": 0.6422,
+          "f1": 0.5016,
+          "gt_px": 4896,
+          "pred_px": 1803
+        },
+        "double_leaf_door": {
+          "prec": 0.8125,
+          "rec": 0.7352,
+          "f1": 0.7719,
+          "gt_px": 3573,
+          "pred_px": 1637
+        },
+        "glass": {
+          "prec": 0.4733,
+          "rec": 0.3299,
+          "f1": 0.3888,
+          "gt_px": 2031,
+          "pred_px": 750
+        },
+        "other_door": {
+          "prec": 1.0,
+          "rec": 0.7526,
+          "f1": 0.8588,
+          "gt_px": 582,
+          "pred_px": 91
+        },
+        "single_leaf_door": {
+          "prec": 0.5671,
+          "rec": 0.6099,
+          "f1": 0.5878,
+          "gt_px": 9396,
+          "pred_px": 3292
+        },
+        "sink": {
+          "prec": 0.8754,
+          "rec": 0.4864,
+          "f1": 0.6253,
+          "gt_px": 6575,
+          "pred_px": 1003
+        },
+        "sofa": {
+          "prec": 0.7087,
+          "rec": 0.2846,
+          "f1": 0.4061,
+          "gt_px": 6694,
+          "pred_px": 635
+        },
+        "table": {
+          "prec": 1.0,
+          "rec": 0.9772,
+          "f1": 0.9885,
+          "gt_px": 4388,
+          "pred_px": 1126
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.5571,
+          "f1": 0.7156,
+          "gt_px": 2888,
+          "pred_px": 345
+        },
+        "wall": {
+          "prec": 0.4173,
+          "rec": 0.7793,
+          "f1": 0.5436,
+          "gt_px": 36425,
+          "pred_px": 22119
+        }
+      }
+    },
+    {
+      "id": "0051-0009",
+      "filename": "0051-0009.png",
+      "valid_svg": true,
+      "elapsed_ms": 3700.8,
+      "geom_recall_on_gt": 0.9605,
+      "semantic_macro_f1_active": 0.6582,
+      "semantic_macro_f1_gt_only": 0.6582,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.9866,
+          "rec": 0.5022,
+          "f1": 0.6656,
+          "gt_px": 37366,
+          "pred_px": 3727
+        },
+        "chair": {
+          "prec": 0.5199,
+          "rec": 0.714,
+          "f1": 0.6017,
+          "gt_px": 1654,
+          "pred_px": 729
+        },
+        "glass": {
+          "prec": 0.4735,
+          "rec": 0.8114,
+          "f1": 0.598,
+          "gt_px": 9834,
+          "pred_px": 5151
+        },
+        "single_leaf_door": {
+          "prec": 0.4979,
+          "rec": 0.5966,
+          "f1": 0.5428,
+          "gt_px": 2975,
+          "pred_px": 1681
+        },
+        "sink": {
+          "prec": 1.0,
+          "rec": 0.4715,
+          "f1": 0.6408,
+          "gt_px": 1684,
+          "pred_px": 150
+        },
+        "sofa": {
+          "prec": 0.9103,
+          "rec": 0.5512,
+          "f1": 0.6866,
+          "gt_px": 11953,
+          "pred_px": 1717
+        },
+        "table": {
+          "prec": 0.4838,
+          "rec": 0.4162,
+          "f1": 0.4475,
+          "gt_px": 5062,
+          "pred_px": 835
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.895,
+          "f1": 0.9446,
+          "gt_px": 1343,
+          "pred_px": 287
+        },
+        "wall": {
+          "prec": 0.787,
+          "rec": 0.8057,
+          "f1": 0.7962,
+          "gt_px": 65753,
+          "pred_px": 34618
+        }
+      }
+    },
+    {
+      "id": "0092-0037",
+      "filename": "0092-0037.png",
+      "valid_svg": true,
+      "elapsed_ms": 4256.7,
+      "geom_recall_on_gt": 0.9589,
+      "semantic_macro_f1_active": 0.3346,
+      "semantic_macro_f1_gt_only": 0.3346,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [
+        "other_door",
+        "sink"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.7163,
+          "rec": 0.2987,
+          "f1": 0.4216,
+          "gt_px": 4904,
+          "pred_px": 430
+        },
+        "chair": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1007,
+          "pred_px": 2071
+        },
+        "double_leaf_door": {
+          "prec": 0.5093,
+          "rec": 0.6607,
+          "f1": 0.5752,
+          "gt_px": 1447,
+          "pred_px": 540
+        },
+        "glass": {
+          "prec": 0.9358,
+          "rec": 0.2642,
+          "f1": 0.4121,
+          "gt_px": 9927,
+          "pred_px": 934
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 370,
+          "pred_px": 0
+        },
+        "single_leaf_door": {
+          "prec": 0.6552,
+          "rec": 0.6279,
+          "f1": 0.6412,
+          "gt_px": 13934,
+          "pred_px": 8163
+        },
+        "sink": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1418,
+          "pred_px": 0
+        },
+        "stairs": {
+          "prec": 0.7607,
+          "rec": 0.7498,
+          "f1": 0.7552,
+          "gt_px": 25079,
+          "pred_px": 13354
+        },
+        "table": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1904,
+          "pred_px": 12
+        },
+        "wall": {
+          "prec": 0.7437,
+          "rec": 0.4253,
+          "f1": 0.5411,
+          "gt_px": 89503,
+          "pred_px": 23825
+        }
+      }
+    },
+    {
+      "id": "0097-0385",
+      "filename": "0097-0385.png",
+      "valid_svg": true,
+      "elapsed_ms": 4546.0,
+      "geom_recall_on_gt": 0.959,
+      "semantic_macro_f1_active": 0.5893,
+      "semantic_macro_f1_gt_only": 0.5893,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.6415,
+          "rec": 0.678,
+          "f1": 0.6592,
+          "gt_px": 21161,
+          "pred_px": 5972
+        },
+        "chair": {
+          "prec": 0.6085,
+          "rec": 0.3705,
+          "f1": 0.4606,
+          "gt_px": 6364,
+          "pred_px": 1778
+        },
+        "glass": {
+          "prec": 0.3115,
+          "rec": 0.1796,
+          "f1": 0.2278,
+          "gt_px": 3937,
+          "pred_px": 793
+        },
+        "single_leaf_door": {
+          "prec": 0.5043,
+          "rec": 0.5876,
+          "f1": 0.5428,
+          "gt_px": 6974,
+          "pred_px": 2675
+        },
+        "sink": {
+          "prec": 0.9894,
+          "rec": 0.8147,
+          "f1": 0.8936,
+          "gt_px": 4313,
+          "pred_px": 1226
+        },
+        "sofa": {
+          "prec": 0.9515,
+          "rec": 0.4276,
+          "f1": 0.59,
+          "gt_px": 4107,
+          "pred_px": 412
+        },
+        "table": {
+          "prec": 0.9007,
+          "rec": 0.6762,
+          "f1": 0.7725,
+          "gt_px": 2072,
+          "pred_px": 967
+        },
+        "toilet": {
+          "prec": 0.9475,
+          "rec": 0.4148,
+          "f1": 0.577,
+          "gt_px": 2577,
+          "pred_px": 305
+        },
+        "wall": {
+          "prec": 0.4827,
+          "rec": 0.7277,
+          "f1": 0.5804,
+          "gt_px": 45463,
+          "pred_px": 26733
+        }
+      }
+    },
+    {
+      "id": "0097-0413",
+      "filename": "0097-0413.png",
+      "valid_svg": true,
+      "elapsed_ms": 3837.6,
+      "geom_recall_on_gt": 0.976,
+      "semantic_macro_f1_active": 0.5974,
+      "semantic_macro_f1_gt_only": 0.6638,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [
+        "other_door"
+      ],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.9985,
+          "rec": 0.8215,
+          "f1": 0.9014,
+          "gt_px": 12157,
+          "pred_px": 2705
+        },
+        "chair": {
+          "prec": 0.5082,
+          "rec": 0.5507,
+          "f1": 0.5286,
+          "gt_px": 2682,
+          "pred_px": 671
+        },
+        "glass": {
+          "prec": 0.5663,
+          "rec": 0.2647,
+          "f1": 0.3608,
+          "gt_px": 11878,
+          "pred_px": 2013
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 0,
+          "pred_px": 302
+        },
+        "single_leaf_door": {
+          "prec": 0.6355,
+          "rec": 0.6233,
+          "f1": 0.6293,
+          "gt_px": 3831,
+          "pred_px": 1495
+        },
+        "sink": {
+          "prec": 0.9591,
+          "rec": 0.4835,
+          "f1": 0.6429,
+          "gt_px": 1276,
+          "pred_px": 171
+        },
+        "sofa": {
+          "prec": 0.7079,
+          "rec": 0.7928,
+          "f1": 0.748,
+          "gt_px": 8443,
+          "pred_px": 2078
+        },
+        "table": {
+          "prec": 1.0,
+          "rec": 0.8838,
+          "f1": 0.9383,
+          "gt_px": 2341,
+          "pred_px": 605
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.4844,
+          "f1": 0.6526,
+          "gt_px": 2240,
+          "pred_px": 293
+        },
+        "wall": {
+          "prec": 0.5175,
+          "rec": 0.6396,
+          "f1": 0.5721,
+          "gt_px": 36279,
+          "pred_px": 17207
+        }
+      }
+    },
+    {
+      "id": "0099-0027",
+      "filename": "0099-0027.png",
+      "valid_svg": true,
+      "elapsed_ms": 2527.6,
+      "geom_recall_on_gt": 0.9587,
+      "semantic_macro_f1_active": 0.5115,
+      "semantic_macro_f1_gt_only": 0.5115,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [
+        "other_door"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.839,
+          "rec": 0.585,
+          "f1": 0.6894,
+          "gt_px": 11355,
+          "pred_px": 3410
+        },
+        "chair": {
+          "prec": 0.6518,
+          "rec": 0.3192,
+          "f1": 0.4285,
+          "gt_px": 4687,
+          "pred_px": 1416
+        },
+        "glass": {
+          "prec": 0.959,
+          "rec": 0.2321,
+          "f1": 0.3737,
+          "gt_px": 5925,
+          "pred_px": 903
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1810,
+          "pred_px": 0
+        },
+        "single_leaf_door": {
+          "prec": 0.5933,
+          "rec": 0.5152,
+          "f1": 0.5515,
+          "gt_px": 9056,
+          "pred_px": 3831
+        },
+        "sink": {
+          "prec": 0.8272,
+          "rec": 0.3454,
+          "f1": 0.4873,
+          "gt_px": 1995,
+          "pred_px": 243
+        },
+        "sofa": {
+          "prec": 0.9087,
+          "rec": 0.8858,
+          "f1": 0.8971,
+          "gt_px": 9462,
+          "pred_px": 3999
+        },
+        "table": {
+          "prec": 0.5319,
+          "rec": 0.5167,
+          "f1": 0.5242,
+          "gt_px": 2750,
+          "pred_px": 1867
+        },
+        "toilet": {
+          "prec": 0.8154,
+          "rec": 0.6091,
+          "f1": 0.6973,
+          "gt_px": 1210,
+          "pred_px": 428
+        },
+        "wall": {
+          "prec": 0.538,
+          "rec": 0.4107,
+          "f1": 0.4658,
+          "gt_px": 44701,
+          "pred_px": 17116
+        }
+      }
+    },
+    {
+      "id": "0110-0304",
+      "filename": "0110-0304.png",
+      "valid_svg": true,
+      "elapsed_ms": 4213.7,
+      "geom_recall_on_gt": 0.9791,
+      "semantic_macro_f1_active": 0.4779,
+      "semantic_macro_f1_gt_only": 0.5256,
+      "gt_classes": [
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "fp_classes": [
+        "bed"
+      ],
+      "fn_classes": [
+        "other_door"
+      ],
+      "per_class": {
+        "bed": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 0,
+          "pred_px": 271
+        },
+        "chair": {
+          "prec": 0.2943,
+          "rec": 0.6229,
+          "f1": 0.3997,
+          "gt_px": 1286,
+          "pred_px": 632
+        },
+        "double_leaf_door": {
+          "prec": 1.0,
+          "rec": 0.8468,
+          "f1": 0.917,
+          "gt_px": 620,
+          "pred_px": 145
+        },
+        "glass": {
+          "prec": 0.4318,
+          "rec": 0.1321,
+          "f1": 0.2023,
+          "gt_px": 5670,
+          "pred_px": 491
+        },
+        "other_door": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 1138,
+          "pred_px": 0
+        },
+        "single_leaf_door": {
+          "prec": 0.4969,
+          "rec": 0.6354,
+          "f1": 0.5577,
+          "gt_px": 5225,
+          "pred_px": 2097
+        },
+        "sink": {
+          "prec": 1.0,
+          "rec": 0.4441,
+          "f1": 0.615,
+          "gt_px": 1270,
+          "pred_px": 173
+        },
+        "sofa": {
+          "prec": 0.9912,
+          "rec": 0.6787,
+          "f1": 0.8057,
+          "gt_px": 4834,
+          "pred_px": 678
+        },
+        "stairs": {
+          "prec": 0.8839,
+          "rec": 0.735,
+          "f1": 0.8026,
+          "gt_px": 26952,
+          "pred_px": 5798
+        },
+        "table": {
+          "prec": 0.3217,
+          "rec": 0.4555,
+          "f1": 0.3771,
+          "gt_px": 2979,
+          "pred_px": 1458
+        },
+        "wall": {
+          "prec": 0.5438,
+          "rec": 0.62,
+          "f1": 0.5794,
+          "gt_px": 48399,
+          "pred_px": 18541
+        }
+      }
+    },
+    {
+      "id": "0110-0358",
+      "filename": "0110-0358.png",
+      "valid_svg": true,
+      "elapsed_ms": 4219.9,
+      "geom_recall_on_gt": 0.9462,
+      "semantic_macro_f1_active": 0.4903,
+      "semantic_macro_f1_gt_only": 0.4903,
+      "gt_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "pred_classes": [
+        "bed",
+        "chair",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "table",
+        "toilet",
+        "wall"
+      ],
+      "fp_classes": [],
+      "fn_classes": [],
+      "per_class": {
+        "bed": {
+          "prec": 0.7226,
+          "rec": 0.7266,
+          "f1": 0.7246,
+          "gt_px": 10688,
+          "pred_px": 4326
+        },
+        "chair": {
+          "prec": 0.6496,
+          "rec": 0.1371,
+          "f1": 0.2264,
+          "gt_px": 5945,
+          "pred_px": 351
+        },
+        "glass": {
+          "prec": 0.095,
+          "rec": 0.2038,
+          "f1": 0.1296,
+          "gt_px": 5191,
+          "pred_px": 3780
+        },
+        "other_door": {
+          "prec": 1.0,
+          "rec": 0.7304,
+          "f1": 0.8442,
+          "gt_px": 1120,
+          "pred_px": 166
+        },
+        "single_leaf_door": {
+          "prec": 0.6485,
+          "rec": 0.6126,
+          "f1": 0.63,
+          "gt_px": 4257,
+          "pred_px": 1741
+        },
+        "sink": {
+          "prec": 0.8638,
+          "rec": 0.7249,
+          "f1": 0.7883,
+          "gt_px": 3555,
+          "pred_px": 1167
+        },
+        "sofa": {
+          "prec": 0.8727,
+          "rec": 0.7943,
+          "f1": 0.8316,
+          "gt_px": 2416,
+          "pred_px": 487
+        },
+        "table": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 2704,
+          "pred_px": 1549
+        },
+        "toilet": {
+          "prec": 1.0,
+          "rec": 0.3418,
+          "f1": 0.5095,
+          "gt_px": 1331,
+          "pred_px": 129
+        },
+        "wall": {
+          "prec": 0.1414,
+          "rec": 0.4813,
+          "f1": 0.2186,
+          "gt_px": 15293,
+          "pred_px": 21119
+        }
+      }
+    },
+    {
+      "id": "0128-0055",
+      "filename": "0128-0055.png",
+      "valid_svg": true,
+      "elapsed_ms": 4444.7,
+      "geom_recall_on_gt": 0.9825,
+      "semantic_macro_f1_active": 0.5795,
+      "semantic_macro_f1_gt_only": 0.6439,
+      "gt_classes": [
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "stairs",
+        "wall"
+      ],
+      "pred_classes": [
+        "chair",
+        "double_leaf_door",
+        "glass",
+        "other_door",
+        "single_leaf_door",
+        "sink",
+        "sofa",
+        "stairs",
+        "table",
+        "wall"
+      ],
+      "fp_classes": [
+        "table"
+      ],
+      "fn_classes": [],
+      "per_class": {
+        "chair": {
+          "prec": 0.1742,
+          "rec": 0.9629,
+          "f1": 0.2951,
+          "gt_px": 1133,
+          "pred_px": 1561
+        },
+        "double_leaf_door": {
+          "prec": 0.8851,
+          "rec": 0.5478,
+          "f1": 0.6767,
+          "gt_px": 3622,
+          "pred_px": 757
+        },
+        "glass": {
+          "prec": 0.4866,
+          "rec": 0.3274,
+          "f1": 0.3914,
+          "gt_px": 4090,
+          "pred_px": 1079
+        },
+        "other_door": {
+          "prec": 1.0,
+          "rec": 0.8547,
+          "f1": 0.9216,
+          "gt_px": 1376,
+          "pred_px": 536
+        },
+        "single_leaf_door": {
+          "prec": 0.4708,
+          "rec": 0.568,
+          "f1": 0.5149,
+          "gt_px": 6711,
+          "pred_px": 2379
+        },
+        "sink": {
+          "prec": 0.4763,
+          "rec": 0.677,
+          "f1": 0.5592,
+          "gt_px": 1291,
+          "pred_px": 485
+        },
+        "sofa": {
+          "prec": 0.9768,
+          "rec": 0.881,
+          "f1": 0.9264,
+          "gt_px": 3748,
+          "pred_px": 689
+        },
+        "stairs": {
+          "prec": 0.8737,
+          "rec": 0.7302,
+          "f1": 0.7955,
+          "gt_px": 27536,
+          "pred_px": 5430
+        },
+        "table": {
+          "prec": 0.0,
+          "rec": 0.0,
+          "f1": 0.0,
+          "gt_px": 0,
+          "pred_px": 545
+        },
+        "wall": {
+          "prec": 0.6559,
+          "rec": 0.7848,
+          "f1": 0.7146,
+          "gt_px": 64726,
+          "pred_px": 22696
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "label": "before_baseline_same_ruler",
+  "mean": {
+    "vector_f1": 0.9893,
+    "semantic_macro_f1": 0.192,
+    "render_f1": 0.9909,
+    "text_f1": 0.2537,
+    "total_score": 67.69
+  },
+  "samples": [
+    {
+      "problem_id": "001",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.998447,
+      "semantic_macro_f1": 0.345324,
+      "render_f1": 0.998546,
+      "text_f1": 0.478049,
+      "total_score": 75.05,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "concrete_column": 0.0,
+        "double_leaf_door": 0.9395,
+        "glass": 0.0,
+        "grid": 0.1226,
+        "single_leaf_door": 0.8632,
+        "stairs": 0.3712,
+        "wall": 0.4662
+      }
+    },
+    {
+      "problem_id": "002",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.969862,
+      "semantic_macro_f1": 0.229474,
+      "render_f1": 0.961383,
+      "text_f1": 0.211982,
+      "total_score": 67.03,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "double_leaf_door": 0.9741,
+        "elevator": 0.0,
+        "glass": 0.0,
+        "grid": 0.0,
+        "opening": 0.0,
+        "single_leaf_door": 0.9401,
+        "stairs": 0.0,
+        "table": 0.0,
+        "wall": 0.3806
+      }
+    },
+    {
+      "problem_id": "003",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.997586,
+      "semantic_macro_f1": 0.424396,
+      "render_f1": 0.998234,
+      "text_f1": 0.327526,
+      "total_score": 75.88,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "double_leaf_door": 0.343,
+        "elevator": 0.7132,
+        "glass": 0.0,
+        "grid": 0.4692,
+        "single_leaf_door": 0.4198,
+        "stairs": 0.9026,
+        "wall": 0.5474
+      }
+    },
+    {
+      "problem_id": "004",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.98401,
+      "semantic_macro_f1": 0.226349,
+      "render_f1": 0.98844,
+      "text_f1": 0.30156,
+      "total_score": 68.94,
+      "per_class_f1": {
+        "concrete_beam": 0.0,
+        "concrete_column": 0.0,
+        "double_leaf_door": 0.8148,
+        "elevator": 0.8406,
+        "glass": 0.001,
+        "grid": 0.1073,
+        "opening": 0.0,
+        "other_plumbing_fixture": 0.0,
+        "rebar": 0.0,
+        "single_leaf_door": 0.8067,
+        "sink": 0.0,
+        "sofa": 0.0,
+        "squat_toilet": 0.0,
+        "stairs": 0.735,
+        "table": 0.0,
+        "urinal": 0.0,
+        "wall": 0.5426
+      }
+    },
+    {
+      "problem_id": "005",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.983526,
+      "semantic_macro_f1": 0.184907,
+      "render_f1": 0.988493,
+      "text_f1": 0.162752,
+      "total_score": 66.29,
+      "per_class_f1": {
+        "bathtub": 0.0,
+        "bed": 0.0,
+        "chair": 0.0,
+        "concrete_beam": 0.0,
+        "concrete_column": 0.0664,
+        "double_leaf_door": 0.9834,
+        "elevator": 0.8239,
+        "glass": 0.0411,
+        "grid": 0.017,
+        "opening": 0.0,
+        "other_plumbing_fixture": 0.0,
+        "single_leaf_door": 0.5695,
+        "sink": 0.0,
+        "squat_toilet": 0.0,
+        "stairs": 0.5118,
+        "table": 0.0,
+        "toilet": 0.0,
+        "urinal": 0.0,
+        "wall": 0.5
+      }
+    },
+    {
+      "problem_id": "006",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.995528,
+      "semantic_macro_f1": 0.176331,
+      "render_f1": 0.996798,
+      "text_f1": 0.340816,
+      "total_score": 68.46,
+      "per_class_f1": {
+        "concrete_beam": 0.303,
+        "concrete_column": 0.0,
+        "drain": 0.0,
+        "glass": 0.0,
+        "single_leaf_door": 0.0,
+        "stairs": 0.6687,
+        "wall": 0.2626
+      }
+    },
+    {
+      "problem_id": "007",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.99591,
+      "semantic_macro_f1": 0.126316,
+      "render_f1": 0.997465,
+      "text_f1": 0.231263,
+      "total_score": 65.89,
+      "per_class_f1": {
+        "chair": 0.0,
+        "concrete_beam": 0.0,
+        "concrete_column": 0.1549,
+        "foundation": 0.1648,
+        "grid": 0.0,
+        "table": 0.0,
+        "wall": 0.5645
+      }
+    },
+    {
+      "problem_id": "008",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.989568,
+      "semantic_macro_f1": 0.085163,
+      "render_f1": 0.992772,
+      "text_f1": 0.27399,
+      "total_score": 64.73,
+      "per_class_f1": {
+        "concrete_beam": 0.38,
+        "concrete_column": 0.0,
+        "glass": 0.0,
+        "rebar": 0.0458,
+        "wall": 0.0
+      }
+    },
+    {
+      "problem_id": "009",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.992716,
+      "semantic_macro_f1": 0.095949,
+      "render_f1": 0.995203,
+      "text_f1": 0.096863,
+      "total_score": 63.46,
+      "per_class_f1": {
+        "concrete_beam": 0.4477,
+        "concrete_column": 0.0605,
+        "glass": 0.0,
+        "grid": 0.3816,
+        "opening": 0.0,
+        "rebar": 0.0,
+        "steel_beam": 0.0338,
+        "steel_column": 0.0,
+        "toilet": 0.0,
+        "wall": 0.0358
+      }
+    },
+    {
+      "problem_id": "010",
+      "valid": true,
+      "zero_score_reason": null,
+      "vector_f1": 0.986213,
+      "semantic_macro_f1": 0.025545,
+      "render_f1": 0.991545,
+      "text_f1": 0.112626,
+      "total_score": 61.17,
+      "per_class_f1": {
+        "chair": 0.0,
+        "concrete_beam": 0.3249,
+        "concrete_column": 0.0,
+        "elevator": 0.0,
+        "foundation": 0.0,
+        "glass": 0.0,
+        "grid": 0.0577,
+        "opening": 0.0,
+        "rebar": 0.0006,
+        "sink": 0.0,
+        "stairs": 0.0,
+        "steel_beam": 0.0,
+        "table": 0.0,
+        "toilet": 0.0,
+        "wall": 0.0
+      }
+    }
+  ]
+}

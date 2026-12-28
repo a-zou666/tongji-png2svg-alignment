@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tongji-png2svg"
+version = "1.0.0"
+description = "Engineering CAD Drawing PNG-to-SVG Vector Reconstruction Pipeline for Tongji IAIE / Tianchi 532537"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "Pillow>=10.0",
+    "lxml>=5.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+png2svg = "png2svg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,1026 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <line x1="0.00" y1="944.00" x2="999.00" y2="944.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="1.00" y1="674.49" x2="275.00" y2="674.49" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="275.00" y1="674.49" x2="503.00" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="503.00" y1="674.49" x2="557.95" y2="674.49" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="557.95" y1="674.49" x2="635.35" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="635.35" y1="674.49" x2="913.48" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="913.48" y1="674.49" x2="998.00" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1.00" y1="614.36" x2="994.66" y2="614.36" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="204.50" y1="1.00" x2="204.50" y2="233.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="204.50" y1="233.00" x2="204.50" y2="513.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="204.50" y1="513.00" x2="204.50" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="204.50" y1="619.79" x2="204.50" y2="998.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="234.50" y1="1.00" x2="234.50" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="234.50" y1="619.79" x2="234.50" y2="998.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="564.50" y1="1.00" x2="564.50" y2="679.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="564.50" y1="679.79" x2="564.50" y2="998.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="984.34" y1="998.00" x2="984.34" y2="104.25" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="774.13" y1="1.00" x2="774.13" y2="674.49" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="574.55" y1="1.00" x2="574.55" y2="666.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="224.67" y1="1.00" x2="224.67" y2="19.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="224.67" y1="19.00" x2="224.67" y2="365.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="224.67" y1="365.00" x2="224.67" y2="505.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="224.67" y1="505.00" x2="224.67" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="224.67" y1="619.79" x2="224.67" y2="637.70" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="214.21" y1="1.00" x2="214.21" y2="233.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="214.21" y1="233.00" x2="214.21" y2="513.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="214.21" y1="513.00" x2="214.21" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="214.21" y1="619.79" x2="214.21" y2="637.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="31.88" y1="1.00" x2="31.88" y2="614.36" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="977.40" y1="110.24" x2="977.40" y2="115.35" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="977.40" y1="115.35" x2="977.40" y2="664.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="977.40" y1="664.06" x2="977.40" y2="667.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="973.87" y1="115.35" x2="973.87" y2="664.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="454.04" y1="184.69" x2="549.00" y2="184.69" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="549.00" y1="184.69" x2="570.54" y2="184.69" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="570.54" y1="184.69" x2="999.00" y2="184.69" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="994.66" y1="121.28" x2="994.66" y2="285.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="994.66" y1="285.00" x2="994.66" y2="602.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="994.66" y1="602.00" x2="994.66" y2="667.03" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="197.29" y1="122.00" x2="197.29" y2="124.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="197.29" y1="124.81" x2="197.29" y2="604.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="197.29" y1="604.25" x2="197.29" y2="607.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="194.12" y1="124.81" x2="194.12" y2="604.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="570.54" y1="188.66" x2="570.54" y2="666.50" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="999.00" y1="697.46" x2="913.00" y2="697.46" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="913.00" y1="697.46" x2="635.00" y2="697.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="635.00" y1="697.46" x2="540.22" y2="697.46" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="998.00" y1="683.92" x2="913.48" y2="683.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="913.48" y1="683.92" x2="909.78" y2="683.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="909.78" y1="683.92" x2="639.23" y2="683.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="639.23" y1="683.92" x2="635.35" y2="683.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="635.35" y1="683.92" x2="557.95" y2="683.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="557.95" y1="683.92" x2="554.42" y2="683.92" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="999.00" y1="209.00" x2="697.26" y2="209.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="697.26" y1="209.00" x2="679.16" y2="209.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="679.16" y1="209.00" x2="564.50" y2="209.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="244.23" y1="188.93" x2="244.23" y2="193.94" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="244.23" y1="193.94" x2="244.23" y2="606.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="557.29" y1="188.66" x2="557.29" y2="194.23" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="557.29" y1="194.23" x2="557.29" y2="604.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="557.29" y1="604.06" x2="557.29" y2="607.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="240.66" y1="193.94" x2="240.66" y2="606.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="554.12" y1="194.23" x2="554.12" y2="604.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="574.55" y1="664.06" x2="635.35" y2="664.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="635.35" y1="664.06" x2="913.48" y2="664.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="913.48" y1="664.06" x2="973.87" y2="664.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="228.50" y1="19.00" x2="228.50" y2="365.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="234.50" y1="276.20" x2="564.50" y2="276.20" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="224.67" y1="624.28" x2="228.50" y2="624.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="228.50" y1="624.28" x2="298.36" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="298.36" y1="624.28" x2="483.48" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="483.48" y1="624.28" x2="554.42" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="244.23" y1="604.06" x2="295.35" y2="604.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="295.35" y1="604.06" x2="483.48" y2="604.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="483.48" y1="604.06" x2="557.29" y2="604.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="713.85" y1="297.10" x2="713.85" y2="590.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="635.00" y1="702.51" x2="913.00" y2="702.51" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="998.00" y1="104.25" x2="877.86" y2="104.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="877.86" y1="104.25" x2="724.00" y2="104.25" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="639.23" y1="686.93" x2="909.78" y2="686.93" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="268.57" y1="682.20" x2="275.00" y2="682.20" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="275.00" y1="682.20" x2="503.00" y2="682.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="503.00" y1="682.20" x2="510.26" y2="682.20" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="210.50" y1="1.00" x2="210.50" y2="233.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="593.07" y1="324.03" x2="593.07" y2="554.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="275.00" y1="677.81" x2="503.00" y2="677.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="234.50" y1="183.62" x2="244.23" y2="183.62" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="244.23" y1="183.62" x2="450.14" y2="183.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="0.00" y1="624.00" x2="143.48" y2="624.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="143.48" y1="624.00" x2="210.42" y2="624.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="210.42" y1="624.00" x2="214.21" y2="624.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="240.66" y1="193.94" x2="244.23" y2="193.94" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="244.23" y1="193.94" x2="450.27" y2="193.94" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="450.27" y1="193.94" x2="454.15" y2="193.94" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="244.23" y1="188.93" x2="450.27" y2="188.93" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="287.28" y1="663.27" x2="491.17" y2="663.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="244.23" y1="524.23" x2="275.11" y2="524.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="275.11" y1="524.23" x2="443.45" y2="524.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="244.23" y1="344.61" x2="293.90" y2="344.61" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="293.90" y1="344.61" x2="441.13" y2="344.61" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="0.00" y1="214.88" x2="144.98" y2="214.88" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="144.98" y1="214.88" x2="194.12" y2="214.88" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="0.00" y1="104.00" x2="194.96" y2="104.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="0.00" y1="264.00" x2="194.12" y2="264.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="0.99" y1="114.51" x2="195.10" y2="114.51" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="1.00" y1="124.81" x2="139.00" y2="124.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="139.00" y1="124.81" x2="194.12" y2="124.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1.00" y1="534.26" x2="163.94" y2="534.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="163.94" y1="534.26" x2="194.12" y2="534.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="1.00" y1="604.25" x2="197.29" y2="604.25" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="2.00" y1="355.51" x2="8.01" y2="355.45" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="8.01" y1="355.45" x2="24.15" y2="355.29" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="24.15" y1="355.29" x2="144.31" y2="354.13" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="144.31" y1="354.13" x2="194.12" y2="353.64" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="2.95" y1="240.12" x2="187.01" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="554.36" y1="1.00" x2="554.36" y2="188.66" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="295.34" y1="655.27" x2="299.28" y2="655.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="299.28" y1="655.27" x2="483.11" y2="655.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="240.42" y1="1.00" x2="240.42" y2="183.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="713.85" y1="590.19" x2="785.70" y2="590.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="785.70" y1="590.19" x2="844.95" y2="590.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="844.95" y1="590.19" x2="897.62" y2="590.19" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="897.21" y1="297.10" x2="713.85" y2="297.10" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="250.31" y1="344.61" x2="250.31" y2="524.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="188.31" y1="353.70" x2="188.31" y2="534.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="299.28" y1="651.27" x2="483.11" y2="651.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="443.45" y1="347.00" x2="443.45" y2="524.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="948.26" y1="355.70" x2="948.26" y2="532.36" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="966.26" y1="355.70" x2="966.26" y2="532.36" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="938.00" y1="355.70" x2="938.00" y2="532.36" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="943.00" y1="355.70" x2="943.00" y2="532.36" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="888.69" y1="355.70" x2="888.69" y2="532.12" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="20.50" y1="355.33" x2="20.50" y2="530.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="441.13" y1="344.61" x2="441.13" y2="347.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="441.13" y1="347.00" x2="441.13" y2="524.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="394.00" y1="344.61" x2="394.00" y2="520.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="399.00" y1="344.61" x2="399.00" y2="520.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="404.00" y1="344.61" x2="404.00" y2="520.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="409.00" y1="344.61" x2="409.00" y2="520.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="414.00" y1="344.61" x2="414.00" y2="520.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="419.00" y1="344.61" x2="419.00" y2="520.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="25.00" y1="355.28" x2="25.00" y2="530.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="40.00" y1="355.14" x2="40.00" y2="530.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="45.00" y1="355.09" x2="45.00" y2="530.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="34.63" y1="355.19" x2="34.63" y2="530.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="990.56" y1="285.00" x2="990.56" y2="110.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="0.00" y1="682.50" x2="163.00" y2="682.50" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="163.00" y1="682.50" x2="170.26" y2="682.50" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="443.45" y1="520.83" x2="275.11" y2="520.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1.00" y1="530.98" x2="163.94" y2="530.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="0.00" y1="678.00" x2="163.00" y2="678.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="139.50" y1="806.00" x2="139.50" y2="968.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="299.50" y1="806.00" x2="299.50" y2="968.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="479.50" y1="806.00" x2="479.50" y2="968.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="639.50" y1="806.00" x2="639.50" y2="968.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="909.50" y1="806.00" x2="909.50" y2="968.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="244.65" y1="1.00" x2="244.65" y2="155.54" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="287.57" y1="494.18" x2="290.03" y2="494.18" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="290.03" y1="494.18" x2="441.13" y2="494.18" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="0.00" y1="663.46" x2="151.17" y2="663.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="290.03" y1="489.15" x2="441.13" y2="489.15" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="444.54" y1="34.00" x2="444.54" y2="119.47" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="444.54" y1="119.47" x2="444.54" y2="183.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1.00" y1="504.22" x2="148.30" y2="504.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="148.30" y1="504.22" x2="150.61" y2="504.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="294.00" y1="484.15" x2="441.13" y2="484.15" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1.00" y1="499.22" x2="148.30" y2="499.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="295.85" y1="479.13" x2="441.13" y2="479.13" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1.00" y1="494.20" x2="145.98" y2="494.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="297.54" y1="474.20" x2="441.13" y2="474.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="0.00" y1="655.46" x2="143.11" y2="655.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1.00" y1="489.20" x2="143.67" y2="489.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1.00" y1="484.26" x2="141.86" y2="484.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="0.00" y1="651.46" x2="143.11" y2="651.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="304.29" y1="459.22" x2="306.60" y2="459.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="306.60" y1="459.22" x2="441.13" y2="459.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="306.60" y1="454.09" x2="441.13" y2="454.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="210.50" y1="242.00" x2="210.50" y2="374.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="1.00" y1="469.28" x2="131.82" y2="469.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="131.82" y1="469.28" x2="134.33" y2="469.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="1.00" y1="464.25" x2="131.82" y2="464.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="244.23" y1="242.86" x2="375.13" y2="242.86" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="193.62" y1="1.01" x2="195.23" y2="124.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="251.00" y1="213.52" x2="371.00" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="228.50" y1="505.00" x2="228.50" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="884.32" y1="1.00" x2="884.32" y2="110.24" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="884.32" y1="110.24" x2="884.32" y2="115.35" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="198.34" y1="1.00" x2="198.34" y2="114.13" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="884.25" y1="120.53" x2="884.25" y2="234.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="872.65" y1="4.00" x2="872.65" y2="47.64" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="872.65" y1="47.64" x2="872.65" y2="72.58" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="872.65" y1="72.58" x2="872.65" y2="110.24" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="872.65" y1="110.24" x2="872.65" y2="116.23" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="878.50" y1="1.00" x2="878.50" y2="110.24" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="868.20" y1="3.00" x2="868.20" y2="110.93" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="999.00" y1="97.29" x2="890.61" y2="97.29" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="210.42" y1="513.00" x2="210.42" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="315.19" y1="368.72" x2="285.98" y2="472.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="998.00" y1="94.31" x2="894.55" y2="94.31" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="794.38" y1="493.00" x2="794.38" y2="390.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="855.20" y1="493.00" x2="855.20" y2="403.75" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="855.20" y1="403.75" x2="855.20" y2="389.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="854.48" y1="1.00" x2="854.48" y2="104.25" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="125.17" y1="381.44" x2="153.02" y2="482.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="791.50" y1="493.00" x2="791.50" y2="392.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="137.11" y1="376.98" x2="154.07" y2="476.17" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="338.32" y1="383.70" x2="297.54" y2="474.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="877.86" y1="110.24" x2="977.40" y2="110.24" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="854.50" y1="135.00" x2="854.50" y2="233.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="128.21" y1="370.95" x2="151.82" y2="467.41" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="310.56" y1="361.05" x2="304.94" y2="384.21" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="304.94" y1="384.21" x2="293.34" y2="432.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="293.34" y1="432.09" x2="287.17" y2="457.53" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="890.61" y1="1.00" x2="890.61" y2="97.29" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="894.55" y1="1.00" x2="894.55" y2="97.29" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="883.00" y1="115.35" x2="973.87" y2="115.35" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="850.04" y1="403.75" x2="850.04" y2="493.40" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="77.00" y1="4.50" x2="167.00" y2="4.50" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="144.98" y1="124.81" x2="144.98" y2="214.88" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="959.00" y1="120.53" x2="883.00" y2="120.53" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="883.00" y1="120.53" x2="871.00" y2="120.53" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="999.00" y1="40.72" x2="909.56" y2="40.72" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="544.33" y1="189.00" x2="544.33" y2="276.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="999.00" y1="679.96" x2="913.48" y2="679.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="444.50" y1="215.00" x2="444.50" y2="300.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="540.00" y1="191.00" x2="540.00" y2="276.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="966.26" y1="355.70" x2="888.69" y2="355.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="785.70" y1="622.21" x2="785.70" y2="544.73" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="785.79" y1="265.05" x2="785.79" y2="342.87" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="844.95" y1="544.73" x2="844.95" y2="622.21" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="799.71" y1="389.95" x2="799.71" y2="468.90" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="444.54" y1="129.19" x2="364.36" y2="129.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="888.69" y1="415.05" x2="966.26" y2="415.05" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="888.69" y1="472.26" x2="966.26" y2="472.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="453.18" y1="115.89" x2="453.22" y2="119.42" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="453.22" y1="119.42" x2="454.09" y2="188.89" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="454.09" y1="188.89" x2="454.15" y2="193.94" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="557.95" y1="679.79" x2="635.35" y2="679.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="845.21" y1="342.87" x2="845.21" y2="265.05" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="444.54" y1="38.00" x2="371.00" y2="38.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="343.01" y1="387.00" x2="308.98" y2="454.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="99.82" y1="393.08" x2="115.68" y2="428.34" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="115.68" y1="428.34" x2="131.83" y2="464.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="557.29" y1="607.81" x2="483.48" y2="607.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="483.48" y1="620.24" x2="554.42" y2="620.24" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="554.42" y1="620.24" x2="557.95" y2="620.24" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="130.32" y1="41.00" x2="130.32" y2="114.51" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="864.05" y1="47.69" x2="790.95" y2="47.69" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="134.47" y1="43.00" x2="134.47" y2="114.51" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="448.60" y1="119.47" x2="450.27" y2="188.93" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="444.54" y1="34.00" x2="374.00" y2="34.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="965.88" y1="263.73" x2="965.88" y2="331.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="965.62" y1="555.84" x2="965.62" y2="559.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="965.62" y1="559.57" x2="965.62" y2="623.76" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="965.88" y1="331.18" x2="962.23" y2="331.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="962.23" y1="331.18" x2="901.38" y2="331.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.38" y1="331.18" x2="897.21" y2="331.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="965.62" y1="623.76" x2="901.57" y2="623.76" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.57" y1="623.76" x2="897.62" y2="623.76" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="897.62" y1="555.84" x2="901.57" y2="555.84" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.57" y1="555.84" x2="965.62" y2="555.84" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="143.48" y1="619.79" x2="210.42" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="228.50" y1="619.79" x2="298.36" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="897.62" y1="623.76" x2="897.62" y2="559.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="897.62" y1="559.57" x2="897.62" y2="555.84" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="990.61" y1="602.00" x2="990.61" y2="666.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="570.54" y1="666.50" x2="635.35" y2="668.47" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="838.49" y1="397.63" x2="803.04" y2="446.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="803.04" y1="446.62" x2="799.71" y2="451.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="977.40" y1="667.81" x2="913.48" y2="667.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="901.41" y1="266.39" x2="924.04" y2="266.39" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="924.04" y1="266.39" x2="962.23" y2="266.39" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.38" y1="297.63" x2="962.23" y2="297.63" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="224.67" y1="637.70" x2="287.28" y2="637.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="214.21" y1="637.81" x2="151.17" y2="637.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.57" y1="590.28" x2="962.43" y2="590.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="932.00" y1="559.57" x2="932.00" y2="620.43" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="962.23" y1="328.04" x2="901.38" y2="328.04" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="965.62" y1="620.43" x2="901.57" y2="620.43" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.57" y1="559.57" x2="965.62" y2="559.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="962.43" y1="559.57" x2="962.43" y2="623.76" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.57" y1="623.76" x2="901.57" y2="559.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="962.23" y1="263.73" x2="962.23" y2="331.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="785.79" y1="288.23" x2="845.21" y2="288.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="169.29" y1="131.95" x2="171.45" y2="192.23" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="785.70" y1="622.21" x2="844.95" y2="622.21" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="785.79" y1="265.05" x2="845.21" y2="265.05" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="785.70" y1="593.95" x2="844.95" y2="593.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="785.79" y1="283.26" x2="845.21" y2="283.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="785.70" y1="604.26" x2="844.95" y2="604.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="785.79" y1="294.00" x2="845.21" y2="294.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="785.70" y1="599.00" x2="844.95" y2="599.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="932.00" y1="266.39" x2="932.00" y2="328.04" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="836.50" y1="393.63" x2="799.71" y2="444.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="785.79" y1="342.87" x2="845.21" y2="342.87" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="785.70" y1="544.73" x2="844.95" y2="544.73" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="540.22" y1="697.46" x2="540.22" y2="638.19" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="990.50" y1="319.00" x2="990.50" y2="378.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="857.92" y1="570.43" x2="857.92" y2="628.01" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="557.95" y1="620.24" x2="557.95" y2="679.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="554.42" y1="624.28" x2="554.42" y2="679.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="554.42" y1="679.79" x2="554.42" y2="683.92" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="385.94" y1="12.68" x2="444.19" y2="12.68" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="999.00" y1="56.19" x2="939.50" y2="56.19" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="939.50" y1="71.81" x2="999.00" y2="71.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="844.00" y1="257.62" x2="786.00" y2="257.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="914.74" y1="342.57" x2="973.87" y2="342.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="850.04" y1="403.75" x2="815.09" y2="449.07" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="990.50" y1="509.00" x2="990.50" y2="566.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="333.68" y1="3.68" x2="293.62" y2="43.75" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="139.00" y1="119.03" x2="195.15" y2="119.03" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="973.87" y1="545.56" x2="914.76" y2="545.56" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="858.15" y1="261.17" x2="858.15" y2="316.80" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="798.00" y1="386.35" x2="851.32" y2="386.35" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="799.71" y1="389.95" x2="851.32" y2="389.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="851.32" y1="389.95" x2="855.20" y2="389.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="240.66" y1="606.49" x2="244.23" y2="606.62" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="244.23" y1="606.62" x2="295.35" y2="608.48" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="197.29" y1="607.81" x2="143.48" y2="607.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="913.01" y1="532.36" x2="966.26" y2="532.36" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="364.36" y1="129.19" x2="364.36" y2="183.62" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="850.04" y1="493.40" x2="799.32" y2="493.40" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="244.23" y1="295.22" x2="293.90" y2="295.22" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="145.44" y1="534.26" x2="145.44" y2="583.36" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="293.70" y1="524.23" x2="293.70" y2="528.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="293.70" y1="528.02" x2="293.70" y2="573.41" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="293.62" y1="43.75" x2="289.61" y2="43.75" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="289.61" y1="43.75" x2="249.61" y2="43.75" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="249.61" y1="43.75" x2="244.65" y2="43.75" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="0.00" y1="119.03" x2="50.00" y2="119.03" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="375.13" y1="193.94" x2="375.13" y2="242.86" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="299.65" y1="382.93" x2="289.98" y2="431.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="293.70" y1="573.41" x2="244.23" y2="573.41" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="145.44" y1="583.36" x2="194.12" y2="583.36" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="144.98" y1="210.07" x2="194.12" y2="210.07" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="293.90" y1="295.22" x2="293.90" y2="341.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="293.90" y1="341.06" x2="293.90" y2="344.61" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="144.28" y1="305.06" x2="194.12" y2="305.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="144.28" y1="305.06" x2="144.28" y2="354.13" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="540.22" y1="638.19" x2="491.17" y2="638.19" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="379.34" y1="193.94" x2="379.34" y2="242.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="801.00" y1="383.00" x2="849.00" y2="383.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="737.53" y1="0.00" x2="737.53" y2="46.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="864.05" y1="1.01" x2="864.05" y2="47.69" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="139.66" y1="604.25" x2="139.66" y2="607.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="139.66" y1="607.81" x2="139.66" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="139.66" y1="619.79" x2="139.66" y2="624.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="139.66" y1="624.00" x2="139.66" y2="651.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="479.66" y1="604.06" x2="479.66" y2="607.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="479.66" y1="607.81" x2="479.66" y2="620.24" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="479.66" y1="620.24" x2="479.66" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="479.66" y1="624.28" x2="479.66" y2="651.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="268.57" y1="637.70" x2="268.57" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="268.57" y1="674.49" x2="268.57" y2="682.20" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="293.90" y1="341.06" x2="244.23" y2="341.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="194.12" y1="351.06" x2="144.28" y2="351.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="293.70" y1="571.06" x2="244.23" y2="571.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="194.12" y1="581.06" x2="145.44" y2="581.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="264.32" y1="77.00" x2="264.32" y2="121.01" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="924.04" y1="263.73" x2="962.23" y2="263.73" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="962.23" y1="263.73" x2="965.88" y2="263.73" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="170.26" y1="682.50" x2="170.26" y2="674.49" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="170.26" y1="674.49" x2="170.26" y2="637.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="510.26" y1="682.20" x2="510.26" y2="674.49" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="510.26" y1="674.49" x2="510.26" y2="638.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="292.78" y1="295.22" x2="290.99" y2="341.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="292.67" y1="528.02" x2="290.89" y2="573.41" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="192.78" y1="305.06" x2="190.88" y2="353.67" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="192.67" y1="538.02" x2="190.90" y2="583.36" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="246.36" y1="341.06" x2="246.36" y2="295.22" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="146.36" y1="354.11" x2="146.36" y2="305.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="246.36" y1="573.41" x2="246.36" y2="528.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="811.45" y1="71.86" x2="854.48" y2="71.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="151.17" y1="663.46" x2="151.17" y2="624.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="491.17" y1="663.27" x2="491.17" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="250.00" y1="319.00" x2="291.85" y2="319.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="150.00" y1="329.00" x2="191.85" y2="329.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="250.00" y1="549.00" x2="291.85" y2="549.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="150.00" y1="559.00" x2="191.85" y2="559.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="287.28" y1="624.28" x2="287.28" y2="663.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="749.05" y1="71.89" x2="790.95" y2="71.89" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="244.65" y1="155.54" x2="281.13" y2="155.54" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="269.42" y1="531.00" x2="269.42" y2="571.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="169.42" y1="541.00" x2="169.42" y2="581.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="269.42" y1="301.00" x2="269.42" y2="341.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="169.42" y1="311.00" x2="169.42" y2="351.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="909.56" y1="1.00" x2="909.56" y2="40.72" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="111.73" y1="430.15" x2="132.04" y2="464.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="96.02" y1="396.99" x2="112.02" y2="429.99" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="249.61" y1="1.00" x2="249.61" y2="38.53" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="249.61" y1="38.53" x2="289.61" y2="38.53" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="165.26" y1="637.81" x2="165.26" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="273.26" y1="637.70" x2="273.26" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="505.26" y1="638.19" x2="505.26" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="289.94" y1="431.25" x2="284.95" y2="466.16" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="897.21" y1="331.18" x2="897.21" y2="297.10" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="109.01" y1="222.00" x2="109.01" y2="228.80" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="109.01" y1="228.80" x2="109.01" y2="256.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="187.01" y1="222.00" x2="187.01" y2="249.20" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="187.01" y1="249.20" x2="187.01" y2="256.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="154.54" y1="222.00" x2="154.54" y2="255.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="443.62" y1="1.01" x2="445.22" y2="33.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="909.78" y1="664.06" x2="909.78" y2="667.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="909.78" y1="667.81" x2="909.78" y2="679.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="909.78" y1="679.96" x2="909.78" y2="697.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="335.50" y1="198.00" x2="335.50" y2="231.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="153.01" y1="163.66" x2="186.00" y2="163.66" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="56.66" y1="223.00" x2="56.66" y2="255.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="357.50" y1="198.01" x2="357.50" y2="230.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="118.90" y1="223.01" x2="121.04" y2="255.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="185.98" y1="132.37" x2="153.99" y2="133.65" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="153.01" y1="131.95" x2="185.02" y2="131.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="289.61" y1="5.00" x2="289.61" y2="38.53" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="128.57" y1="222.22" x2="137.45" y2="255.89" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="283.68" y1="474.13" x2="277.49" y2="504.90" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="934.56" y1="18.47" x2="908.99" y2="40.72" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="9.62" y1="222.98" x2="8.60" y2="240.45" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="8.60" y1="240.45" x2="7.81" y2="254.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="153.00" y1="200.06" x2="183.98" y2="201.55" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="454.55" y1="1.02" x2="453.35" y2="32.01" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="143.11" y1="655.46" x2="143.11" y2="651.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="143.11" y1="651.46" x2="143.11" y2="624.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="483.11" y1="655.27" x2="483.11" y2="651.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="483.11" y1="651.27" x2="483.11" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="269.62" y1="199.00" x2="269.62" y2="230.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="266.62" y1="230.00" x2="266.62" y2="199.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="289.62" y1="199.00" x2="289.62" y2="230.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="286.62" y1="230.00" x2="286.62" y2="199.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="305.40" y1="199.90" x2="308.26" y2="214.09" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="308.26" y1="214.09" x2="311.44" y2="229.92" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="102.72" y1="223.97" x2="100.44" y2="246.34" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="100.44" y1="246.34" x2="99.66" y2="253.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="761.87" y1="79.82" x2="792.40" y2="77.99" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="20.05" y1="224.00" x2="20.05" y2="254.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="328.81" y1="200.00" x2="328.81" y2="230.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="117.45" y1="224.00" x2="117.45" y2="254.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="295.34" y1="624.28" x2="295.34" y2="651.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="295.34" y1="651.27" x2="295.34" y2="655.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="11.40" y1="222.00" x2="11.40" y2="252.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="263.25" y1="367.97" x2="267.69" y2="397.11" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="320.63" y1="200.07" x2="318.98" y2="212.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="318.98" y1="212.96" x2="316.92" y2="228.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="300.73" y1="200.97" x2="297.65" y2="229.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="26.39" y1="224.97" x2="24.69" y2="254.04" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <line x1="72.50" y1="222.03" x2="74.18" y2="239.82" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="74.18" y1="239.82" x2="75.55" y2="254.39" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.38" y1="331.18" x2="901.38" y2="297.63" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="128.57" y1="222.22" x2="124.67" y2="252.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="21.41" y1="223.04" x2="23.42" y2="244.01" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="23.42" y1="244.01" x2="24.09" y2="250.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="144.41" y1="253.72" x2="144.64" y2="248.13" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="144.64" y1="248.13" x2="145.50" y2="226.98" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="449.45" y1="2.00" x2="449.45" y2="30.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="281.13" y1="155.54" x2="281.13" y2="163.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="281.13" y1="163.12" x2="281.13" y2="183.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="155.15" y1="487.96" x2="161.70" y2="514.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="152.08" y1="192.43" x2="178.97" y2="197.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="5.59" y1="224.02" x2="7.04" y2="251.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="147.11" y1="223.86" x2="147.11" y2="227.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="147.11" y1="227.05" x2="147.11" y2="229.95" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="147.11" y1="229.95" x2="147.11" y2="248.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="315.19" y1="368.72" x2="338.32" y2="383.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="85.68" y1="223.07" x2="91.80" y2="249.21" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="340.51" y1="200.91" x2="345.17" y2="227.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="299.28" y1="624.28" x2="299.28" y2="651.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="131.82" y1="464.25" x2="141.82" y2="484.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="179.00" y1="196.95" x2="154.02" y2="198.41" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="295.08" y1="232.00" x2="296.55" y2="206.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="924.04" y1="262.77" x2="897.37" y2="264.29" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="799.32" y1="493.40" x2="800.30" y2="468.35" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="774.13" y1="47.18" x2="749.05" y2="48.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="245.25" y1="181.14" x2="251.44" y2="181.14" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="251.44" y1="181.14" x2="270.00" y2="181.14" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="290.03" y1="489.15" x2="281.09" y2="507.43" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="302.10" y1="114.02" x2="278.85" y2="114.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="180.52" y1="137.31" x2="169.19" y2="139.33" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="169.19" y1="139.33" x2="156.73" y2="141.55" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="325.67" y1="229.97" x2="324.54" y2="206.98" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="811.45" y1="47.69" x2="811.45" y2="71.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="175.01" y1="174.92" x2="163.60" y2="173.66" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="163.60" y1="173.66" x2="153.05" y2="172.49" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="97.57" y1="246.05" x2="99.57" y2="224.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="850.04" y1="454.22" x2="835.67" y2="471.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="749.05" y1="48.20" x2="749.05" y2="71.89" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="790.95" y1="71.89" x2="790.95" y2="47.69" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="150.65" y1="504.22" x2="162.80" y2="522.93" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="308.17" y1="344.61" x2="302.11" y2="367.16" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="46.17" y1="244.02" x2="48.63" y2="223.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="50.71" y1="232.97" x2="48.55" y2="253.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="78.57" y1="253.71" x2="79.93" y2="240.54" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="79.93" y1="240.54" x2="80.71" y2="232.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="549.00" y1="188.66" x2="570.54" y2="188.66" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="503.16" y1="267.63" x2="522.06" y2="276.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="163.94" y1="170.56" x2="175.36" y2="171.71" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="175.36" y1="171.71" x2="183.94" y2="172.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="774.13" y1="84.80" x2="756.72" y2="83.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="275.32" y1="163.12" x2="275.32" y2="183.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="194.12" y1="444.19" x2="214.21" y2="444.19" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="973.87" y1="584.19" x2="994.66" y2="584.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="224.67" y1="444.15" x2="244.23" y2="444.15" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="154.12" y1="604.25" x2="154.12" y2="624.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="284.12" y1="604.06" x2="284.12" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="534.12" y1="604.06" x2="534.12" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="614.12" y1="664.06" x2="614.12" y2="683.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="954.12" y1="664.06" x2="954.12" y2="683.92" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="973.87" y1="134.09" x2="994.66" y2="134.09" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="554.12" y1="364.09" x2="574.55" y2="364.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="554.12" y1="584.09" x2="574.55" y2="584.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="299.04" y1="604.06" x2="298.84" y2="608.63" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="298.84" y1="608.63" x2="298.36" y2="619.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="298.36" y1="619.92" x2="298.17" y2="624.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="574.55" y1="322.97" x2="593.07" y2="324.03" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="122.88" y1="240.12" x2="126.30" y2="222.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="79.54" y1="222.06" x2="76.90" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="2.86" y1="240.12" x2="4.48" y2="222.03" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="320.71" y1="230.98" x2="322.13" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="347.92" y1="230.50" x2="346.84" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="313.03" y1="231.00" x2="311.98" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="897.37" y1="264.29" x2="897.37" y2="282.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="593.07" y1="554.81" x2="574.55" y2="554.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="131.95" y1="223.01" x2="135.61" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="275.96" y1="213.52" x2="279.21" y2="229.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="262.01" y1="487.77" x2="259.23" y2="505.04" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="175.72" y1="223.60" x2="176.51" y2="227.88" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="176.51" y1="227.88" x2="178.80" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="281.95" y1="230.01" x2="279.82" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="30.59" y1="223.03" x2="28.85" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="901.57" y1="264.05" x2="900.27" y2="284.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="153.97" y1="143.63" x2="169.68" y2="142.92" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="154.12" y1="186.76" x2="171.22" y2="185.98" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="774.13" y1="47.16" x2="790.95" y2="48.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="171.44" y1="192.10" x2="153.00" y2="191.06" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="915.13" y1="301.19" x2="901.38" y2="310.23" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="143.47" y1="488.78" x2="150.61" y2="504.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="91.04" y1="254.94" x2="87.35" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="185.61" y1="138.79" x2="180.94" y2="139.69" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="180.94" y1="139.69" x2="169.64" y2="141.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="816.39" y1="389.95" x2="807.66" y2="403.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="301.76" y1="366.87" x2="299.81" y2="382.99" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="71.05" y1="240.12" x2="72.52" y2="255.08" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="180.63" y1="255.03" x2="179.87" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="171.08" y1="182.00" x2="186.01" y2="181.17" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="924.04" y1="263.73" x2="924.04" y2="282.25" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="997.38" y1="3.00" x2="997.38" y2="19.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="71.23" y1="240.12" x2="71.23" y2="224.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="409.43" y1="165.00" x2="409.43" y2="183.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="341.80" y1="198.05" x2="346.07" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="133.37" y1="362.13" x2="137.14" y2="376.97" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="307.70" y1="198.06" x2="311.09" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="269.43" y1="474.65" x2="262.01" y2="487.77" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="880.31" y1="282.73" x2="877.83" y2="297.10" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="184.95" y1="182.63" x2="171.18" y2="184.71" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="35.78" y1="225.03" x2="38.00" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="138.58" y1="255.06" x2="136.71" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="164.41" y1="534.26" x2="161.68" y2="514.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="888.69" y1="532.12" x2="904.00" y2="532.94" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="851.32" y1="386.35" x2="850.02" y2="403.77" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="275.20" y1="213.52" x2="274.05" y2="198.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="260.91" y1="160.14" x2="245.17" y2="161.14" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="39.84" y1="255.01" x2="38.85" y2="240.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="840.00" y1="79.75" x2="825.00" y2="79.75" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="395.92" y1="169.85" x2="409.43" y2="174.67" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="426.93" y1="169.91" x2="413.85" y2="174.57" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="825.05" y1="79.84" x2="810.84" y2="76.58" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="854.48" y1="76.87" x2="839.96" y2="79.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="86.60" y1="240.12" x2="83.97" y2="226.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="325.17" y1="199.02" x2="323.37" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="36.16" y1="240.12" x2="38.29" y2="253.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="245.79" y1="169.93" x2="245.13" y2="183.62" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="607.02" y1="416.77" x2="593.07" y2="415.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="639.23" y1="683.92" x2="639.23" y2="697.46" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="809.93" y1="473.00" x2="809.93" y2="459.42" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="2.95" y1="240.12" x2="2.95" y2="254.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="748.82" y1="76.59" x2="761.87" y2="79.82" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="278.85" y1="114.02" x2="264.32" y2="109.52" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="304.79" y1="459.22" x2="297.32" y2="474.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="297.15" y1="83.37" x2="309.85" y2="87.30" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="268.40" y1="174.94" x2="256.03" y2="177.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="384.42" y1="0.94" x2="385.94" y2="12.68" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="276.69" y1="200.05" x2="279.08" y2="213.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="167.73" y1="455.20" x2="180.01" y2="456.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="271.27" y1="445.20" x2="258.99" y2="446.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="171.45" y1="192.23" x2="182.96" y2="193.48" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="75.86" y1="240.12" x2="74.99" y2="254.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="260.91" y1="160.15" x2="273.00" y2="161.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="910.87" y1="184.69" x2="910.87" y2="197.89" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="807.67" y1="403.67" x2="799.71" y2="412.87" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="922.74" y1="282.48" x2="917.90" y2="297.63" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="789.81" y1="81.59" x2="774.13" y2="85.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="279.98" y1="424.02" x2="289.98" y2="431.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="244.58" y1="155.54" x2="246.11" y2="170.04" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="20.04" y1="23.75" x2="31.88" y2="26.17" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="949.08" y1="9.38" x2="937.06" y2="11.15" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="385.84" y1="0.10" x2="387.97" y2="12.68" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="756.72" y1="83.81" x2="745.99" y2="79.01" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="973.10" y1="534.09" x2="971.20" y2="545.56" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="171.11" y1="182.76" x2="157.85" y2="184.44" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="177.10" y1="240.12" x2="178.43" y2="252.11" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="426.50" y1="140.55" x2="434.73" y2="150.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="152.03" y1="171.33" x2="164.03" y2="170.35" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="479.91" y1="253.39" x2="479.91" y2="264.89" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="27.80" y1="240.12" x2="27.80" y2="252.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="606.00" y1="402.04" x2="593.07" y2="402.04" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="143.48" y1="607.81" x2="143.48" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="483.48" y1="607.81" x2="483.48" y2="620.24" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="913.48" y1="667.81" x2="913.48" y2="679.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="295.35" y1="608.48" x2="295.35" y2="619.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="635.35" y1="668.47" x2="635.35" y2="679.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="939.50" y1="56.19" x2="939.50" y2="71.81" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="268.40" y1="163.32" x2="268.40" y2="174.94" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="166.47" y1="475.77" x2="170.91" y2="486.05" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="176.20" y1="240.12" x2="174.37" y2="228.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="815.23" y1="449.11" x2="809.93" y2="459.13" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="737.53" y1="46.98" x2="749.05" y2="48.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="785.79" y1="318.99" x2="774.13" y2="320.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="846.84" y1="259.92" x2="858.15" y2="261.17" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="47.48" y1="254.96" x2="46.34" y2="243.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="49.85" y1="222.01" x2="50.84" y2="233.01" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="814.92" y1="458.90" x2="815.49" y2="469.73" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="949.50" y1="20.00" x2="949.08" y2="9.38" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="442.59" y1="12.68" x2="443.00" y2="0.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="252.40" y1="163.17" x2="252.19" y2="172.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="829.78" y1="466.13" x2="840.36" y2="466.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="491.00" y1="265.00" x2="502.00" y2="264.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="114.00" y1="1.09" x2="125.00" y2="1.09" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="434.73" y1="150.09" x2="434.73" y2="162.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="316.19" y1="102.05" x2="309.99" y2="110.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="394.11" y1="141.41" x2="387.58" y2="151.66" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="306.31" y1="351.54" x2="310.56" y2="361.05" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="809.93" y1="459.42" x2="799.71" y2="468.90" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="272.45" y1="405.75" x2="267.69" y2="397.11" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="997.64" y1="546.04" x2="995.86" y2="536.11" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="13.46" y1="8.05" x2="15.11" y2="17.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="909.79" y1="297.63" x2="908.13" y2="284.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="831.98" y1="470.77" x2="819.23" y2="471.87" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="185.00" y1="173.95" x2="174.99" y2="174.85" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="784.00" y1="259.62" x2="774.13" y2="260.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="55.31" y1="104.00" x2="54.98" y2="114.51" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="899.00" y1="291.04" x2="908.93" y2="291.10" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="80.75" y1="233.00" x2="80.75" y2="223.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="151.82" y1="467.41" x2="151.22" y2="475.60" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="287.17" y1="457.53" x2="287.80" y2="465.58" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="990.56" y1="110.70" x2="998.88" y2="119.12" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="830.62" y1="466.12" x2="819.23" y2="471.87" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="297.42" y1="363.26" x2="287.87" y2="367.71" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="106.05" y1="0.00" x2="117.54" y2="4.50" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="132.95" y1="0.00" x2="121.46" y2="4.50" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="640.25" y1="674.49" x2="638.24" y2="683.92" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="404.71" y1="137.24" x2="394.11" y2="141.41" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="952.16" y1="5.97" x2="953.52" y2="12.94" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="912.96" y1="532.58" x2="904.00" y2="533.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="98.69" y1="254.92" x2="97.31" y2="245.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="274.63" y1="524.23" x2="276.25" y2="512.84" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="952.16" y1="5.97" x2="959.02" y2="6.83" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="54.11" y1="114.51" x2="52.93" y2="124.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="996.36" y1="343.00" x2="996.00" y2="352.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="544.33" y1="193.93" x2="557.29" y2="194.32" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="638.92" y1="664.06" x2="639.24" y2="674.49" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="956.00" y1="16.84" x2="965.00" y2="16.84" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="309.85" y1="87.30" x2="315.20" y2="94.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="845.21" y1="288.65" x2="850.88" y2="297.10" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="842.24" y1="389.95" x2="838.88" y2="397.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="309.99" y1="110.83" x2="302.10" y2="114.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="150.20" y1="453.53" x2="159.61" y2="457.29" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="288.15" y1="443.79" x2="279.39" y2="447.29" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="296.55" y1="206.28" x2="299.12" y2="199.04" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="434.73" y1="162.19" x2="426.93" y2="169.91" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="389.33" y1="163.27" x2="395.92" y2="169.85" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="40.90" y1="577.60" x2="31.88" y2="580.54" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="169.97" y1="517.10" x2="161.70" y2="514.95" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="269.03" y1="507.10" x2="277.49" y2="504.90" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="256.03" y1="177.22" x2="263.38" y2="179.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="279.39" y1="447.29" x2="271.27" y2="445.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="159.61" y1="457.29" x2="167.73" y2="455.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="774.13" y1="566.27" x2="785.70" y2="569.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="261.93" y1="160.23" x2="252.40" y2="163.17" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="260.03" y1="160.81" x2="268.40" y2="163.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="913.01" y1="532.36" x2="911.27" y2="540.16" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="154.36" y1="475.92" x2="153.79" y2="484.37" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="284.64" y1="465.92" x2="285.18" y2="473.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="932.00" y1="280.85" x2="924.04" y2="282.25" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="911.59" y1="347.02" x2="913.09" y2="355.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="40.99" y1="590.11" x2="31.88" y2="588.58" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="884.32" y1="115.10" x2="873.12" y2="116.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="852.71" y1="567.09" x2="844.95" y2="568.17" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="315.20" y1="94.02" x2="316.19" y2="102.05" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="toilet"/>
+  <line x1="845.21" y1="319.94" x2="853.24" y2="320.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="170.33" y1="206.00" x2="170.13" y2="197.47" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="772.02" y1="24.96" x2="771.96" y2="27.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="937.00" y1="5.33" x2="937.06" y2="11.15" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="485.30" y1="255.08" x2="490.94" y2="260.07" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="153.01" y1="482.36" x2="155.16" y2="487.93" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="72.52" y1="255.08" x2="78.57" y2="253.71" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="20.50" y1="388.15" x2="12.98" y2="389.94" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="281.09" y1="507.43" x2="276.25" y2="512.84" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="999.02" y1="667.84" x2="990.61" y2="666.28" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="261.76" y1="155.54" x2="260.83" y2="160.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="868.31" y1="110.95" x2="867.51" y2="118.07" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="91.80" y1="249.21" x2="91.04" y2="254.94" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="944.04" y1="4.28" x2="937.00" y2="5.31" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="12.61" y1="365.81" x2="20.50" y2="366.43" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="930.00" y1="10.50" x2="937.05" y2="10.14" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="409.43" y1="172.15" x2="419.32" y2="172.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="403.68" y1="172.62" x2="409.43" y2="172.35" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="13.00" y1="362.21" x2="20.50" y2="361.87" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="268.40" y1="163.32" x2="275.32" y2="163.12" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="951.82" y1="4.20" x2="959.00" y2="4.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="957.00" y1="11.75" x2="964.00" y2="11.68" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="771.96" y1="27.96" x2="779.35" y2="27.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="774.13" y1="30.00" x2="779.30" y2="30.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="914.76" y1="545.56" x2="911.27" y2="540.16" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="47.09" y1="1.04" x2="44.25" y2="7.13" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="395.63" y1="169.56" x2="402.03" y2="172.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="427.18" y1="169.66" x2="420.97" y2="172.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="147.11" y1="248.23" x2="144.41" y2="253.72" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="272.25" y1="466.12" x2="269.23" y2="472.12" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="12.61" y1="365.81" x2="8.00" y2="370.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="867.99" y1="284.61" x2="863.91" y2="289.93" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="174.37" y1="228.28" x2="175.72" y2="223.60" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="180.52" y1="137.31" x2="185.61" y2="138.79" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="245.79" y1="169.93" x2="252.19" y2="172.06" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="286.27" y1="470.88" x2="285.11" y2="476.85" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="930.96" y1="4.24" x2="937.00" y2="5.33" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="869.08" y1="290.99" x2="867.99" y2="284.61" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="198.03" y1="921.16" x2="204.50" y2="920.09" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="131.79" y1="354.25" x2="132.37" y2="361.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="549.00" y1="189.25" x2="557.29" y2="189.85" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="384.62" y1="448.00" x2="384.23" y2="454.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="54.50" y1="458.00" x2="54.77" y2="464.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="476.00" y1="265.00" x2="479.91" y2="264.89" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="907.00" y1="198.00" x2="910.87" y2="197.89" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="153.19" y1="475.00" x2="153.02" y2="482.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="285.81" y1="465.00" x2="285.98" y2="472.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="779.35" y1="27.96" x2="779.23" y2="32.99" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="171.00" y1="192.08" x2="170.87" y2="197.43" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="195.09" y1="114.20" x2="204.50" y2="113.99" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="110.80" y1="458.00" x2="110.92" y2="464.25" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="328.20" y1="448.00" x2="328.09" y2="454.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="848.00" y1="198.14" x2="854.50" y2="198.04" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="991.00" y1="10.14" x2="997.38" y2="10.23" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="198.00" y1="933.23" x2="204.50" y2="933.15" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="179.00" y1="197.00" x2="185.00" y2="196.95" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="810.07" y1="458.87" x2="814.92" y2="458.90" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="387.58" y1="151.66" x2="387.61" y2="158.15" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="869.22" y1="291.00" x2="869.22" y2="297.10" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="911.59" y1="347.02" x2="914.74" y2="342.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="858.15" y1="316.80" x2="853.24" y2="320.23" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="145.50" y1="226.98" x2="147.11" y2="223.86" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="818.39" y1="465.34" x2="815.49" y2="469.73" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="852.71" y1="567.09" x2="857.92" y2="570.43" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="157.85" y1="184.44" x2="154.12" y2="186.76" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="601.07" y1="409.11" x2="606.11" y2="406.19" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="823.08" y1="462.08" x2="818.22" y2="466.38" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="996.18" y1="116.39" x2="994.66" y2="121.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="479.91" y1="253.39" x2="485.30" y2="255.08" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="846.84" y1="259.92" x2="845.21" y2="264.82" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <line x1="387.61" y1="158.15" x2="389.33" y2="163.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="245.08" y1="160.29" x2="252.40" y2="162.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="268.40" y1="177.59" x2="263.38" y2="179.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="297.16" y1="474.20" x2="295.85" y2="479.13" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="141.86" y1="484.26" x2="143.17" y2="489.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="829.78" y1="466.13" x2="830.92" y2="470.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="819.26" y1="460.05" x2="818.39" y2="465.34" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="683.92" y1="198.41" x2="678.95" y2="197.24" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="134.25" y1="118.95" x2="135.58" y2="124.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="868.20" y1="77.91" x2="872.65" y2="78.89" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="868.20" y1="9.93" x2="872.65" y2="10.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="868.20" y1="83.93" x2="872.65" y2="84.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="868.20" y1="110.93" x2="872.65" y2="111.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="872.65" y1="76.17" x2="868.20" y2="77.07" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="832.02" y1="471.21" x2="835.67" y2="471.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="831.98" y1="470.77" x2="832.45" y2="476.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="122.52" y1="240.12" x2="122.14" y2="245.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="413.18" y1="165.00" x2="412.74" y2="172.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <line x1="444.54" y1="33.93" x2="449.00" y2="34.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="999.00" y1="110.00" x2="990.56" y2="110.48" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="301.76" y1="366.87" x2="297.42" y2="363.26" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="960.22" y1="20.00" x2="960.08" y2="16.84" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="875.00" y1="282.50" x2="880.31" y2="282.73" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="345.17" y1="227.12" x2="347.92" y2="230.50" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="774.13" y1="33.17" x2="779.00" y2="33.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="772.02" y1="24.96" x2="777.00" y2="24.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <line x1="877.86" y1="110.24" x2="873.12" y2="116.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="453.18" y1="115.89" x2="448.60" y2="119.47" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="792.40" y1="77.99" x2="789.81" y2="81.59" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="123.17" y1="378.87" x2="125.17" y2="381.44" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <line x1="492.01" y1="260.99" x2="497.36" y2="264.97" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="178.43" y1="252.11" x2="180.63" y2="255.03" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="156.73" y1="141.55" x2="153.97" y2="143.63" fill="none" stroke="black" stroke-width="1.50"/>
+  <line x1="245.00" y1="175.00" x2="245.00" y2="171.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="267.00" y1="163.00" x2="267.00" y2="175.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="252.00" y1="175.00" x2="252.00" y2="172.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="245.00" y1="163.00" x2="246.00" y2="170.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="143.00" y1="608.00" x2="142.00" y2="606.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="142.00" y1="606.00" x2="143.00" y2="604.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="143.00" y1="604.00" x2="153.00" y2="604.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="153.00" y1="604.00" x2="154.00" y2="605.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="154.00" y1="605.00" x2="154.00" y2="608.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="143.00" y1="608.00" x2="154.00" y2="608.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="143.00" y1="608.00" x2="143.00" y2="613.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="143.00" y1="613.00" x2="144.00" y2="614.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="144.00" y1="614.00" x2="153.00" y2="614.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="153.00" y1="614.00" x2="154.00" y2="613.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="154.00" y1="613.00" x2="154.00" y2="608.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="285.00" y1="608.00" x2="285.00" y2="605.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="285.00" y1="605.00" x2="286.00" y2="604.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="286.00" y1="604.00" x2="296.00" y2="604.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="296.00" y1="604.00" x2="297.00" y2="605.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="297.00" y1="605.00" x2="297.00" y2="607.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="297.00" y1="607.00" x2="295.00" y2="608.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="295.00" y1="608.00" x2="295.00" y2="613.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="295.00" y1="613.00" x2="294.00" y2="614.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="294.00" y1="614.00" x2="286.00" y2="614.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="286.00" y1="614.00" x2="285.00" y2="613.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="285.00" y1="613.00" x2="285.00" y2="608.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <line x1="285.00" y1="608.00" x2="295.00" y2="608.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="chair"/>
+  <path d="M 856.96 627.69 A 337.00 337.00 0 0 1 774.03 627.79" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 299.24 114.78 A 159.52 159.52 0 0 1 243.97 121.67" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 243.97 76.38 A 150.67 150.67 0 0 1 297.26 83.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 453.94 193.91 A 98.34 98.34 0 0 0 480.68 252.36" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 166.78 415.89 A 86.01 86.01 0 0 0 176.09 378.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 130.01 41.15 A 78.82 78.82 0 0 0 56.08 104.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 371.46 37.99 A 78.56 78.56 0 0 0 444.00 113.97" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 296.97 84.24 A 66.10 66.10 0 0 0 265.19 88.48" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 808.58 78.77 A 52.78 52.78 0 0 0 854.09 81.23" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 182.15 430.35 A 46.60 46.60 0 0 1 159.02 433.84" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 858.47 305.32 A 46.41 46.41 0 0 0 896.79 312.21" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 131.70 360.93 A 43.62 43.62 0 0 1 100.03 393.11" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 883.99 233.91 A 42.25 42.25 0 0 0 847.81 258.91" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 267.30 397.27 A 42.19 42.19 0 0 0 256.73 419.96" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 256.93 420.15 A 40.95 40.95 0 0 0 279.97 423.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 170.62 486.30 A 40.47 40.47 0 0 1 178.77 516.97" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 258.41 446.96 A 39.87 39.87 0 0 0 268.01 475.99" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 884.00 234.19 A 39.15 39.15 0 0 1 922.74 262.79" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 405.05 138.28 A 36.69 36.69 0 0 1 426.00 140.99" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <path d="M 179.74 457.04 A 36.49 36.49 0 0 1 171.41 486.35" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 171.40 406.59 A 34.27 34.27 0 0 1 181.93 430.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 403.88 136.58 A 28.20 28.20 0 0 1 426.97 140.04" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <path d="M 176.26 377.41 A 27.83 27.83 0 0 0 151.30 378.54" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 287.70 368.54 A 27.83 27.83 0 0 0 262.74 367.41" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="bed"/>
+  <path d="M 832.11 476.02 A 23.36 23.36 0 0 1 821.13 491.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 959.06 119.83 A 22.26 22.26 0 0 0 973.94 119.83" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 924.36 282.60 A 19.72 19.72 0 0 0 914.95 301.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 799.77 482.51 A 19.69 19.69 0 0 0 821.01 491.03" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <path d="M 932.00 572.98 A 19.53 19.53 0 0 0 914.82 589.98" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 915.24 300.93 A 19.37 19.37 0 0 0 931.98 315.21" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 268.98 534.87 A 17.29 17.29 0 0 0 255.07 549.01" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 931.99 280.65 A 17.27 17.27 0 1 1 932.00 315.13" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 932.00 573.11 A 17.13 17.13 0 1 1 915.19 590.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 427.02 139.97 A 17.13 17.13 0 0 1 434.21 164.12" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <path d="M 393.14 142.21 A 15.84 15.84 0 0 0 388.83 164.11" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <path d="M 255.19 318.98 A 15.59 15.59 0 0 0 268.97 333.24" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 255.19 548.98 A 15.59 15.59 0 0 0 268.97 563.24" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 269.00 305.06 A 14.14 14.14 0 1 1 268.99 333.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 169.00 315.06 A 14.14 14.14 0 1 1 168.99 343.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 269.00 535.06 A 14.14 14.14 0 1 1 268.99 563.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 169.00 545.06 A 14.14 14.14 0 1 1 168.99 573.28" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 502.06 251.95 A 10.15 10.15 0 0 1 502.40 265.34" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 678.71 196.59 A 9.53 9.53 0 0 0 681.88 185.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 268.96 541.80 A 9.22 9.22 0 0 0 261.80 548.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 498.33 263.78 A 8.11 8.11 0 0 1 501.92 251.82" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 688.13 198.76 A 7.90 7.90 0 0 0 692.47 185.51" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 852.83 297.02 A 7.41 7.41 0 0 0 857.97 303.09" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 262.04 549.00 A 6.72 6.72 0 0 0 269.01 556.14" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 262.04 319.00 A 6.72 6.72 0 0 0 269.01 326.14" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 169.00 321.99 A 6.69 6.69 0 0 1 176.96 329.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 169.00 551.99 A 6.69 6.69 0 0 1 176.96 559.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 907.93 284.83 A 6.24 6.24 0 0 0 903.99 291.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 634.11 698.03 A 5.83 5.83 0 0 0 634.89 703.07" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <path d="M 863.93 290.11 A 5.83 5.83 0 0 0 868.97 290.89" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 913.11 703.07 A 5.83 5.83 0 0 0 913.89 698.03" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <path d="M 777.43 320.30 A 5.22 5.22 0 0 0 784.70 327.57" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 852.57 320.30 A 5.22 5.22 0 0 1 845.30 327.57" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 911.70 347.43 A 5.22 5.22 0 0 0 904.43 354.70" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 904.24 533.14 A 4.96 4.96 0 0 0 911.61 539.50" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 784.61 560.50 A 4.96 4.96 0 0 0 777.24 566.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 845.39 560.50 A 4.96 4.96 0 0 1 852.76 566.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sofa"/>
+  <path d="M 33.22 233.69 A 4.92 4.92 0 0 1 34.77 239.88" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 945.31 17.22 A 4.92 4.92 0 0 1 938.00 18.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 944.07 10.00 A 4.90 4.90 0 0 1 938.01 14.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 175.74 329.14 A 4.87 4.87 0 0 1 169.14 335.74" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 175.74 559.14 A 4.87 4.87 0 0 1 169.14 565.74" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 936.92 12.82 A 4.85 4.85 0 0 0 934.02 18.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 484.44 254.71 A 4.58 4.58 0 1 1 491.43 260.32" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 956.74 11.85 A 4.32 4.32 0 0 1 964.26 11.85" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 898.99 286.02 A 4.26 4.26 0 0 1 900.94 290.98" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 898.99 293.02 A 4.26 4.26 0 0 1 900.94 297.98" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 835.92 471.02 A 4.14 4.14 0 0 1 832.00 476.16" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <path d="M 689.02 185.03 A 4.03 4.03 0 1 0 693.65 191.56" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 996.75 5.34 A 3.77 3.77 0 0 0 991.09 9.96" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 990.87 9.97 A 3.68 3.68 0 0 0 996.72 13.64" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 374.00 33.94 A 3.26 3.26 0 0 0 371.02 38.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 412.98 177.03 A 2.87 2.87 0 0 1 412.05 182.19" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="sink"/>
+  <path d="M 953.17 13.03 A 2.72 2.72 0 0 1 949.09 14.85" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 999.17 119.03 A 2.72 2.72 0 0 1 995.09 120.85" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 130.09 41.15 A 2.72 2.72 0 0 1 134.17 42.97" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 183.03 192.83 A 2.72 2.72 0 0 1 184.85 196.91" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 125.17 253.03 A 2.72 2.72 0 0 1 121.09 254.85" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 32.09 223.15 A 2.72 2.72 0 0 1 36.17 224.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 814.95 469.99 A 2.60 2.60 0 0 0 818.89 472.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <path d="M 491.11 260.60 A 2.41 2.41 0 0 0 490.92 265.30" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 27.93 252.01 A 2.37 2.37 0 0 1 23.88 254.11" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <path d="M 10.59 252.09 A 2.25 2.25 0 0 1 6.83 254.18" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 996.95 352.02 A 2.20 2.20 0 0 1 994.02 354.95" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 996.95 535.98 A 2.20 2.20 0 0 0 994.02 533.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 849.02 383.05 A 2.20 2.20 0 0 1 851.95 385.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="table"/>
+  <path d="M 74.05 1.02 A 2.20 2.20 0 0 0 76.98 3.95" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 167.02 3.95 A 2.20 2.20 0 0 0 169.95 1.02" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 963.95 12.02 A 2.20 2.20 0 0 1 961.02 14.95" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 184.00 201.10 A 2.15 2.15 0 0 0 184.99 197.03" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 2.83 254.00 A 1.98 1.98 0 1 0 6.74 254.00" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 19.83 254.00 A 1.98 1.98 0 1 0 23.74 254.00" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <path d="M 30.09 222.95 A 1.78 1.78 0 1 0 27.15 224.88" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="684.62" cy="104.21" r="39.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="296.72" cy="171.71" r="7.51" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="702.00" cy="191.83" r="5.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="713.00" cy="191.83" r="5.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="862.00" cy="191.83" r="5.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="873.00" cy="191.83" r="5.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="921.00" cy="191.83" r="5.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="932.00" cy="191.83" r="5.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="943.00" cy="191.83" r="5.05" fill="none" stroke="black" stroke-width="1.50"/>
+  <text x="615.64" y="415.55" font-size="15.86" fill="black" stroke="none">g</text>
+  <text x="635.64" y="415.55" font-size="15.86" fill="black" stroke="none">A</text>
+  <text x="660.14" y="415.55" font-size="15.86" fill="black" stroke="none">J</text>
+  <text x="662.14" y="415.55" font-size="15.86" fill="black" stroke="none">.</text>
+  <text x="662.14" y="415.55" font-size="15.86" fill="black" stroke="none">k</text>
+  <text x="675.64" y="415.55" font-size="15.86" fill="black" stroke="none">J</text>
+  <text x="689.14" y="415.55" font-size="15.86" fill="black" stroke="none">.</text>
+  <text x="689.14" y="415.55" font-size="15.86" fill="black" stroke="none">/</text>
+  <text x="360.97" y="590.90" font-size="18.30" fill="black" stroke="none">P</text>
+  <text x="373.47" y="590.90" font-size="18.30" fill="black" stroke="none">C</text>
+  <text x="385.47" y="590.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="396.97" y="590.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="407.47" y="590.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="418.97" y="590.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="207.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="218.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="241.97" y="933.90" font-size="18.30" fill="black" stroke="none">6</text>
+  <text x="252.47" y="933.90" font-size="18.30" fill="black" stroke="none">5</text>
+  <text x="263.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="749.47" y="739.90" font-size="18.30" fill="black" stroke="none">C</text>
+  <text x="761.97" y="739.90" font-size="18.30" fill="black" stroke="none">2</text>
+  <text x="772.97" y="739.90" font-size="18.30" fill="black" stroke="none">7</text>
+  <text x="783.47" y="739.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="794.97" y="739.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="495.90" y="97.53" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 495.90 97.53)">M</text>
+  <text x="495.90" y="83.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 495.90 83.03)">0</text>
+  <text x="495.90" y="72.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 495.90 72.03)">8</text>
+  <text x="495.90" y="61.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 495.90 61.03)">2</text>
+  <text x="495.90" y="50.53" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 495.90 50.53)">1</text>
+  <text x="72.47" y="165.91" font-size="18.30" fill="black" stroke="none">M</text>
+  <text x="86.97" y="165.91" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="97.97" y="165.91" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="108.97" y="165.91" font-size="18.30" fill="black" stroke="none">2</text>
+  <text x="119.47" y="165.91" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="477.47" y="170.91" font-size="18.30" fill="black" stroke="none">M</text>
+  <text x="491.97" y="170.91" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="502.97" y="170.91" font-size="18.30" fill="black" stroke="none">9</text>
+  <text x="513.97" y="170.91" font-size="18.30" fill="black" stroke="none">2</text>
+  <text x="524.47" y="170.91" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="662.47" y="125.91" font-size="18.30" fill="black" stroke="none">4</text>
+  <text x="673.97" y="125.91" font-size="18.30" fill="black" stroke="none">7</text>
+  <text x="683.47" y="125.91" font-size="18.30" fill="black" stroke="none">-</text>
+  <text x="693.47" y="125.91" font-size="18.30" fill="black" stroke="none">D</text>
+  <text x="19.97" y="933.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="30.97" y="933.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="41.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="52.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="359.97" y="933.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="370.97" y="933.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="381.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="392.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="740.97" y="933.90" font-size="18.30" fill="black" stroke="none">2</text>
+  <text x="751.97" y="933.90" font-size="18.30" fill="black" stroke="none">7</text>
+  <text x="762.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="773.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="309.97" y="265.90" font-size="18.30" fill="black" stroke="none">2</text>
+  <text x="320.47" y="265.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="331.97" y="265.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="342.97" y="265.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="45.47" y="590.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="56.97" y="590.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="67.47" y="590.90" font-size="18.30" fill="black" stroke="none">1</text>
+  <text x="78.97" y="590.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="21.90" y="60.53" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 21.90 60.53)">1</text>
+  <text x="21.90" y="49.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 21.90 49.03)">-</text>
+  <text x="21.90" y="49.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 21.90 49.03)">f</text>
+  <text x="21.90" y="38.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 21.90 38.03)">0</text>
+  <text x="496.97" y="933.90" font-size="18.30" fill="black" stroke="none">8</text>
+  <text x="507.47" y="933.90" font-size="18.30" fill="black" stroke="none">5</text>
+  <text x="518.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="576.97" y="933.90" font-size="18.30" fill="black" stroke="none">7</text>
+  <text x="587.47" y="933.90" font-size="18.30" fill="black" stroke="none">5</text>
+  <text x="598.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="921.97" y="933.90" font-size="18.30" fill="black" stroke="none">7</text>
+  <text x="932.47" y="933.90" font-size="18.30" fill="black" stroke="none">5</text>
+  <text x="943.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="146.97" y="933.90" font-size="18.30" fill="black" stroke="none">6</text>
+  <text x="157.47" y="933.90" font-size="18.30" fill="black" stroke="none">5</text>
+  <text x="168.97" y="933.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="748.98" y="422.84" font-size="10.98" fill="black" stroke="none">L</text>
+  <text x="753.98" y="422.84" font-size="10.98" fill="black" stroke="none">/</text>
+  <text x="759.48" y="422.84" font-size="10.98" fill="black" stroke="none">1</text>
+  <text x="763.90" y="29.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 763.90 29.03)">2</text>
+  <text x="763.90" y="18.03" font-size="18.30" fill="black" stroke="none" transform="rotate(-90.00 763.90 18.03)">2</text>
+  <text x="749.14" y="412.27" font-size="12.20" fill="black" stroke="none">r</text>
+  <text x="756.64" y="412.27" font-size="12.20" fill="black" stroke="none">-</text>
+  <text x="169.30" y="409.70" font-size="8.00" fill="black" stroke="none" transform="rotate(-90.00 169.30 409.70)">.</text>
+  <text x="169.30" y="404.70" font-size="8.00" fill="black" stroke="none" transform="rotate(-90.00 169.30 404.70)">x</text>
+  <text x="468.13" y="418.11" font-size="23.18" fill="black" stroke="none">.</text>
+  <text x="487.63" y="418.11" font-size="23.18" fill="black" stroke="none">A</text>
+  <text x="20.97" y="590.90" font-size="18.30" fill="black" stroke="none">P</text>
+  <text x="507.97" y="265.90" font-size="18.30" fill="black" stroke="none">0</text>
+  <text x="94.80" y="449.80" font-size="8.00" fill="black" stroke="none">f</text>
+  <text x="254.87" y="337.08" font-size="48.80" fill="black" stroke="none">Φ</text>
+  <text x="154.87" y="347.08" font-size="48.80" fill="black" stroke="none">Φ</text>
+  <text x="254.87" y="567.08" font-size="48.80" fill="black" stroke="none">Φ</text>
+  <text x="154.87" y="577.08" font-size="48.80" fill="black" stroke="none">Φ</text>
+  <text x="789.96" y="35.69" font-size="21.96" fill="black" stroke="none">J</text>
+  <text x="754.14" y="390.27" font-size="12.20" fill="black" stroke="none">O</text>
+  <text x="754.14" y="401.27" font-size="12.20" fill="black" stroke="none">O</text>
+  <text x="971.63" y="20.61" font-size="23.18" fill="black" stroke="none">R</text>
+</svg>

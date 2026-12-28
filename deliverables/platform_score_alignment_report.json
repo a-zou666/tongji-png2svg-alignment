@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-28T10:30:00+08:00",
+  "competition": "Tianchi 532537 PNG2SVG",
+  "ruler_version": "strict-e1b-conservative-v1",
+  "daily_quota_remaining_after_submit": 1,
+  "daily_quota_total": 3,
+  "best_submission": {
+    "version": "W9.2",
+    "zip_path": "deliverables/tianchi_532537_w9_2_submission.zip",
+    "zip_bytes": 1019207,
+    "zip_sha256": "419B27D44BEAD124CBBAF33DF5A8245A2EBA36FF4CD5B83DFA51E83BC9C3A833",
+    "submitted_at": "2026-12-28 10:27:28",
+    "live_score": 56.16,
+    "previous_best_live_score": 54.94,
+    "live_delta_vs_w9_1": 1.22,
+    "live_delta_vs_w7c": 1.94
+  },
+  "rollback_baseline": {
+    "version": "W9.1",
+    "zip_path": "deliverables/tianchi_532537_w9_1_submission.zip",
+    "zip_bytes": 1039213,
+    "zip_sha256": "FF3BC8F0B6FEDA6E74E13DF2E6A693D6F0A8D1CB8A5AED8EADEDD0E97C8CCB6E",
+    "live_score": 54.94
+  },
+  "anchors": [
+    {
+      "version": "W7C",
+      "submitted_at": "2026-12-27 18:09:25",
+      "live_score": 54.22,
+      "strict_conservative": 57.011,
+      "official": 86.306,
+      "arch_strict": 57.92,
+      "struct_strict": 56.102,
+      "prelim_weighted_strict_82_18": 57.5928,
+      "strict_minus_live": 2.791
+    },
+    {
+      "version": "W8E",
+      "submitted_at": "2026-12-27 23:50:38",
+      "live_score": 54.39,
+      "strict_conservative": 58.897,
+      "official": 84.489,
+      "arch_strict": 57.34,
+      "struct_strict": 60.454,
+      "prelim_weighted_strict_82_18": 57.9005,
+      "strict_minus_live": 4.507
+    },
+    {
+      "version": "W9.1",
+      "submitted_at": "2026-12-28 04:11:42",
+      "live_score": 54.94,
+      "strict_conservative": 60.033,
+      "official": 86.141,
+      "arch_strict": 58.092,
+      "struct_strict": 61.974,
+      "prelim_weighted_strict_82_18": 58.7908,
+      "strict_minus_live": 5.093
+    },
+    {
+      "version": "W9.2",
+      "submitted_at": "2026-12-28 10:27:28",
+      "live_score": 56.16,
+      "strict_conservative": 69.377,
+      "official": 87.21,
+      "arch_strict": 71.474,
+      "struct_strict": 67.28,
+      "prelim_weighted_strict_82_18": 70.7191,
+      "arch_official": 88.886,
+      "struct_official": 85.534,
+      "prelim_weighted_official_82_18": 88.2826,
+      "render_f1_1px": 0.9369,
+      "render_f1_4px": 0.9894,
+      "direction_agreement": "10/10",
+      "strict_minus_live": 13.217
+    }
+  ],
+  "step_conversions": [
+    {
+      "transition": "W7C -> W8E",
+      "live_delta": 0.17,
+      "strict_delta": 1.886,
+      "strict_to_live_ratio": 0.0901,
+      "weighted_strict_delta_82_18": 0.3078,
+      "official_delta": -1.817,
+      "direction_agreement": "6/10"
+    },
+    {
+      "transition": "W8E -> W9.1",
+      "live_delta": 0.55,
+      "strict_delta": 1.136,
+      "strict_to_live_ratio": 0.4842,
+      "weighted_strict_delta_82_18": 0.8903,
+      "official_delta": 1.652,
+      "direction_agreement": "10/10"
+    },
+    {
+      "transition": "W9.1 -> W9.2",
+      "live_delta": 1.22,
+      "strict_delta": 9.344,
+      "strict_to_live_ratio": 0.1306,
+      "weighted_strict_delta_82_18": 11.9283,
+      "weighted_strict_to_live_ratio": 0.1023,
+      "official_delta": 1.069,
+      "weighted_official_delta_82_18": 1.4549,
+      "direction_agreement": "10/10"
+    }
+  ],
+  "w9_2_prediction_vs_live": {
+    "predicted_point": 56.4,
+    "predicted_low": 31.1,
+    "predicted_high": 81.7,
+    "extrapolated": true,
+    "live_score": 56.16,
+    "error_point_minus_live": 0.24,
+    "note": "Predicted interval was 50.6 pts wide and flagged extrapolated/unreliable; the 0.24 pt error should NOT be treated as proof of tight calibration accuracy."
+  },
+  "key_takeaways": [
+    "W9.2 is the new best live submission at 56.1600 (+1.22 vs W9.1 54.9400, +1.94 vs W7C 54.2200).",
+    "Strict conservative delta (+9.344) still dramatically overstates live gain (+1.22, ~13.1% conversion). Local strict-minus-live gap widened from 5.093 to 13.217.",
+    "Across W9.1 -> W9.2, live delta (+1.22) was closest in scale to official (+1.069) and 0.82/0.18 weighted official (+1.4549), supporting D1's finding that platform evaluation penalizes line-split granularity far less harshly than 1-to-1 strict matching.",
+    "Leaderboard score on /score header still showed 54.94 (updates hourly), while submission table recorded 56.1600 at 2026-12-28 10:27:28.",
+    "Keep the final 1/3 daily quota reserve untouched for today."
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "folds": [
+    {
+      "excluded_id": "001",
+      "temperature": 0.75,
+      "baseline": 0.7792861141077954,
+      "refined": 0.781326170004354,
+      "gain": 0.0020400558965586457,
+      "per_class_before": {
+        "concrete_column": 0.0,
+        "double_leaf_door": 0.9684354157202356,
+        "glass": 0.7904105261576226,
+        "grid": 0.8989119626609053,
+        "single_leaf_door": 0.9824540655403194,
+        "stairs": 0.983662059322282,
+        "wall": 0.8311287693532018
+      },
+      "per_class_after": {
+        "concrete_column": 0.0,
+        "double_leaf_door": 0.9827158069961466,
+        "glass": 0.7904105261576226,
+        "grid": 0.8989119626609053,
+        "single_leaf_door": 0.9824540655403194,
+        "stairs": 0.983662059322282,
+        "wall": 0.8311287693532018
+      },
+      "sampled_baseline": 0.7686456669399019,
+      "sampled_refined": 0.7710652969770658,
+      "added": {
+        "double_leaf_door": 8
+      },
+      "inference_seconds": 0.030437800101935863
+    },
+    {
+      "excluded_id": "002",
+      "temperature": 0.75,
+      "baseline": 0.8512378504863315,
+      "refined": 0.8518428067796023,
+      "gain": 0.0006049562932708419,
+      "per_class_before": {
+        "double_leaf_door": 0.9768839250898437,
+        "elevator": 0.9284702723777761,
+        "glass": 0.7968056866211904,
+        "grid": 0.8886951360228393,
+        "opening": 0.5246668305458032,
+        "single_leaf_door": 0.9754938722954832,
+        "stairs": 0.9878588727072424,
+        "wall": 0.7310282082304739
+      },
+      "per_class_after": {
+        "double_leaf_door": 0.9800862866267821,
+        "elevator": 0.9284702723777761,
+        "glass": 0.7968056866211904,
+        "grid": 0.8886951360228393,
+        "opening": 0.5246668305458032,
+        "single_leaf_door": 0.9754938722954832,
+        "stairs": 0.9894961615164708,
+        "wall": 0.7310282082304739
+      },
+      "sampled_baseline": 0.843714273837554,
+      "sampled_refined": 0.8444958184895277,
+      "added": {
+        "stairs": 3,
+        "double_leaf_door": 1
+      },
+      "inference_seconds": 0.04080449999310076
+    },
+    {
+      "excluded_id": "003",
+      "temperature": 0.75,
+      "baseline": 0.9044176573780506,
+      "refined": 0.9044176573780506,
+      "gain": 0.0,
+      "per_class_before": {
+        "double_leaf_door": 0.8147963169313523,
+        "elevator": 0.8734044519077269,
+        "glass": 0.8595744680851063,
+        "grid": 0.9255325615888734,
+        "single_leaf_door": 0.9631350622233777,
+        "stairs": 0.9913931830442909,
+        "wall": 0.9030875578656258
+      },
+      "per_class_after": {
+        "double_leaf_door": 0.8147963169313523,
+        "elevator": 0.8734044519077269,
+        "glass": 0.8595744680851063,
+        "grid": 0.9255325615888734,
+        "single_leaf_door": 0.9631350622233777,
+        "stairs": 0.9913931830442909,
+        "wall": 0.9030875578656258
+      },
+      "sampled_baseline": 0.8953913332872981,
+      "sampled_refined": 0.8953913332872981,
+      "added": {},
+      "inference_seconds": 0.032323600025847554
+    },
+    {
+      "excluded_id": "004",
+      "temperature": 0.75,
+      "baseline": 0.8593066796546717,
+      "refined": 0.8595907205003069,
+      "gain": 0.00028404084563526943,
+      "per_class_before": {
+        "concrete_column": 0.6666666666666665,
+        "double_leaf_door": 0.8922890257237167,
+        "elevator": 0.8406144798638171,
+        "glass": 0.7700694621452691,
+        "grid": 0.8565547878894064,
+        "opening": 0.9133376782080643,
+        "other_plumbing_fixture": 0.6891371948591901,
+        "single_leaf_door": 0.8700758019851772,
+        "sink": 1.0,
+        "sofa": 0.79184787273544,
+        "squat_toilet": 1.0,
+        "stairs": 0.9555498942193876,
+        "table": 0.8018927204694908,
+        "urinal": 0.998147630384982,
+        "wall": 0.8434169796694647
+      },
+      "per_class_after": {
+        "concrete_column": 0.6666666666666665,
+        "double_leaf_door": 0.8922890257237167,
+        "elevator": 0.8406144798638171,
+        "glass": 0.7700694621452691,
+        "grid": 0.8565547878894064,
+        "opening": 0.9133376782080643,
+        "other_plumbing_fixture": 0.6891371948591901,
+        "single_leaf_door": 0.8700758019851772,
+        "sink": 1.0,
+        "sofa": 0.79184787273544,
+        "squat_toilet": 1.0,
+        "stairs": 0.9598105069039166,
+        "table": 0.8018927204694908,
+        "urinal": 0.998147630384982,
+        "wall": 0.8434169796694647
+      },
+      "sampled_baseline": 0.8553645942485352,
+      "sampled_refined": 0.8556356548254131,
+      "added": {
+        "stairs": 3
+      },
+      "inference_seconds": 0.08406380005180836
+    },
+    {
+      "excluded_id": "005",
+      "temperature": 0.75,
+      "baseline": 0.9046043270106444,
+      "refined": 0.9047942107639988,
+      "gain": 0.00018988375335438068,
+      "per_class_before": {
+        "bathtub": 0.9758626870762805,
+        "bed": 0.8319521735960974,
+        "chair": 0.9978943600505781,
+        "concrete_column": 0.8162089716613067,
+        "double_leaf_door": 0.9834380775110889,
+        "elevator": 0.9526531206314393,
+        "glass": 0.8165928051325625,
+        "grid": 0.8578601211669724,
+        "opening": 0.9531292283545112,
+        "other_plumbing_fixture": 0.5464699168436229,
+        "single_leaf_door": 0.8567440120537423,
+        "sink": 1.0,
+        "squat_toilet": 1.0,
+        "stairs": 0.9635516540676532,
+        "table": 0.9943431591021126,
+        "toilet": 0.9524104738444014,
+        "urinal": 0.9984429823122,
+        "wall": 0.7853241427870312
+      },
+      "per_class_after": {
+        "bathtub": 0.9758626870762805,
+        "bed": 0.8319521735960974,
+        "chair": 0.9978943600505781,
+        "concrete_column": 0.8162089716613067,
+        "double_leaf_door": 0.9834380775110889,
+        "elevator": 0.9526531206314393,
+        "glass": 0.8165928051325625,
+        "grid": 0.8578601211669724,
+        "opening": 0.9531292283545112,
+        "other_plumbing_fixture": 0.5464699168436229,
+        "single_leaf_door": 0.8567440120537423,
+        "sink": 1.0,
+        "squat_toilet": 1.0,
+        "stairs": 0.966969561628033,
+        "table": 0.9943431591021126,
+        "toilet": 0.9524104738444014,
+        "urinal": 0.9984429823122,
+        "wall": 0.7853241427870312
+      },
+      "sampled_baseline": 0.9009926069085482,
+      "sampled_refined": 0.9011763779262368,
+      "added": {
+        "stairs": 2
+      },
+      "inference_seconds": 0.14511339995078743
+    },
+    {
+      "excluded_id": "006",
+      "temperature": 0.75,
+      "baseline": 0.7825260941893412,
+      "refined": 0.7824440120378237,
+      "gain": -8.208215151750409e-05,
+      "per_class_before": {
+        "concrete_beam": 0.8734473175964208,
+        "concrete_column": 0.7953701259631638,
+        "drain": 0.728476821192053,
+        "glass": 0.766242217840724,
+        "stairs": 0.8879224676422166,
+        "wall": 0.6436976149014694
+      },
+      "per_class_after": {
+        "concrete_beam": 0.8734473175964208,
+        "concrete_column": 0.7948776330540572,
+        "drain": 0.728476821192053,
+        "glass": 0.766242217840724,
+        "stairs": 0.8879224676422166,
+        "wall": 0.6436976149014694
+      },
+      "sampled_baseline": 0.7821009701653283,
+      "sampled_refined": 0.7820352425213352,
+      "added": {
+        "concrete_column": 11
+      },
+      "inference_seconds": 0.04210130008868873
+    },
+    {
+      "excluded_id": "007",
+      "temperature": 0.75,
+      "baseline": 0.8160190093008635,
+      "refined": 0.8169187066054138,
+      "gain": 0.0008996973045503065,
+      "per_class_before": {
+        "concrete_column": 0.759497246195673,
+        "foundation": 0.8220792133475565,
+        "grid": 0.8124503316971841,
+        "wall": 0.8700492459630399
+      },
+      "per_class_after": {
+        "concrete_column": 0.7630960354138743,
+        "foundation": 0.8220792133475565,
+        "grid": 0.8124503316971841,
+        "wall": 0.8700492459630399
+      },
+      "sampled_baseline": 0.8157511698975395,
+      "sampled_refined": 0.816750365015581,
+      "added": {
+        "concrete_column": 39
+      },
+      "inference_seconds": 0.11671769991517067
+    },
+    {
+      "excluded_id": "008",
+      "temperature": 0.75,
+      "baseline": 0.7875362137048402,
+      "refined": 0.7875548861355206,
+      "gain": 1.8672430680433116e-05,
+      "per_class_before": {
+        "concrete_beam": 0.8730709767890701,
+        "concrete_column": 0.7444699150086648,
+        "rebar": 0.7450677493167857
+      },
+      "per_class_after": {
+        "concrete_beam": 0.8730709767890701,
+        "concrete_column": 0.7445259323007062,
+        "rebar": 0.7450677493167857
+      },
+      "sampled_baseline": 0.7878941194983172,
+      "sampled_refined": 0.7879877092363046,
+      "added": {
+        "concrete_column": 5
+      },
+      "inference_seconds": 0.12907840008847415
+    },
+    {
+      "excluded_id": "009",
+      "temperature": 0.75,
+      "baseline": 0.48418547708683257,
+      "refined": 0.4840802468838039,
+      "gain": -0.00010523020302866115,
+      "per_class_before": {
+        "concrete_beam": 0.7892386427561844,
+        "concrete_column": 0.6125371674143755,
+        "grid": 0.9459755230541349,
+        "opening": 0.5201818772997334,
+        "rebar": 0.5887203946220732,
+        "steel_beam": 0.4168302115481593,
+        "steel_column": 0.0,
+        "wall": 0.0
+      },
+      "per_class_after": {
+        "concrete_beam": 0.7883968011319554,
+        "concrete_column": 0.6125371674143755,
+        "grid": 0.9459755230541349,
+        "opening": 0.5201818772997334,
+        "rebar": 0.5887203946220732,
+        "steel_beam": 0.4168302115481593,
+        "steel_column": 0.0,
+        "wall": 0.0
+      },
+      "sampled_baseline": 0.48517261296042824,
+      "sampled_refined": 0.48506189985827125,
+      "added": {
+        "concrete_beam": 13
+      },
+      "inference_seconds": 0.13528040004894137
+    },
+    {
+      "excluded_id": "010",
+      "temperature": 0.75,
+      "baseline": 0.6926975948721977,
+      "refined": 0.6927826146939471,
+      "gain": 8.501982174935474e-05,
+      "per_class_before": {
+        "concrete_beam": 0.7787104097628251,
+        "concrete_column": 0.7487591598301384,
+        "grid": 0.9285182380943287,
+        "opening": 0.4592124794603941,
+        "rebar": 0.7522096100432241,
+        "steel_beam": 0.48877567204227634
+      },
+      "per_class_after": {
+        "concrete_beam": 0.7787104097628251,
+        "concrete_column": 0.7492692787606345,
+        "grid": 0.9285182380943287,
+        "opening": 0.4592124794603941,
+        "rebar": 0.7522096100432241,
+        "steel_beam": 0.48877567204227634
+      },
+      "sampled_baseline": 0.691929895084955,
+      "sampled_refined": 0.6920636348291739,
+      "added": {
+        "concrete_column": 13
+      },
+      "inference_seconds": 0.7946398998610675
+    }
+  ],
+  "wins": 7,
+  "model_bytes": 9275742,
+  "parameters": {
+    "n_estimators": 40,
+    "max_depth": 14,
+    "min_samples_leaf": 5,
+    "random_state": 42,
+    "n_jobs": 4
+  },
+  "prob_threshold": 0.72,
+  "only_existing_classes": true,
+  "mean_baseline": 0.7861817017791568,
+  "mean_refined": 0.7865752031782822,
+  "mean_gain": 0.0003935013991253067,
+  "mean_sampled_baseline": 0.7826957242828406,
+  "mean_sampled_refined": 0.7831663332966208,
+  "source": "deliverables\\official_sample_after_w4"
+}

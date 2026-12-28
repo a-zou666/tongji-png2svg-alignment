@@ -1,0 +1,14 @@
+# Local tool / secret / cache exclusions
+.codex/
+.env
+.env.*
+worker.xml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+_backup_w9_2_takeover/
+
+# Oversized optional ONNX export (98.85 MiB, not used by default pipeline; can be re-exported via scripts/export_cad_onnx_models.py)
+models/architect_yolov8m.onnx

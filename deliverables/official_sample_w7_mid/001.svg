@@ -1,0 +1,792 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4120" height="1998" viewBox="0 0 4120 1998">
+  <line x1="95.00" y1="482.93" x2="3616.18" y2="482.93" stroke="black" stroke-width="2.24" data-semantic-name="grid"/>
+  <line x1="386.56" y1="140.00" x2="3795.56" y2="140.00" stroke="black" stroke-width="1.50"/>
+  <line x1="386.68" y1="1678.00" x2="3794.94" y2="1678.00" stroke="black" stroke-width="1.50"/>
+  <line x1="651.12" y1="965.14" x2="2668.01" y2="965.14" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1895.30" y1="175.50" x2="3795.56" y2="175.50" stroke="black" stroke-width="1.50"/>
+  <line x1="1896.35" y1="1642.50" x2="3795.99" y2="1642.50" stroke="black" stroke-width="1.50"/>
+  <line x1="1896.35" y1="1368.01" x2="3417.00" y2="1368.01" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="381.00" y1="1642.37" x2="1884.93" y2="1642.37" stroke="black" stroke-width="1.50"/>
+  <line x1="386.56" y1="478.97" x2="1176.00" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1176.00" y1="478.97" x2="1282.62" y2="478.97" stroke="black" stroke-width="1.50"/>
+  <line x1="1282.62" y1="478.97" x2="1364.00" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1364.00" y1="478.97" x2="1469.05" y2="478.97" stroke="black" stroke-width="1.50"/>
+  <line x1="1469.05" y1="478.97" x2="1551.00" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1551.00" y1="478.97" x2="1657.00" y2="478.97" stroke="black" stroke-width="1.50"/>
+  <line x1="1657.00" y1="478.97" x2="1738.00" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1738.00" y1="478.97" x2="1845.00" y2="478.97" stroke="black" stroke-width="1.50"/>
+  <line x1="1845.00" y1="478.97" x2="1884.00" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="386.56" y1="175.50" x2="1884.62" y2="175.50" stroke="black" stroke-width="1.50"/>
+  <line x1="96.00" y1="1071.92" x2="1506.00" y2="1071.92" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1510.06" y1="482.93" x2="1510.06" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3795.99" y1="483.28" x2="3795.99" y2="1677.00" stroke="black" stroke-width="2.13" data-semantic-name="grid"/>
+  <line x1="386.68" y1="482.93" x2="386.68" y2="1678.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1510.06" y1="1353.00" x2="2668.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1510.06" y1="1071.96" x2="2663.99" y2="1071.96" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1516.99" y1="1357.29" x2="2668.00" y2="1357.29" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="382.00" y1="1353.00" x2="1506.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2672.04" y1="1353.00" x2="3795.99" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2676.79" y1="965.11" x2="3795.99" y2="965.11" stroke="black" stroke-width="1.65" data-semantic-name="grid"/>
+  <line x1="766.00" y1="1413.00" x2="1884.93" y2="1413.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2298.34" y1="1413.00" x2="3417.00" y2="1413.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="766.00" y1="1409.83" x2="1884.22" y2="1409.83" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2298.78" y1="1409.83" x2="3417.00" y2="1409.83" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="766.00" y1="1368.02" x2="1884.22" y2="1368.02" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2680.00" y1="1071.83" x2="3795.99" y2="1071.83" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1510.06" y1="763.94" x2="2592.00" y2="763.94" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3800.08" y1="482.67" x2="3800.08" y2="1435.77" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3800.08" y1="1435.77" x2="3800.08" y2="1478.00" stroke="black" stroke-width="1.50"/>
+  <line x1="547.00" y1="764.01" x2="1505.79" y2="764.01" stroke="black" stroke-width="1.62" data-semantic-name="grid"/>
+  <line x1="139.11" y1="478.00" x2="139.11" y2="1419.95" stroke="black" stroke-width="1.50"/>
+  <line x1="4005.15" y1="478.00" x2="4005.15" y2="1419.54" stroke="black" stroke-width="1.50"/>
+  <line x1="760.84" y1="482.93" x2="760.84" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1136.00" y1="482.93" x2="1136.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1885.00" y1="482.93" x2="1885.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1896.00" y1="482.93" x2="1896.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2672.04" y1="482.93" x2="2672.04" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3047.00" y1="482.93" x2="3047.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3421.32" y1="482.93" x2="3421.32" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="382.20" y1="482.93" x2="382.20" y2="500.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="382.20" y1="500.00" x2="382.20" y2="606.00" stroke="black" stroke-width="1.50"/>
+  <line x1="382.20" y1="606.00" x2="382.20" y2="866.96" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="382.20" y1="866.96" x2="382.20" y2="971.00" stroke="black" stroke-width="1.50"/>
+  <line x1="382.20" y1="971.00" x2="382.20" y2="1160.99" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="382.20" y1="1160.99" x2="382.20" y2="1266.00" stroke="black" stroke-width="1.50"/>
+  <line x1="382.20" y1="1266.00" x2="382.20" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2672.04" y1="764.18" x2="3528.00" y2="764.18" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="654.00" y1="490.06" x2="1505.79" y2="490.06" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1897.31" y1="478.97" x2="2717.01" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2672.29" y1="1357.22" x2="3428.00" y2="1357.22" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="754.00" y1="1357.44" x2="1504.01" y2="1357.44" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1135.62" y1="434.00" x2="1884.62" y2="434.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2672.00" y1="434.00" x2="3420.71" y2="434.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1137.00" y1="437.50" x2="1884.00" y2="437.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2676.79" y1="490.25" x2="2718.82" y2="490.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2718.82" y1="490.25" x2="2826.90" y2="490.25" stroke="black" stroke-width="1.50"/>
+  <line x1="2826.90" y1="490.25" x2="2898.95" y2="490.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2898.95" y1="490.25" x2="3007.03" y2="490.25" stroke="black" stroke-width="1.50"/>
+  <line x1="3007.03" y1="490.25" x2="3085.08" y2="490.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3085.08" y1="490.25" x2="3193.16" y2="490.25" stroke="black" stroke-width="1.50"/>
+  <line x1="3193.16" y1="490.25" x2="3271.22" y2="490.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3271.22" y1="490.25" x2="3385.30" y2="490.25" stroke="black" stroke-width="1.50"/>
+  <line x1="3385.30" y1="490.25" x2="3421.32" y2="490.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2673.30" y1="437.25" x2="3420.71" y2="437.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="96.03" y1="1419.95" x2="393.00" y2="1419.95" stroke="black" stroke-width="1.50"/>
+  <line x1="393.00" y1="1419.95" x2="434.00" y2="1419.95" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="434.00" y1="1419.95" x2="540.00" y2="1419.95" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="540.00" y1="1419.95" x2="621.00" y2="1419.95" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="621.00" y1="1419.95" x2="728.00" y2="1419.95" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="728.00" y1="1419.95" x2="757.82" y2="1419.95" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="757.82" y1="1419.95" x2="824.00" y2="1419.95" stroke="black" stroke-width="1.50"/>
+  <line x1="2298.00" y1="648.00" x2="2298.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3789.00" y1="823.00" x2="3789.00" y2="1420.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="393.00" y1="822.00" x2="393.00" y2="1419.95" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="175.24" y1="478.00" x2="175.24" y2="1071.92" stroke="black" stroke-width="1.50"/>
+  <line x1="2772.00" y1="1066.25" x2="3324.00" y2="1066.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3324.00" y1="1066.25" x2="3330.00" y2="1066.25" stroke="black" stroke-width="1.50"/>
+  <line x1="3844.00" y1="818.27" x2="3844.00" y2="824.27" stroke="black" stroke-width="1.50"/>
+  <line x1="3844.00" y1="824.27" x2="3844.00" y2="1346.29" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3844.00" y1="1346.29" x2="3844.00" y2="1352.29" stroke="black" stroke-width="1.50"/>
+  <line x1="339.00" y1="818.19" x2="339.00" y2="824.25" stroke="black" stroke-width="1.50"/>
+  <line x1="339.00" y1="824.25" x2="339.00" y2="1344.95" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="339.00" y1="1344.95" x2="339.00" y2="1351.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1515.00" y1="490.00" x2="1515.00" y2="972.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1505.79" y1="490.06" x2="1505.79" y2="965.14" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="651.12" y1="490.36" x2="651.12" y2="965.14" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2676.79" y1="490.25" x2="2676.79" y2="965.11" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="656.00" y1="490.06" x2="656.00" y2="965.14" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="95.00" y1="764.23" x2="543.40" y2="764.23" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3381.00" y1="479.00" x2="3795.56" y2="479.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2298.00" y1="643.89" x2="2366.00" y2="643.89" stroke="black" stroke-width="1.50"/>
+  <line x1="2366.00" y1="643.89" x2="2667.50" y2="643.89" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2667.50" y1="643.89" x2="2709.00" y2="643.89" stroke="black" stroke-width="1.50"/>
+  <line x1="1896.00" y1="490.00" x2="2298.00" y2="490.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="760.65" y1="95.00" x2="760.65" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1509.71" y1="95.00" x2="1509.71" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3420.71" y1="95.00" x2="3420.71" y2="479.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3795.56" y1="96.00" x2="3795.56" y2="479.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="386.56" y1="96.00" x2="386.56" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2297.60" y1="96.00" x2="2297.60" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3046.66" y1="96.00" x2="3046.66" y2="479.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1894.79" y1="96.97" x2="1897.31" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1510.06" y1="490.00" x2="1885.00" y2="490.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3421.00" y1="1420.00" x2="3428.00" y2="1420.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3428.00" y1="1420.00" x2="3462.00" y2="1420.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3462.00" y1="1420.00" x2="3568.00" y2="1420.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3568.00" y1="1420.00" x2="3649.00" y2="1420.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3649.00" y1="1420.00" x2="3756.00" y2="1420.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3756.00" y1="1420.00" x2="3789.00" y2="1420.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3789.00" y1="1420.00" x2="3795.99" y2="1420.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3421.00" y1="1435.00" x2="3427.05" y2="1435.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3427.05" y1="1435.00" x2="3789.94" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3789.94" y1="1435.00" x2="3795.99" y2="1435.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3421.30" y1="1479.00" x2="3572.38" y2="1479.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3572.38" y1="1479.00" x2="3584.47" y2="1479.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3584.47" y1="1479.00" x2="3795.99" y2="1479.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="386.68" y1="1435.00" x2="392.72" y2="1435.00" stroke="black" stroke-width="1.50"/>
+  <line x1="392.72" y1="1435.00" x2="621.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="621.00" y1="1435.00" x2="728.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="728.00" y1="1435.00" x2="754.96" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="754.96" y1="1435.00" x2="761.00" y2="1435.00" stroke="black" stroke-width="1.50"/>
+  <line x1="386.68" y1="1479.00" x2="537.74" y2="1479.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="537.74" y1="1479.00" x2="549.82" y2="1479.00" stroke="black" stroke-width="1.50"/>
+  <line x1="549.82" y1="1479.00" x2="761.30" y2="1479.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2302.50" y1="490.50" x2="2667.50" y2="490.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1824.00" y1="1934.00" x2="2189.00" y2="1934.00" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <line x1="1824.00" y1="1927.00" x2="2188.00" y2="1927.00" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <line x1="3430.00" y1="1424.46" x2="3787.01" y2="1424.46" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3971.01" y1="1071.79" x2="3969.00" y2="1419.54" stroke="black" stroke-width="1.50"/>
+  <line x1="174.60" y1="1076.00" x2="174.60" y2="1419.95" stroke="black" stroke-width="1.50"/>
+  <line x1="2671.67" y1="95.00" x2="2671.67" y2="434.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1135.95" y1="1357.44" x2="1135.95" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1896.35" y1="1357.29" x2="1896.35" y2="1696.35" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2672.29" y1="1357.22" x2="2672.29" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3046.95" y1="1357.22" x2="3046.95" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1135.62" y1="96.00" x2="1135.62" y2="434.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1884.62" y1="96.54" x2="1884.62" y2="434.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="547.00" y1="482.93" x2="547.00" y2="566.50" stroke="black" stroke-width="1.50"/>
+  <line x1="547.00" y1="566.50" x2="547.00" y2="818.19" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3635.10" y1="483.28" x2="3635.10" y2="562.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3635.10" y1="562.00" x2="3635.10" y2="818.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="395.00" y1="1424.44" x2="621.00" y2="1424.44" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="621.00" y1="1424.44" x2="728.00" y2="1424.44" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="980.00" y1="1066.24" x2="986.10" y2="1066.24" stroke="black" stroke-width="1.50"/>
+  <line x1="986.10" y1="1066.24" x2="1303.50" y2="1066.24" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2668.00" y1="648.00" x2="2668.00" y2="965.14" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3530.70" y1="658.50" x2="3530.70" y2="845.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3530.70" y1="845.00" x2="3530.70" y2="849.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3530.70" y1="849.00" x2="3530.70" y2="965.11" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1515.00" y1="1056.00" x2="1515.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2744.59" y1="759.00" x2="2744.59" y2="1047.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2298.34" y1="1409.83" x2="2298.34" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1506.00" y1="1071.92" x2="1506.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2677.00" y1="1072.00" x2="2677.00" y2="1081.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2677.00" y1="1081.00" x2="2677.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3428.00" y1="1071.83" x2="3428.00" y2="1353.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3969.50" y1="482.67" x2="3969.50" y2="764.00" stroke="black" stroke-width="1.50"/>
+  <line x1="640.00" y1="1066.00" x2="916.50" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2668.00" y1="1081.00" x2="2668.00" y2="1353.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="754.00" y1="1086.00" x2="754.00" y2="1353.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1884.93" y1="1413.00" x2="1884.93" y2="1678.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="552.00" y1="570.00" x2="552.00" y2="818.19" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="552.00" y1="818.19" x2="552.00" y2="829.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3634.50" y1="219.50" x2="3634.50" y2="479.00" stroke="black" stroke-width="1.50"/>
+  <line x1="390.00" y1="965.00" x2="651.12" y2="965.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3971.01" y1="818.27" x2="3968.99" y2="1071.79" stroke="black" stroke-width="1.50"/>
+  <line x1="3631.00" y1="566.00" x2="3631.00" y2="818.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3640.10" y1="562.00" x2="3640.10" y2="812.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="543.40" y1="566.50" x2="543.40" y2="812.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="96.00" y1="1352.93" x2="337.00" y2="1352.93" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3800.08" y1="1419.54" x2="4023.00" y2="1419.54" stroke="black" stroke-width="1.50"/>
+  <line x1="3800.08" y1="1071.79" x2="4023.00" y2="1071.79" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3800.08" y1="818.27" x2="3844.00" y2="818.27" stroke="black" stroke-width="2.16" data-semantic-name="wall"/>
+  <line x1="3844.00" y1="818.27" x2="4022.00" y2="818.27" stroke="black" stroke-width="2.16"/>
+  <line x1="2480.24" y1="649.02" x2="2480.24" y2="864.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2480.24" y1="864.00" x2="2480.24" y2="868.50" stroke="black" stroke-width="1.50"/>
+  <line x1="2485.00" y1="643.89" x2="2485.00" y2="648.50" stroke="black" stroke-width="1.50"/>
+  <line x1="2485.00" y1="648.50" x2="2485.00" y2="864.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2592.00" y1="643.89" x2="2592.00" y2="648.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2592.00" y1="648.00" x2="2592.00" y2="864.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2596.00" y1="648.00" x2="2596.00" y2="864.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2596.00" y1="864.00" x2="2596.00" y2="868.50" stroke="black" stroke-width="1.50"/>
+  <line x1="761.30" y1="1479.00" x2="761.30" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3421.30" y1="1479.00" x2="3421.30" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2452.50" y1="648.00" x2="2452.50" y2="862.94" stroke="black" stroke-width="1.50"/>
+  <line x1="2453.00" y1="639.00" x2="2667.50" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="339.00" y1="818.19" x2="381.60" y2="818.19" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="381.60" y1="818.19" x2="393.00" y2="818.19" stroke="black" stroke-width="1.50"/>
+  <line x1="393.00" y1="818.19" x2="546.19" y2="818.19" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="546.19" y1="818.19" x2="552.00" y2="818.19" stroke="black" stroke-width="1.50"/>
+  <line x1="3800.08" y1="482.67" x2="4005.15" y2="482.67" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="545.97" y1="875.59" x2="545.97" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3630.73" y1="877.05" x2="3630.73" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3636.00" y1="876.00" x2="3636.00" y2="1065.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="552.27" y1="878.11" x2="552.27" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2485.50" y1="920.00" x2="2668.00" y2="920.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3528.00" y1="658.50" x2="3528.00" y2="842.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3525.00" y1="665.00" x2="3525.00" y2="845.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3528.09" y1="482.93" x2="3528.09" y2="658.50" stroke="black" stroke-width="1.50"/>
+  <line x1="3800.08" y1="764.00" x2="3971.08" y2="764.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3635.10" y1="483.28" x2="3795.99" y2="483.28" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3635.10" y1="764.00" x2="3795.99" y2="764.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3635.10" y1="818.00" x2="3789.00" y2="818.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3789.00" y1="818.00" x2="3795.99" y2="818.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2298.00" y1="482.93" x2="2298.00" y2="643.89" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3789.00" y1="651.00" x2="3789.00" y2="812.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3634.50" y1="219.50" x2="3795.56" y2="219.50" stroke="black" stroke-width="1.50"/>
+  <line x1="2293.00" y1="490.00" x2="2293.00" y2="640.96" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2293.00" y1="640.96" x2="2293.00" y2="647.00" stroke="black" stroke-width="1.50"/>
+  <line x1="393.00" y1="490.32" x2="393.00" y2="648.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3789.00" y1="490.21" x2="3789.00" y2="647.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3636.00" y1="823.00" x2="3789.00" y2="823.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="546.19" y1="822.00" x2="393.00" y2="822.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="545.97" y1="1066.00" x2="393.00" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3396.00" y1="1066.00" x2="3420.56" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3420.56" y1="1066.00" x2="3432.84" y2="1066.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3432.84" y1="1066.00" x2="3549.50" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="393.22" y1="812.50" x2="543.40" y2="812.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2302.50" y1="490.50" x2="2302.50" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3640.10" y1="812.50" x2="3789.00" y2="812.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2667.50" y1="490.50" x2="2667.50" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="547.00" y1="331.00" x2="547.00" y2="478.97" stroke="black" stroke-width="1.50"/>
+  <line x1="3641.92" y1="490.21" x2="3789.00" y2="490.21" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="393.00" y1="490.32" x2="542.83" y2="490.32" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="546.50" y1="316.00" x2="546.50" y2="175.50" stroke="black" stroke-width="1.50"/>
+  <line x1="3776.00" y1="1065.50" x2="3636.00" y2="1065.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1505.00" y1="1066.00" x2="1371.00" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="447.50" y1="490.32" x2="447.50" y2="619.97" stroke="black" stroke-width="1.50"/>
+  <line x1="2480.24" y1="868.50" x2="2489.00" y2="868.50" stroke="black" stroke-width="1.50"/>
+  <line x1="2489.00" y1="868.50" x2="2586.50" y2="868.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2586.50" y1="868.50" x2="2596.00" y2="868.50" stroke="black" stroke-width="1.50"/>
+  <line x1="3525.00" y1="849.00" x2="3525.00" y2="965.11" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="393.22" y1="700.94" x2="393.22" y2="812.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2586.50" y1="648.50" x2="2586.50" y2="760.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2489.00" y1="760.00" x2="2489.00" y2="648.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="275.00" y1="965.00" x2="382.20" y2="965.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1176.00" y1="487.00" x2="1283.00" y2="487.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1738.00" y1="487.00" x2="1845.00" y2="487.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="806.00" y1="1360.00" x2="913.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1368.00" y1="1360.00" x2="1475.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1555.00" y1="1360.00" x2="1662.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2338.00" y1="1360.00" x2="2445.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3087.00" y1="1360.00" x2="3194.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="806.00" y1="1365.00" x2="913.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1368.00" y1="1365.00" x2="1475.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1555.00" y1="1365.00" x2="1662.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2338.00" y1="1365.00" x2="2445.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3087.00" y1="1365.00" x2="3194.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="621.00" y1="1427.00" x2="728.00" y2="1427.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3649.00" y1="1427.00" x2="3756.00" y2="1427.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="621.00" y1="1432.00" x2="728.00" y2="1432.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3649.00" y1="1432.00" x2="3756.00" y2="1432.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="390.00" y1="1159.00" x2="390.00" y2="1266.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1602.00" y1="965.14" x2="1599.98" y2="1071.96" stroke="black" stroke-width="1.50"/>
+  <line x1="1364.00" y1="487.00" x2="1470.00" y2="487.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1551.00" y1="487.00" x2="1657.00" y2="487.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="994.00" y1="1360.00" x2="1100.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1181.00" y1="1360.00" x2="1287.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1743.00" y1="1360.00" x2="1849.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2526.00" y1="1360.00" x2="2632.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2713.00" y1="1360.00" x2="2819.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2900.00" y1="1360.00" x2="3006.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3275.00" y1="1360.00" x2="3381.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="994.00" y1="1365.00" x2="1100.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1181.00" y1="1365.00" x2="1287.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1743.00" y1="1365.00" x2="1849.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2526.00" y1="1365.00" x2="2632.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2713.00" y1="1365.00" x2="2819.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2900.00" y1="1365.00" x2="3006.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3275.00" y1="1365.00" x2="3381.00" y2="1365.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="434.00" y1="1427.00" x2="540.00" y2="1427.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3462.00" y1="1427.00" x2="3568.00" y2="1427.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="434.00" y1="1432.00" x2="540.00" y2="1432.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3462.00" y1="1432.00" x2="3568.00" y2="1432.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="390.00" y1="500.00" x2="390.00" y2="606.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="390.00" y1="865.00" x2="390.00" y2="971.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3530.50" y1="490.43" x2="3530.50" y2="595.03" stroke="black" stroke-width="1.50"/>
+  <line x1="548.84" y1="848.50" x2="651.12" y2="848.50" stroke="black" stroke-width="1.50"/>
+  <line x1="3530.70" y1="845.00" x2="3634.00" y2="845.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3530.70" y1="764.00" x2="3631.00" y2="764.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3800.08" y1="1352.29" x2="3900.00" y2="1352.29" stroke="black" stroke-width="2.98" data-semantic-name="grid"/>
+  <line x1="3528.09" y1="490.43" x2="3629.17" y2="490.43" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3428.00" y1="490.50" x2="3528.09" y2="490.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2586.50" y1="859.50" x2="2489.00" y2="859.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="552.00" y1="490.36" x2="656.00" y2="490.36" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2489.00" y1="648.50" x2="2586.50" y2="648.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2489.00" y1="769.50" x2="2586.50" y2="769.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2586.50" y1="760.00" x2="2489.00" y2="760.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2586.50" y1="769.50" x2="2586.50" y2="859.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="429.00" y1="581.00" x2="429.00" y2="670.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2489.00" y1="859.50" x2="2489.00" y2="769.50" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2366.00" y1="648.00" x2="2452.50" y2="648.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3725.50" y1="490.21" x2="3725.50" y2="572.22" stroke="black" stroke-width="1.50"/>
+  <line x1="3615.00" y1="569.00" x2="3615.00" y2="490.43" stroke="black" stroke-width="1.50"/>
+  <line x1="761.00" y1="1357.44" x2="761.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3421.00" y1="1357.22" x2="3421.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="382.00" y1="1353.00" x2="382.00" y2="1430.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2364.00" y1="639.00" x2="2439.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2373.00" y1="605.00" x2="2446.00" y2="605.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2596.00" y1="764.00" x2="2668.00" y2="764.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="393.00" y1="635.00" x2="467.00" y2="635.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="393.00" y1="648.00" x2="467.00" y2="648.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2399.00" y1="568.00" x2="2399.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2413.00" y1="568.00" x2="2413.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2426.00" y1="568.00" x2="2426.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2439.00" y1="568.00" x2="2439.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2453.00" y1="568.00" x2="2453.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3719.00" y1="586.00" x2="3789.00" y2="586.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3719.00" y1="599.00" x2="3789.00" y2="599.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3719.00" y1="613.00" x2="3789.00" y2="613.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="394.00" y1="662.00" x2="467.00" y2="662.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2384.00" y1="568.00" x2="2453.00" y2="568.00" stroke="black" stroke-width="4.00" data-semantic-name="stairs"/>
+  <line x1="2596.00" y1="648.00" x2="2668.00" y2="648.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="393.00" y1="675.50" x2="460.00" y2="675.50" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="581.50" y1="502.05" x2="581.50" y2="568.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3417.00" y1="1368.01" x2="3417.00" y2="1436.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3754.00" y1="567.00" x2="3754.00" y2="632.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="766.00" y1="1368.02" x2="766.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3725.99" y1="572.22" x2="3789.00" y2="572.22" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3725.99" y1="626.22" x2="3789.00" y2="626.22" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="754.00" y1="1357.44" x2="754.00" y2="1419.95" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3428.00" y1="1357.22" x2="3428.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="3428.00" y1="1368.01" x2="3428.00" y2="1420.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="219.54" y1="764.23" x2="219.54" y2="823.00" stroke="black" stroke-width="1.72"/>
+  <line x1="3719.00" y1="573.00" x2="3719.00" y2="631.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="464.00" y1="621.00" x2="464.00" y2="627.11" stroke="black" stroke-width="1.50"/>
+  <line x1="464.00" y1="627.11" x2="464.00" y2="676.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="467.00" y1="623.00" x2="467.00" y2="676.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="1884.22" y1="1357.29" x2="1884.22" y2="1413.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2298.78" y1="1357.29" x2="2298.78" y2="1413.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3971.08" y1="764.00" x2="3968.95" y2="818.27" stroke="black" stroke-width="1.50"/>
+  <line x1="2466.50" y1="587.94" x2="2466.50" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3367.00" y1="1420.00" x2="3417.00" y2="1420.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1854.66" y1="1870.00" x2="1854.66" y2="1883.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1854.66" y1="1883.00" x2="1854.66" y2="1908.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="1854.66" y1="1908.00" x2="1854.66" y2="1921.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3971.08" y1="764.00" x2="4023.00" y2="764.00" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <line x1="3800.08" y1="965.00" x2="3844.00" y2="965.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3418.00" y1="434.00" x2="3418.00" y2="479.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="1137.00" y1="434.00" x2="1137.00" y2="478.97" stroke="black" stroke-width="5.00" data-semantic-name="grid"/>
+  <line x1="1884.00" y1="434.00" x2="1884.00" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="764.00" y1="1437.00" x2="764.00" y2="1477.00" stroke="black" stroke-width="4.00" data-semantic-name="grid"/>
+  <line x1="3419.00" y1="1435.00" x2="3419.00" y2="1477.00" stroke="black" stroke-width="4.00" data-semantic-name="grid"/>
+  <line x1="339.00" y1="1351.00" x2="382.00" y2="1351.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="3635.00" y1="833.00" x2="3674.00" y2="833.00" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="2674.00" y1="437.25" x2="2674.00" y2="478.97" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="382.00" y1="1438.00" x2="382.00" y2="1477.00" stroke="black" stroke-width="1.50"/>
+  <line x1="547.29" y1="833.00" x2="509.00" y2="833.00" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="1510.06" y1="976.50" x2="1472.99" y2="976.50" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="430.09" y1="691.46" x2="393.22" y2="700.94" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="393.00" y1="621.00" x2="429.00" y2="621.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="465.00" y1="681.00" x2="432.00" y2="690.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2672.04" y1="979.82" x2="2635.00" y2="982.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="1473.99" y1="1051.50" x2="1510.06" y2="1051.50" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2634.99" y1="1056.50" x2="2672.04" y2="1056.50" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2485.50" y1="885.99" x2="2485.50" y2="920.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2592.00" y1="887.00" x2="2592.00" y2="920.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3757.00" y1="643.00" x2="3789.00" y2="651.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3719.00" y1="631.00" x2="3748.00" y2="641.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="915.94" y1="965.14" x2="918.00" y2="996.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="1302.94" y1="965.14" x2="1305.00" y2="996.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2828.94" y1="965.11" x2="2831.00" y2="996.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="981.06" y1="965.14" x2="979.00" y2="996.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2894.06" y1="965.11" x2="2892.00" y2="996.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="1366.50" y1="965.14" x2="1366.50" y2="996.01" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3528.09" y1="594.87" x2="3559.00" y2="597.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2479.50" y1="609.50" x2="2479.50" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="249.00" y1="818.00" x2="219.54" y2="818.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3558.01" y1="658.50" x2="3528.00" y2="658.50" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2704.50" y1="1039.99" x2="2704.50" y2="1065.89" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3549.50" y1="1039.99" x2="3549.50" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="916.50" y1="1039.99" x2="916.50" y2="1066.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="1303.50" y1="1039.99" x2="1303.50" y2="1066.24" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="573.50" y1="1071.92" x2="573.50" y2="1100.01" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="635.50" y1="1071.92" x2="635.50" y2="1100.01" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2768.00" y1="1039.00" x2="2768.00" y2="1067.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3392.00" y1="1039.00" x2="3392.00" y2="1067.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3613.00" y1="1039.00" x2="3613.00" y2="1067.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="1367.00" y1="1039.00" x2="1367.00" y2="1067.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3639.00" y1="498.00" x2="3666.00" y2="500.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="516.99" y1="566.50" x2="543.40" y2="566.50" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3330.00" y1="1039.00" x2="3330.00" y2="1066.25" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="980.00" y1="1039.00" x2="980.00" y2="1066.24" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2454.00" y1="647.00" x2="2480.24" y2="649.02" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="393.00" y1="688.00" x2="419.00" y2="689.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="547.00" y1="501.88" x2="518.00" y2="503.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="2364.00" y1="618.00" x2="2364.00" y2="643.89" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="546.19" y1="822.00" x2="548.84" y2="848.50" stroke="black" stroke-width="1.50"/>
+  <line x1="1865.00" y1="1908.00" x2="1864.00" y2="1883.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3665.00" y1="561.00" x2="3640.10" y2="562.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3729.00" y1="630.00" x2="3753.00" y2="637.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2311.00" y1="619.00" x2="2311.00" y2="643.89" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="457.00" y1="679.00" x2="433.00" y2="686.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="418.00" y1="691.00" x2="394.00" y2="697.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2480.24" y1="863.87" x2="2453.00" y2="865.00" stroke="black" stroke-width="1.50"/>
+  <line x1="752.00" y1="1424.00" x2="728.00" y2="1425.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3607.00" y1="818.00" x2="3631.00" y2="818.00" stroke="black" stroke-width="1.50"/>
+  <line x1="547.00" y1="152.00" x2="548.02" y2="175.50" stroke="black" stroke-width="1.50"/>
+  <line x1="3635.00" y1="196.00" x2="3636.02" y2="219.50" stroke="black" stroke-width="1.50"/>
+  <line x1="3768.00" y1="640.00" x2="3789.00" y2="647.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2680.00" y1="1067.00" x2="2686.12" y2="1066.72" stroke="black" stroke-width="1.50"/>
+  <line x1="2686.12" y1="1066.72" x2="2704.50" y2="1065.89" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2458.00" y1="570.00" x2="2466.50" y2="587.94" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="1874.00" y1="1899.00" x2="1875.00" y2="1878.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3789.00" y1="639.00" x2="3768.00" y2="640.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2466.50" y1="588.33" x2="2479.00" y2="605.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2486.00" y1="616.00" x2="2494.00" y2="634.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3635.10" y1="482.99" x2="3616.00" y2="484.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3528.00" y1="460.00" x2="3528.00" y2="479.00" stroke="black" stroke-width="1.50"/>
+  <line x1="447.50" y1="619.97" x2="429.00" y2="621.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="1875.00" y1="1921.00" x2="1854.66" y2="1921.00" stroke="black" stroke-width="4.00"/>
+  <line x1="386.00" y1="1679.00" x2="387.00" y2="1696.00" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <line x1="3794.94" y1="1678.00" x2="3796.00" y2="1696.00" stroke="black" stroke-width="1.50"/>
+  <line x1="4023.00" y1="483.00" x2="4005.15" y2="484.05" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <line x1="552.27" y1="1066.00" x2="570.00" y2="1066.00" stroke="black" stroke-width="1.50"/>
+  <line x1="654.00" y1="462.00" x2="654.00" y2="478.97" stroke="black" stroke-width="1.50"/>
+  <line x1="464.00" y1="621.00" x2="448.00" y2="622.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2668.00" y1="965.00" x2="2669.00" y2="980.00" stroke="black" stroke-width="1.50"/>
+  <line x1="566.00" y1="501.00" x2="581.00" y2="500.00" stroke="black" stroke-width="1.50"/>
+  <line x1="566.00" y1="568.00" x2="581.50" y2="568.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1865.00" y1="1865.00" x2="1865.00" y2="1880.00" stroke="black" stroke-width="1.50"/>
+  <line x1="393.00" y1="648.00" x2="394.00" y2="662.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="1507.96" y1="1053.18" x2="1505.00" y2="1066.00" stroke="black" stroke-width="1.50"/>
+  <line x1="62.00" y1="1410.00" x2="59.00" y2="1423.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2439.00" y1="639.00" x2="2453.00" y2="640.08" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="394.00" y1="662.00" x2="392.96" y2="675.50" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2731.00" y1="978.00" x2="2744.59" y2="978.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3630.73" y1="1066.00" x2="3617.00" y2="1066.00" stroke="black" stroke-width="1.50"/>
+  <line x1="95.98" y1="1419.95" x2="91.00" y2="1408.00" stroke="black" stroke-width="1.50"/>
+  <line x1="393.00" y1="675.50" x2="393.00" y2="688.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1877.00" y1="1909.00" x2="1875.00" y2="1921.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2745.00" y1="1059.00" x2="2743.93" y2="1071.83" stroke="black" stroke-width="1.50"/>
+  <line x1="82.00" y1="1402.00" x2="70.00" y2="1403.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3061.00" y1="74.00" x2="3061.00" y2="86.00" stroke="black" stroke-width="1.50"/>
+  <line x1="59.00" y1="1423.00" x2="65.00" y2="1433.00" stroke="black" stroke-width="1.50"/>
+  <line x1="82.00" y1="1437.00" x2="91.00" y2="1430.00" stroke="black" stroke-width="1.50"/>
+  <line x1="96.03" y1="1419.95" x2="91.00" y2="1430.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3635.00" y1="833.00" x2="3636.09" y2="845.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2309.00" y1="648.00" x2="2298.00" y2="648.00" stroke="black" stroke-width="1.50"/>
+  <line x1="91.00" y1="1408.00" x2="82.00" y2="1402.00" stroke="black" stroke-width="1.50"/>
+  <line x1="70.00" y1="1403.00" x2="62.00" y2="1410.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1875.00" y1="1878.00" x2="1863.89" y2="1880.22" stroke="black" stroke-width="3.92"/>
+  <line x1="1884.62" y1="174.96" x2="1895.31" y2="176.03" stroke="black" stroke-width="3.98"/>
+  <line x1="1884.93" y1="1641.99" x2="1896.35" y2="1643.14" stroke="black" stroke-width="3.98"/>
+  <line x1="547.00" y1="860.00" x2="546.00" y2="850.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2485.00" y1="931.00" x2="2484.00" y2="921.00" stroke="black" stroke-width="1.50"/>
+  <line x1="542.83" y1="490.32" x2="544.00" y2="502.00" stroke="black" stroke-width="1.50"/>
+  <line x1="581.96" y1="490.36" x2="581.00" y2="500.00" stroke="black" stroke-width="1.50"/>
+  <line x1="592.00" y1="501.00" x2="581.50" y2="502.05" stroke="black" stroke-width="1.50"/>
+  <line x1="592.00" y1="568.00" x2="582.00" y2="569.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3528.09" y1="627.00" x2="3538.00" y2="627.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3758.00" y1="640.00" x2="3768.00" y2="640.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="654.00" y1="976.00" x2="654.00" y2="965.14" stroke="black" stroke-width="1.50"/>
+  <line x1="2668.00" y1="1067.00" x2="2668.00" y2="1077.00" stroke="black" stroke-width="1.50"/>
+  <line x1="419.00" y1="689.00" x2="430.09" y2="691.46" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="1864.00" y1="1883.00" x2="1854.66" y2="1885.07" stroke="black" stroke-width="3.90" data-semantic-name="wall"/>
+  <line x1="2592.00" y1="930.00" x2="2590.89" y2="920.00" stroke="black" stroke-width="1.50"/>
+  <line x1="393.00" y1="688.00" x2="394.00" y2="697.00" stroke="black" stroke-width="1.50"/>
+  <line x1="210.00" y1="818.00" x2="219.54" y2="816.94" stroke="black" stroke-width="1.50"/>
+  <line x1="2443.00" y1="864.00" x2="2452.50" y2="862.94" stroke="black" stroke-width="1.50"/>
+  <line x1="2754.00" y1="978.00" x2="2744.59" y2="979.05" stroke="black" stroke-width="1.50"/>
+  <line x1="2754.00" y1="1058.00" x2="2745.00" y2="1059.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3635.10" y1="530.00" x2="3644.00" y2="530.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2663.00" y1="1018.00" x2="2672.04" y2="1018.00" stroke="black" stroke-width="1.50"/>
+  <line x1="73.00" y1="1437.00" x2="82.00" y2="1437.00" stroke="black" stroke-width="1.50"/>
+  <line x1="949.00" y1="965.14" x2="949.00" y2="974.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1335.00" y1="965.14" x2="1335.00" y2="974.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3060.00" y1="1712.00" x2="3060.00" y2="1721.00" stroke="black" stroke-width="1.50"/>
+  <line x1="65.00" y1="1433.00" x2="73.00" y2="1437.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3641.92" y1="490.21" x2="3639.00" y2="498.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2479.50" y1="609.50" x2="2486.00" y2="616.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3636.00" y1="823.00" x2="3634.75" y2="833.00" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <line x1="2302.50" y1="639.00" x2="2311.00" y2="639.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1502.00" y1="1014.00" x2="1510.06" y2="1014.00" stroke="black" stroke-width="1.50"/>
+  <line x1="654.00" y1="482.93" x2="654.00" y2="490.06" stroke="black" stroke-width="1.50"/>
+  <line x1="552.00" y1="490.36" x2="552.00" y2="500.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2862.00" y1="965.11" x2="2862.00" y2="973.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1880.00" y1="91.00" x2="1884.62" y2="96.54" stroke="black" stroke-width="1.50"/>
+  <line x1="3438.00" y1="1714.80" x2="3432.00" y2="1722.00" stroke="black" stroke-width="1.50"/>
+  <line x1="768.00" y1="1722.00" x2="775.00" y2="1724.00" stroke="black" stroke-width="1.50"/>
+  <line x1="84.00" y1="492.00" x2="91.00" y2="494.00" stroke="black" stroke-width="1.50"/>
+  <line x1="4048.00" y1="492.00" x2="4055.00" y2="494.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2681.12" y1="1071.83" x2="2677.00" y2="1078.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3719.00" y1="626.00" x2="3726.00" y2="627.00" stroke="black" stroke-width="3.96" data-semantic-name="stairs"/>
+  <line x1="1896.35" y1="1696.35" x2="1901.00" y2="1701.00" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <line x1="1505.02" y1="965.14" x2="1506.00" y2="972.00" stroke="black" stroke-width="6.93"/>
+  <line x1="83.00" y1="485.00" x2="84.00" y2="492.00" stroke="black" stroke-width="1.50"/>
+  <line x1="4047.00" y1="485.00" x2="4048.00" y2="492.00" stroke="black" stroke-width="1.50"/>
+  <line x1="540.00" y1="535.00" x2="547.00" y2="535.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3361.00" y1="1068.00" x2="3361.00" y2="1061.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2338.00" y1="637.00" x2="2338.00" y2="643.89" stroke="black" stroke-width="1.50"/>
+  <line x1="3631.00" y1="822.00" x2="3631.00" y2="829.00" stroke="black" stroke-width="1.50"/>
+  <line x1="88.00" y1="1424.00" x2="91.00" y2="1430.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2494.00" y1="634.00" x2="2498.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3438.00" y1="79.20" x2="3432.00" y2="84.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1901.00" y1="92.00" x2="1894.79" y2="96.97" stroke="black" stroke-width="1.50"/>
+  <line x1="3802.00" y1="221.00" x2="3795.56" y2="218.85" stroke="black" stroke-width="1.50"/>
+  <line x1="3802.00" y1="1643.00" x2="3795.99" y2="1641.00" stroke="black" stroke-width="1.50"/>
+  <line x1="4050.00" y1="1418.00" x2="4052.00" y2="1424.00" stroke="black" stroke-width="1.50"/>
+  <line x1="86.00" y1="1418.00" x2="88.00" y2="1424.00" stroke="black" stroke-width="1.50"/>
+  <line x1="4050.00" y1="1418.00" x2="4048.00" y2="1424.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3438.00" y1="81.00" x2="3436.00" y2="87.00" stroke="black" stroke-width="1.50"/>
+  <line x1="640.00" y1="1066.00" x2="638.03" y2="1071.92" stroke="black" stroke-width="3.79"/>
+  <line x1="86.00" y1="1418.00" x2="84.00" y2="1424.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3812.00" y1="1718.00" x2="3810.00" y2="1724.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3725.50" y1="570.83" x2="3719.00" y2="573.00" stroke="black" stroke-width="5.22"/>
+  <line x1="89.00" y1="479.00" x2="83.00" y2="481.00" stroke="black" stroke-width="1.50"/>
+  <line x1="4053.00" y1="479.00" x2="4047.00" y2="481.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3802.00" y1="140.00" x2="3795.56" y2="138.93" stroke="black" stroke-width="1.50"/>
+  <line x1="3802.00" y1="1678.00" x2="3795.99" y2="1677.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3635.00" y1="851.00" x2="3634.00" y2="845.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3724.88" y1="483.28" x2="3726.04" y2="490.21" stroke="black" stroke-width="3.95"/>
+  <line x1="1601.00" y1="1078.00" x2="1602.01" y2="1071.96" stroke="black" stroke-width="1.50"/>
+  <line x1="2744.00" y1="1078.00" x2="2745.03" y2="1071.83" stroke="black" stroke-width="3.95"/>
+  <line x1="448.18" y1="482.93" x2="446.95" y2="490.32" stroke="black" stroke-width="1.50"/>
+  <line x1="3616.18" y1="482.93" x2="3614.93" y2="490.43" stroke="black" stroke-width="1.50"/>
+  <line x1="2745.00" y1="1047.00" x2="2744.00" y2="1053.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2669.03" y1="1056.81" x2="2668.00" y2="1063.00" stroke="black" stroke-width="7.89"/>
+  <line x1="2677.00" y1="972.00" x2="2676.00" y2="978.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3748.00" y1="641.00" x2="3754.00" y2="640.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="2737.00" y1="1067.00" x2="2737.00" y2="1061.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3582.00" y1="1067.00" x2="3582.00" y2="1061.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3438.00" y1="75.00" x2="3438.00" y2="79.20" stroke="black" stroke-width="1.50"/>
+  <line x1="582.00" y1="482.93" x2="582.00" y2="490.36" stroke="black" stroke-width="4.00"/>
+  <line x1="605.00" y1="1071.92" x2="605.00" y2="1078.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3438.00" y1="1711.00" x2="3438.00" y2="1714.80" stroke="black" stroke-width="1.50"/>
+  <line x1="4052.00" y1="1424.00" x2="4055.00" y2="1429.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3806.00" y1="83.00" x2="3810.00" y2="87.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3806.00" y1="1720.00" x2="3810.00" y2="1724.00" stroke="black" stroke-width="1.50"/>
+  <line x1="547.00" y1="568.00" x2="552.00" y2="570.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="545.97" y1="875.59" x2="552.27" y2="878.11" stroke="black" stroke-width="1.50"/>
+  <line x1="1510.06" y1="1054.03" x2="1515.00" y2="1056.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2672.04" y1="1058.02" x2="2677.00" y2="1060.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2453.00" y1="568.00" x2="2458.00" y2="570.00" stroke="black" stroke-width="3.71" data-semantic-name="stairs"/>
+  <line x1="2672.00" y1="434.00" x2="2673.30" y2="437.25" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3629.17" y1="490.43" x2="3631.00" y2="495.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3812.00" y1="82.00" x2="3810.00" y2="87.00" stroke="black" stroke-width="1.50"/>
+  <line x1="467.00" y1="676.00" x2="465.00" y2="681.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3433.00" y1="1728.00" x2="3435.00" y2="1723.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3806.00" y1="76.00" x2="3810.44" y2="74.22" stroke="black" stroke-width="1.50"/>
+  <line x1="3806.00" y1="1712.00" x2="3811.00" y2="1710.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3801.00" y1="176.00" x2="3795.56" y2="174.91" stroke="black" stroke-width="3.92"/>
+  <line x1="381.00" y1="140.00" x2="386.56" y2="141.11" stroke="black" stroke-width="1.50"/>
+  <line x1="381.00" y1="1678.00" x2="386.68" y2="1679.14" stroke="black" stroke-width="1.50"/>
+  <line x1="2293.00" y1="647.00" x2="2298.00" y2="648.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2672.04" y1="490.01" x2="2676.79" y2="490.96" stroke="black" stroke-width="1.50"/>
+  <line x1="3810.44" y1="74.22" x2="3812.00" y2="82.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2479.00" y1="605.00" x2="2480.00" y2="610.00" stroke="black" stroke-width="5.88" data-semantic-name="stairs"/>
+  <line x1="570.00" y1="1066.00" x2="571.18" y2="1071.92" stroke="black" stroke-width="3.92"/>
+  <line x1="2663.99" y1="1071.96" x2="2665.00" y2="1077.00" stroke="black" stroke-width="1.50"/>
+  <line x1="948.00" y1="1067.00" x2="949.00" y2="1062.00" stroke="black" stroke-width="1.50"/>
+  <line x1="139.00" y1="1425.00" x2="140.01" y2="1419.95" stroke="black" stroke-width="3.92"/>
+  <line x1="175.00" y1="1425.00" x2="176.01" y2="1419.95" stroke="black" stroke-width="1.50"/>
+  <line x1="3970.00" y1="1425.00" x2="3971.09" y2="1419.54" stroke="black" stroke-width="1.50"/>
+  <line x1="4005.00" y1="1425.00" x2="4006.09" y2="1419.54" stroke="black" stroke-width="3.92"/>
+  <line x1="3813.00" y1="77.00" x2="3812.00" y2="82.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2494.00" y1="634.00" x2="2493.00" y2="639.00" stroke="black" stroke-width="1.50" data-semantic-name="stairs"/>
+  <line x1="3813.00" y1="1713.00" x2="3812.00" y2="1718.00" stroke="black" stroke-width="1.50"/>
+  <line x1="552.00" y1="500.00" x2="547.00" y2="501.00" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <line x1="3636.00" y1="876.00" x2="3630.73" y2="877.05" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="2676.79" y1="964.04" x2="2672.04" y2="964.99" stroke="black" stroke-width="1.50"/>
+  <line x1="1515.00" y1="972.00" x2="1510.06" y2="972.99" stroke="black" stroke-width="1.50"/>
+  <line x1="88.00" y1="485.00" x2="83.00" y2="485.00" stroke="black" stroke-width="1.50"/>
+  <line x1="4052.00" y1="485.00" x2="4047.00" y2="485.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2672.04" y1="1063.00" x2="2677.00" y2="1063.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2672.04" y1="1072.00" x2="2681.00" y2="1072.00" stroke="black" stroke-width="1.50" data-semantic-name="grid"/>
+  <line x1="2672.04" y1="1081.00" x2="2677.00" y2="1081.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3432.00" y1="84.00" x2="3436.00" y2="87.00" stroke="black" stroke-width="1.50"/>
+  <line x1="2677.00" y1="1063.00" x2="2680.00" y2="1067.00" stroke="black" stroke-width="9.60"/>
+  <line x1="1336.00" y1="1067.00" x2="1336.00" y2="1062.00" stroke="black" stroke-width="1.50"/>
+  <line x1="982.00" y1="1066.24" x2="982.00" y2="1071.92" stroke="black" stroke-width="4.00"/>
+  <line x1="2680.00" y1="1067.00" x2="2680.00" y2="1071.83" stroke="black" stroke-width="1.50"/>
+  <line x1="806.00" y1="1357.44" x2="806.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="913.00" y1="1357.44" x2="913.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="994.00" y1="1357.44" x2="994.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1100.00" y1="1357.44" x2="1100.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1181.00" y1="1357.44" x2="1181.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1287.00" y1="1357.44" x2="1287.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1368.00" y1="1357.44" x2="1368.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1475.00" y1="1357.44" x2="1475.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1555.00" y1="1357.29" x2="1555.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1662.00" y1="1357.29" x2="1662.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1743.00" y1="1357.29" x2="1743.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="1849.00" y1="1357.29" x2="1849.00" y2="1368.02" stroke="black" stroke-width="1.50"/>
+  <line x1="2338.00" y1="1357.29" x2="2338.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="2445.00" y1="1357.29" x2="2445.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="2526.00" y1="1357.29" x2="2526.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="2632.00" y1="1357.29" x2="2632.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="2713.00" y1="1357.22" x2="2713.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="2819.00" y1="1357.22" x2="2819.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="2900.00" y1="1357.22" x2="2900.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="3006.00" y1="1357.22" x2="3006.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="3087.00" y1="1357.22" x2="3087.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="3194.00" y1="1357.22" x2="3194.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="3275.00" y1="1357.22" x2="3275.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="3381.00" y1="1357.22" x2="3381.00" y2="1368.01" stroke="black" stroke-width="1.50"/>
+  <line x1="434.00" y1="1424.44" x2="434.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="540.00" y1="1424.44" x2="540.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="621.00" y1="1424.44" x2="621.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="728.00" y1="1424.44" x2="728.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="wall"/>
+  <line x1="3462.00" y1="1424.46" x2="3462.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3568.00" y1="1424.46" x2="3568.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3649.00" y1="1424.46" x2="3649.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3756.00" y1="1424.46" x2="3756.00" y2="1435.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="768.00" y1="1714.00" x2="771.00" y2="1710.00" stroke="black" stroke-width="1.50"/>
+  <line x1="1870.00" y1="1902.00" x2="1874.00" y2="1899.00" stroke="black" stroke-width="1.50"/>
+  <line x1="3635.10" y1="562.93" x2="3631.00" y2="566.00" stroke="black" stroke-width="1.50"/>
+  <line x1="552.00" y1="829.00" x2="547.25" y2="832.56" stroke="black" stroke-width="1.50"/>
+  <line x1="1364.00" y1="482.93" x2="1470.00" y2="482.93" stroke="black" stroke-width="2.24" data-semantic-name="glass"/>
+  <line x1="386.68" y1="1159.00" x2="386.68" y2="1266.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1743.00" y1="1357.29" x2="1849.00" y2="1357.29" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2713.00" y1="1357.22" x2="2819.00" y2="1357.22" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="994.00" y1="1357.44" x2="1100.00" y2="1357.44" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="806.00" y1="1360.00" x2="913.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1368.00" y1="1360.00" x2="1475.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1555.00" y1="1360.00" x2="1662.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2338.00" y1="1360.00" x2="2445.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3087.00" y1="1360.00" x2="3194.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="994.00" y1="1360.00" x2="1100.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1181.00" y1="1360.00" x2="1287.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="1743.00" y1="1360.00" x2="1849.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2526.00" y1="1360.00" x2="2632.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2713.00" y1="1360.00" x2="2819.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="2900.00" y1="1360.00" x2="3006.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <line x1="3275.00" y1="1360.00" x2="3381.00" y2="1360.00" stroke="black" stroke-width="1.50" data-semantic-name="glass"/>
+  <path d="M 3527.11 491.27 A 397.20 397.20 0 0 0 3527.37 594.08" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 3190.92 481.49 A 268.51 268.51 0 0 1 3277.11 481.34" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 2820.91 481.50 A 238.57 238.57 0 0 1 2902.11 481.34" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 3046.57 480.66 A 80.23 80.23 0 0 0 3002.87 481.57" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 3047.50 480.75 A 71.89 71.89 0 0 1 3089.18 481.44" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 506.63 835.01 A 41.89 41.89 0 0 0 547.03 875.29" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 2663.32 1019.03 A 41.51 41.51 0 0 0 2634.10 1055.94" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3675.54 834.99 A 40.92 40.92 0 0 1 3635.98 875.37" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="single_leaf_door"/>
+  <path d="M 1502.14 1014.59 A 38.13 38.13 0 0 0 1472.79 1050.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 1472.68 977.01 A 37.27 37.27 0 0 0 1502.26 1012.75" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 2634.67 982.01 A 36.60 36.60 0 0 0 2663.22 1017.03" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 1365.99 996.20 A 33.89 33.89 0 0 1 1336.03 973.64" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 979.00 996.10 A 32.88 32.88 0 0 1 949.41 973.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 1336.54 1062.15 A 32.84 32.84 0 0 1 1366.95 1037.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3361.93 1061.27 A 32.67 32.67 0 0 1 3391.95 1037.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 515.63 505.03 A 32.36 32.36 0 0 0 540.28 533.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 2892.00 996.06 A 32.22 32.22 0 0 1 2862.36 972.89" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3582.61 1061.18 A 32.18 32.18 0 0 1 3612.98 1037.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 540.12 535.46 A 32.08 32.08 0 0 0 515.85 565.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 634.99 1100.28 A 31.99 31.99 0 0 1 605.48 1077.85" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3537.62 628.14 A 31.30 31.30 0 0 1 3559.11 658.01" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 949.51 1062.12 A 31.01 31.01 0 0 1 980.01 1037.97" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 574.00 1100.28 A 30.99 30.99 0 0 0 603.76 1077.65" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 918.00 996.10 A 30.97 30.97 0 0 0 947.68 973.62" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3360.00 1061.25 A 30.81 30.81 0 0 0 3330.00 1037.87" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 2831.00 996.15 A 30.78 30.78 0 0 0 2860.89 972.73" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 1305.00 996.11 A 30.71 30.71 0 0 0 1334.30 973.80" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3643.70 531.06 A 30.64 30.64 0 0 1 3666.07 561.02" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 2745.59 1047.56 A 30.38 30.38 0 0 1 2768.01 1038.05" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3559.27 597.00 A 30.22 30.22 0 0 1 3537.69 625.98" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3580.64 1061.32 A 30.01 30.01 0 0 0 3549.91 1038.27" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 947.61 1062.28 A 29.94 29.94 0 0 0 916.92 1038.22" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 3666.23 500.00 A 29.91 29.91 0 0 1 3643.79 529.20" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 1334.87 1062.21 A 29.35 29.35 0 0 0 1303.88 1038.32" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 2337.21 637.23 A 28.49 28.49 0 0 0 2313.02 616.84" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 2338.53 637.15 A 27.78 27.78 0 0 1 2363.96 617.15" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 2734.12 1057.96 A 27.06 27.06 0 0 0 2704.82 1038.50" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="double_leaf_door"/>
+  <path d="M 1884.31 1678.22 A 26.06 26.06 0 0 1 1881.02 1700.69" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 3796.00 1696.08 A 17.76 17.76 0 1 0 3810.22 1724.15" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 3421.00 1696.19 A 17.74 17.74 0 1 0 3432.59 1727.52" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 3421.00 1695.96 A 16.52 16.52 0 0 1 3438.33 1710.97" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 3796.00 1695.95 A 16.44 16.44 0 0 1 3812.42 1708.91" fill="none" stroke="black" stroke-width="1.50"/>
+  <path d="M 771.54 1709.68 A 8.04 8.04 0 0 1 767.68 1721.21" fill="none" stroke="black" stroke-width="1.50"/>
+  <circle cx="1914.21" cy="77.70" r="17.88" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="1914.25" cy="1713.83" r="17.86" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="4041.32" cy="1071.87" r="17.85" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="1510.32" cy="1713.87" r="17.85" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="2672.21" cy="1713.86" r="17.85" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="2672.21" cy="77.68" r="17.84" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="761.27" cy="77.63" r="17.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="77.10" cy="1352.72" r="17.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="1510.33" cy="77.63" r="17.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="77.07" cy="483.30" r="17.83" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="1866.94" cy="1713.79" r="17.82" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="761.27" cy="1713.85" r="17.82" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="77.11" cy="764.23" r="17.82" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="77.08" cy="1071.86" r="17.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="4041.27" cy="764.22" r="17.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="2297.67" cy="77.68" r="17.81" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="4041.25" cy="1419.57" r="17.80" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="1135.75" cy="77.69" r="17.80" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="4041.24" cy="483.25" r="17.80" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="3795.74" cy="77.69" r="17.80" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="386.69" cy="1713.84" r="17.80" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="2297.69" cy="1713.84" r="17.80" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="1866.95" cy="77.67" r="17.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="386.69" cy="77.67" r="17.79" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="1135.76" cy="1713.82" r="17.78" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="3421.19" cy="77.61" r="17.78" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="3046.66" cy="1713.82" r="17.78" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <circle cx="3046.63" cy="77.64" r="17.75" fill="none" stroke="black" stroke-width="1.50" data-semantic-name="annotation"/>
+  <text x="390.69" y="87.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="765.69" y="87.76" font-size="19.32" fill="black" stroke="none">2</text>
+  <text x="1140.19" y="87.76" font-size="19.32" fill="black" stroke="none">3</text>
+  <text x="1514.19" y="87.76" font-size="19.32" fill="black" stroke="none">4</text>
+  <text x="1871.19" y="87.76" font-size="19.32" fill="black" stroke="none">6</text>
+  <text x="1918.69" y="87.76" font-size="19.32" fill="black" stroke="none">7</text>
+  <text x="2302.19" y="87.76" font-size="19.32" fill="black" stroke="none">8</text>
+  <text x="2676.19" y="87.76" font-size="19.32" fill="black" stroke="none">9</text>
+  <text x="3047.69" y="87.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3053.69" y="87.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3422.69" y="87.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3428.69" y="87.76" font-size="19.32" fill="black" stroke="none">2</text>
+  <text x="3796.69" y="87.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3803.19" y="87.76" font-size="19.32" fill="black" stroke="none">3</text>
+  <text x="81.31" y="493.75" font-size="20.70" fill="black" stroke="none">E</text>
+  <text x="4045.81" y="493.75" font-size="20.70" fill="black" stroke="none">E</text>
+  <text x="81.31" y="774.75" font-size="20.70" fill="black" stroke="none">D</text>
+  <text x="4045.31" y="774.75" font-size="20.70" fill="black" stroke="none">D</text>
+  <text x="80.43" y="1082.73" font-size="22.08" fill="black" stroke="none">C</text>
+  <text x="4044.43" y="1082.73" font-size="22.08" fill="black" stroke="none">C</text>
+  <text x="81.31" y="1362.74" font-size="20.70" fill="black" stroke="none">B</text>
+  <text x="80.81" y="1429.74" font-size="20.70" fill="black" stroke="none">A</text>
+  <text x="4044.81" y="1429.74" font-size="20.70" fill="black" stroke="none">A</text>
+  <text x="390.69" y="1723.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="765.19" y="1723.76" font-size="19.32" fill="black" stroke="none">2</text>
+  <text x="1139.81" y="1724.74" font-size="20.70" fill="black" stroke="none">3</text>
+  <text x="1514.19" y="1723.76" font-size="19.32" fill="black" stroke="none">4</text>
+  <text x="1870.81" y="1724.74" font-size="20.70" fill="black" stroke="none">6</text>
+  <text x="1918.69" y="1723.76" font-size="19.32" fill="black" stroke="none">7</text>
+  <text x="2301.81" y="1724.74" font-size="20.70" fill="black" stroke="none">8</text>
+  <text x="2675.81" y="1724.74" font-size="20.70" fill="black" stroke="none">9</text>
+  <text x="3047.69" y="1723.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3053.69" y="1723.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3422.69" y="1723.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3428.69" y="1723.76" font-size="19.32" fill="black" stroke="none">2</text>
+  <text x="3796.69" y="1723.76" font-size="19.32" fill="black" stroke="none">1</text>
+  <text x="3803.19" y="1723.76" font-size="19.32" fill="black" stroke="none">3</text>
+  <text x="1824.14" y="1917.64" font-size="66.12" fill="black" stroke="none">地</text>
+  <text x="1871.58" y="1917.64" font-size="66.12" fill="black" stroke="none">下</text>
+  <text x="1918.51" y="1917.64" font-size="66.12" fill="black" stroke="none">室</text>
+  <text x="1965.95" y="1917.64" font-size="66.12" fill="black" stroke="none">平</text>
+  <text x="2012.88" y="1917.64" font-size="66.12" fill="black" stroke="none">面</text>
+  <text x="2059.82" y="1917.64" font-size="66.12" fill="black" stroke="none">图</text>
+  <text x="2113.23" y="1917.64" font-size="66.12" fill="black" stroke="none">1</text>
+  <text x="2129.32" y="1917.64" font-size="66.12" fill="black" stroke="none">0</text>
+  <text x="2145.70" y="1917.64" font-size="66.12" fill="black" stroke="none">0</text>
+  <text x="1536.37" y="1022.97" font-size="11.07" fill="black" stroke="none" transform="rotate(-90.00 1536.37 1022.97)">F</text>
+  <text x="1536.37" y="1010.47" font-size="11.07" fill="black" stroke="none" transform="rotate(-90.00 1536.37 1010.47)">1</text>
+  <text x="2072.79" y="920.23" font-size="20.67" fill="black" stroke="none">戊</text>
+  <text x="2088.62" y="920.23" font-size="20.67" fill="black" stroke="none">类</text>
+  <text x="2104.45" y="920.23" font-size="20.67" fill="black" stroke="none">仓</text>
+  <text x="2120.01" y="920.23" font-size="20.67" fill="black" stroke="none">库</text>
+  <text x="3077.54" y="680.04" font-size="21.53" fill="black" stroke="none">戊</text>
+  <text x="3093.34" y="680.04" font-size="21.53" fill="black" stroke="none">类</text>
+  <text x="3108.85" y="680.04" font-size="21.53" fill="black" stroke="none">仓</text>
+  <text x="3124.64" y="680.04" font-size="21.53" fill="black" stroke="none">库</text>
+  <text x="1046.56" y="728.04" font-size="21.53" fill="black" stroke="none">设</text>
+  <text x="1062.10" y="728.04" font-size="21.53" fill="black" stroke="none">备</text>
+  <text x="1077.08" y="728.04" font-size="21.53" fill="black" stroke="none">用</text>
+  <text x="1092.91" y="728.04" font-size="21.53" fill="black" stroke="none">房</text>
+  <text x="1046.56" y="1226.04" font-size="21.53" fill="black" stroke="none">设</text>
+  <text x="1062.10" y="1226.04" font-size="21.53" fill="black" stroke="none">备</text>
+  <text x="1077.36" y="1226.04" font-size="21.53" fill="black" stroke="none">用</text>
+  <text x="1092.91" y="1226.04" font-size="21.53" fill="black" stroke="none">房</text>
+  <text x="525.56" y="1230.04" font-size="21.53" fill="black" stroke="none">戊</text>
+  <text x="541.10" y="1230.04" font-size="21.53" fill="black" stroke="none">类</text>
+  <text x="556.93" y="1230.04" font-size="21.53" fill="black" stroke="none">仓</text>
+  <text x="571.91" y="1230.04" font-size="21.53" fill="black" stroke="none">库</text>
+  <text x="3592.56" y="1230.04" font-size="21.53" fill="black" stroke="none">戊</text>
+  <text x="3608.10" y="1230.04" font-size="21.53" fill="black" stroke="none">类</text>
+  <text x="3623.65" y="1230.04" font-size="21.53" fill="black" stroke="none">仓</text>
+  <text x="3638.91" y="1230.04" font-size="21.53" fill="black" stroke="none">库</text>
+  <text x="2950.02" y="1230.27" font-size="22.20" fill="black" stroke="none">配</text>
+  <text x="2966.32" y="1230.27" font-size="22.20" fill="black" stroke="none">电</text>
+  <text x="2981.78" y="1230.27" font-size="22.20" fill="black" stroke="none">室</text>
+  <text x="442.95" y="939.42" font-size="21.20" fill="black" stroke="none">仓</text>
+  <text x="458.85" y="939.42" font-size="21.20" fill="black" stroke="none">库</text>
+  <text x="3685.11" y="939.23" font-size="20.67" fill="black" stroke="none">仓</text>
+  <text x="3700.49" y="939.23" font-size="20.67" fill="black" stroke="none">库</text>
+  <text x="3552.02" y="1464.04" font-size="21.53" fill="black" stroke="none">窗</text>
+  <text x="3567.88" y="1464.04" font-size="21.53" fill="black" stroke="none">井</text>
+  <text x="988.90" y="1403.04" font-size="21.53" fill="black" stroke="none">窗</text>
+  <text x="1004.01" y="1403.04" font-size="21.53" fill="black" stroke="none">井</text>
+  <text x="517.90" y="1464.04" font-size="21.53" fill="black" stroke="none">窗</text>
+  <text x="533.01" y="1464.04" font-size="21.53" fill="black" stroke="none">井</text>
+</svg>
